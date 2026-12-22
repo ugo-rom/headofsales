@@ -180,9 +180,12 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 .gages span{display:block;margin-top:10px;line-height:1.4;color:var(--c-doux)}
 
 /* Périmètre */
-.perimetre-tete,.offre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
+.offre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
+.perimetre-tete > div{display:grid;grid-template-columns:6fr 6fr;gap:0 72px;align-items:end}
+.perimetre-tete .repere{grid-column:1 / -1}
+.perimetre-tete .chapo{margin-top:0}
 .perimetre-tete .photo img,.offre-tete .photo img,.comparatif .photo img{aspect-ratio:3/2}
-.perimetre-tete .chapo,.offre-tete .chapo,.constat .chapo,.ia .chapo,.faq-grille .chapo{margin-top:20px}
+.offre-tete .chapo,.constat .chapo,.ia .chapo,.faq-grille .chapo{margin-top:20px}
 .piliers{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--c-filet)}
 .piliers > div{display:grid;grid-template-columns:4fr 8fr;gap:14px 48px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--c-filet)}
 .piliers h3{font-size:clamp(1.6rem,2.6vw,2.1rem)}
@@ -397,7 +400,9 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 .pied-page p{width:100%;padding-top:20px;border-top:1px solid var(--filet-nuit)}
 
 @media (max-width:900px){
-  .qui-tete,.constat-grille,.faq-grille,.perimetre-tete,.offre-tete,.offres,.ia,.prix,.comparatif-grille,.profil,.contact-grille{grid-template-columns:1fr}
+  .perimetre-tete > div{grid-template-columns:1fr}
+  .perimetre-tete .chapo{margin-top:20px}
+  .qui-tete,.constat-grille,.faq-grille,.offre-tete,.offres,.ia,.prix,.comparatif-grille,.profil,.contact-grille{grid-template-columns:1fr}
   .offre{min-height:0}
   .perimetre-tete .photo,#offre-2 .offre-tete .photo{order:2}
   .signal{max-width:520px}
@@ -569,7 +574,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     </div>
     <div class="qui-bas">
       <div class="duo-fondateurs">
-        <figure class="photo"><img src="assets/romain-zimmermann.jpg" width="1000" height="1000" loading="lazy" alt="Portrait de Romain Zimmermann"><figcaption><b>Romain Zimmermann</b><span>Co-fondateur</span><em>Terrain et déploiement, aux côtés de vos équipes</em></figcaption></figure>
+        <figure class="photo"><img src="assets/romain-zimmermann.jpg" width="800" height="800" loading="lazy" alt="Portrait de Romain Zimmermann"><figcaption><b>Romain Zimmermann</b><span>Co-fondateur</span><em>Terrain et déploiement, aux côtés de vos équipes</em></figcaption></figure>
         <figure class="photo"><img src="assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Portrait d’Ugo Ziller"><figcaption><b>Ugo Ziller</b><span>Co-fondateur</span><em>Stratégie et direction, avec vos dirigeants</em></figcaption></figure>
       </div>
       <ul class="gages">
@@ -586,7 +591,6 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 <section class="bloc" id="perimetre">
   <div class="cadre">
     <div class="perimetre-tete">
-      <figure class="photo"><img src="assets/duo-salon.jpg" width="1280" height="853" loading="lazy" alt="Romain Zimmermann et Ugo Ziller en discussion sur un canapé, ordinateurs et tablette en main"></figure>
       <div>
         <p class="repere">Notre périmètre</p>
         <h2>Vente, marketing, RH, direction&nbsp;: nous centralisons tout.</h2>
@@ -839,17 +843,17 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     <p class="repere">L’équipe</p>
     <h2>Des opérationnels, <em>pas des théoriciens.</em></h2>
     <article class="profil">
-      <figure class="photo"><img src="assets/romain-zimmermann.jpg" width="1000" height="1000" loading="lazy" alt="Portrait en noir et blanc de Romain Zimmermann"></figure>
+      <figure class="photo"><img src="assets/romain-zimmermann.jpg" width="800" height="800" loading="lazy" alt="Portrait de Romain Zimmermann"></figure>
       <div>
         <h3>Romain Zimmermann</h3>
         <p class="fonction">Co-fondateur</p>
         <ul class="specialites"><li>Directeur commercial</li><li>Expert IA <small>(process et automatisations)</small></li></ul>
         <a class="btn btn-lien" href="https://www.linkedin.com/in/romain-zimmermann/" target="_blank" rel="noopener">Profil LinkedIn</a>
-        <p class="bio">14 ans comme directeur commercial, spécialiste des stratégies B2B et des techniques digitales.</p>
+        <p class="bio">17 ans d’expérience, spécialiste des stratégies B2B et des techniques digitales.</p>
         <p class="bio">Avant Head of Sales, il a contribué à créer de zéro une société de leasing et de services financiers au sein du Groupe Olinn Finance, jusqu’à un parc locatif de 22&nbsp;M€ dans l’IT, la santé et l’industrie. Il en garde une connaissance fine des besoins des grands comptes comme des PME.</p>
         <p class="role"><b>Terrain et déploiement</b><span>Il rencontre vos équipes, les écoute et met en œuvre avec elles, jusqu’à la prise en main.</span></p>
         <ul class="reperes-chiffres">
-          <li><b>14 ans</b><span>de direction commerciale</span></li>
+          <li><b>17 ans</b><span>d’expérience</span></li>
           <li><b>22&nbsp;M€</b><span>de parc locatif bâti chez Olinn Finance</span></li>
           <li><b>4 pays</b><span>France, Belgique, Luxembourg, Suisse</span></li>
           <li><b>3 secteurs</b><span>IT, santé, industrie</span></li>
@@ -858,7 +862,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
       </div>
     </article>
     <article class="profil">
-      <figure class="photo"><img src="assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Portrait en noir et blanc d’Ugo Ziller"></figure>
+      <figure class="photo"><img src="assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Portrait d’Ugo Ziller"></figure>
       <div>
         <h3>Ugo Ziller</h3>
         <p class="fonction">Co-fondateur</p>

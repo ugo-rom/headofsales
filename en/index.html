@@ -180,9 +180,12 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 .gages span{display:block;margin-top:10px;line-height:1.4;color:var(--c-doux)}
 
 /* Périmètre */
-.perimetre-tete,.offre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
+.offre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
+.perimetre-tete > div{display:grid;grid-template-columns:6fr 6fr;gap:0 72px;align-items:end}
+.perimetre-tete .repere{grid-column:1 / -1}
+.perimetre-tete .chapo{margin-top:0}
 .perimetre-tete .photo img,.offre-tete .photo img,.comparatif .photo img{aspect-ratio:3/2}
-.perimetre-tete .chapo,.offre-tete .chapo,.constat .chapo,.ia .chapo,.faq-grille .chapo{margin-top:20px}
+.offre-tete .chapo,.constat .chapo,.ia .chapo,.faq-grille .chapo{margin-top:20px}
 .piliers{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--c-filet)}
 .piliers > div{display:grid;grid-template-columns:4fr 8fr;gap:14px 48px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--c-filet)}
 .piliers h3{font-size:clamp(1.6rem,2.6vw,2.1rem)}
@@ -397,7 +400,9 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 .pied-page p{width:100%;padding-top:20px;border-top:1px solid var(--filet-nuit)}
 
 @media (max-width:900px){
-  .qui-tete,.constat-grille,.faq-grille,.perimetre-tete,.offre-tete,.offres,.ia,.prix,.comparatif-grille,.profil,.contact-grille{grid-template-columns:1fr}
+  .perimetre-tete > div{grid-template-columns:1fr}
+  .perimetre-tete .chapo{margin-top:20px}
+  .qui-tete,.constat-grille,.faq-grille,.offre-tete,.offres,.ia,.prix,.comparatif-grille,.profil,.contact-grille{grid-template-columns:1fr}
   .offre{min-height:0}
   .perimetre-tete .photo,#offre-2 .offre-tete .photo{order:2}
   .signal{max-width:520px}
@@ -569,7 +574,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     </div>
     <div class="qui-bas">
       <div class="duo-fondateurs">
-        <figure class="photo"><img src="../assets/romain-zimmermann.jpg" width="1000" height="1000" loading="lazy" alt="Portrait of Romain Zimmermann"><figcaption><b>Romain Zimmermann</b><span>Co-founder</span><em>Field and deployment, alongside your teams</em></figcaption></figure>
+        <figure class="photo"><img src="../assets/romain-zimmermann.jpg" width="800" height="800" loading="lazy" alt="Portrait of Romain Zimmermann"><figcaption><b>Romain Zimmermann</b><span>Co-founder</span><em>Field and deployment, alongside your teams</em></figcaption></figure>
         <figure class="photo"><img src="../assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Portrait of Ugo Ziller"><figcaption><b>Ugo Ziller</b><span>Co-founder</span><em>Strategy and leadership, with your executives</em></figcaption></figure>
       </div>
       <ul class="gages">
@@ -586,7 +591,6 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 <section class="bloc" id="perimetre">
   <div class="cadre">
     <div class="perimetre-tete">
-      <figure class="photo"><img src="../assets/duo-salon.jpg" width="1280" height="853" loading="lazy" alt="Romain Zimmermann and Ugo Ziller talking on a sofa, with laptops and a tablet"></figure>
       <div>
         <p class="repere">Our scope</p>
         <h2>Sales, marketing, HR, management: we centralize everything.</h2>
@@ -839,17 +843,17 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     <p class="repere">The team</p>
     <h2>Operators, <em>not theorists.</em></h2>
     <article class="profil">
-      <figure class="photo"><img src="../assets/romain-zimmermann.jpg" width="1000" height="1000" loading="lazy" alt="Black-and-white portrait of Romain Zimmermann"></figure>
+      <figure class="photo"><img src="../assets/romain-zimmermann.jpg" width="800" height="800" loading="lazy" alt="Portrait of Romain Zimmermann"></figure>
       <div>
         <h3>Romain Zimmermann</h3>
         <p class="fonction">Co-founder</p>
         <ul class="specialites"><li>Sales director</li><li>AI expert <small>(processes and automation)</small></li></ul>
         <a class="btn btn-lien" href="https://www.linkedin.com/in/romain-zimmermann/" target="_blank" rel="noopener">LinkedIn profile</a>
-        <p class="bio">14 years as a sales director, specialist in B2B strategies and digital techniques.</p>
+        <p class="bio">17 years of experience, specialist in B2B strategies and digital techniques.</p>
         <p class="bio">Before Head of Sales, he helped build from scratch a leasing and financial services company within the Olinn Finance Group, growing it to a €22M leased-asset portfolio across IT, healthcare and industry. It gave him an in-depth understanding of what key accounts and SMEs alike need.</p>
         <p class="role"><b>Field and deployment</b><span>He meets your teams, listens to them and implements with them, until they are fully up and running.</span></p>
         <ul class="reperes-chiffres">
-          <li><b>14 years</b><span>in sales leadership</span></li>
+          <li><b>17 years</b><span>of experience</span></li>
           <li><b>€22M</b><span>leased-asset portfolio built at Olinn Finance</span></li>
           <li><b>4 countries</b><span>France, Belgium, Luxembourg, Switzerland</span></li>
           <li><b>3 sectors</b><span>IT, healthcare, industry</span></li>
@@ -858,7 +862,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
       </div>
     </article>
     <article class="profil">
-      <figure class="photo"><img src="../assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Black-and-white portrait of Ugo Ziller"></figure>
+      <figure class="photo"><img src="../assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Portrait of Ugo Ziller"></figure>
       <div>
         <h3>Ugo Ziller</h3>
         <p class="fonction">Co-founder</p>
