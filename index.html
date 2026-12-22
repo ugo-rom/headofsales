@@ -138,7 +138,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 .pour{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:26px;color:var(--c-doux)}
 .pour a{color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:var(--c-vif);text-decoration-thickness:2px;text-underline-offset:6px}
 .pour a:hover{color:var(--c-vif)}
-.hero-media{margin:clamp(48px,6.5vw,84px) auto 0;max-width:1080px;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--c-filet);background:#0e2233;box-shadow:0 60px 120px -60px rgba(0,0,0,.85)}
+.hero-media{margin:clamp(48px,6.5vw,84px) auto 0;max-width:1080px;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--c-filet);background:#111418;box-shadow:0 60px 120px -60px rgba(0,0,0,.85)}
 .hero-media video{width:100%;aspect-ratio:16/9;object-fit:cover}
 .confiance{padding:clamp(44px,6vw,76px) 0 clamp(56px,7vw,92px)}
 .confiance p{font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--c-doux)}
@@ -159,6 +159,16 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 .portee{margin-top:clamp(36px,4.5vw,56px);padding-top:26px;border-top:1px solid var(--c-filet);color:var(--c-doux)}
 .portee b{display:block;margin-bottom:4px;font-size:1.3125rem;font-weight:600;line-height:1.3;color:var(--c-titre)}
 @media (max-width:640px){.chiffres{grid-template-columns:1fr}.chiffres li{padding-bottom:26px}}
+/* réalisations : la bande des logos puis la bande des chiffres, sous le titre */
+.hero{padding-bottom:clamp(56px,7vw,92px)}
+#realisations .confiance{padding:clamp(38px,4.6vw,60px) 0 clamp(40px,5vw,64px)}
+.bande-chiffres{margin-top:0}
+.bande-chiffres .chiffres{display:flex;flex:none;align-items:stretch;gap:0;margin-top:0;padding-right:0;animation:defile 64s linear infinite}
+.bande-chiffres .chiffres li{flex:none;width:clamp(250px,23vw,320px);padding:26px clamp(24px,3vw,44px) 6px 0}
+.bande-chiffres .chiffres li.duree{width:clamp(290px,26vw,360px)}
+.bande-chiffres .chiffres b{font-size:clamp(2.75rem,4.6vw,4rem);white-space:nowrap}
+.chiffres b i.u{font-size:.42em;letter-spacing:0;margin:0 .12em 0 .04em}
+.bande-chiffres .chiffres span{margin-top:12px;max-width:23ch}
 
 /* Qui sommes-nous */
 .qui-tete,.constat-grille,.faq-grille{display:grid;grid-template-columns:5fr 7fr;gap:40px 72px;align-items:start}
@@ -440,6 +450,8 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
   .defile{-webkit-mask-image:none;mask-image:none}
   .defile ul{flex:1 1 auto;flex-wrap:wrap;justify-content:center;row-gap:28px;padding-right:0}
   .defile ul + ul{display:none}
+  .bande-chiffres .chiffres{flex:1 1 auto;flex-wrap:wrap;justify-content:flex-start;row-gap:6px}
+  .bande-chiffres .chiffres + .chiffres{display:none}
 }
 </style>
 </head>
@@ -499,6 +511,15 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
         <source src="assets/video-site-fr.mp4" type="video/mp4">
       </video>
     </figure>
+  </div>
+</section>
+
+<!-- ============ Réalisations ============ -->
+
+<section class="bloc" id="realisations">
+  <div class="cadre">
+    <p class="repere">Nos réalisations</p>
+    <h2>Ils ont décollé avec nous.</h2>
     <div class="confiance">
       <p>Ils nous font confiance</p>
       <div class="defile">
@@ -542,20 +563,26 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
         </ul>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ============ Réalisations ============ -->
-
-<section class="bloc" id="realisations">
-  <div class="cadre">
-    <p class="repere">Nos réalisations</p>
-    <h2>Ils ont décollé avec nous.</h2>
-    <ul class="chiffres">
-      <li><b>1800<i>+</i></b><span>Campagnes multicanales pilotées</span></li>
-      <li><b>120<i>+</i></b><span>Clients accompagnés</span></li>
-      <li><b>75</b><span>Déploiements CRM réalisés</span></li>
-    </ul>
+    <div class="defile bande-chiffres">
+      <ul class="chiffres">
+        <li><b>2&nbsp;100<i>+</i></b><span>Campagnes multicanales pilotées</span></li>
+        <li><b>130<i>+</i></b><span>Clients accompagnés</span></li>
+        <li><b>95<i>+</i></b><span>Déploiements CRM réalisés</span></li>
+        <li><b>1&nbsp;200<i>+</i></b><span>Campagnes ads réalisées, tous supports confondus</span></li>
+        <li><b>50<i>+</i></b><span>Recrutements réalisés pour nos clients</span></li>
+        <li><b>60<i>+</i></b><span>Formations réalisées en entreprise, en école ou en organisme de formation</span></li>
+        <li class="duree"><b>1 <i class="u">an</i> 8 <i class="u">mois</i></b><span>Durée de vie client moyenne</span></li>
+      </ul>
+      <ul class="chiffres" aria-hidden="true">
+        <li><b>2&nbsp;100<i>+</i></b><span>Campagnes multicanales pilotées</span></li>
+        <li><b>130<i>+</i></b><span>Clients accompagnés</span></li>
+        <li><b>95<i>+</i></b><span>Déploiements CRM réalisés</span></li>
+        <li><b>1&nbsp;200<i>+</i></b><span>Campagnes ads réalisées, tous supports confondus</span></li>
+        <li><b>50<i>+</i></b><span>Recrutements réalisés pour nos clients</span></li>
+        <li><b>60<i>+</i></b><span>Formations réalisées en entreprise, en école ou en organisme de formation</span></li>
+        <li class="duree"><b>1 <i class="u">an</i> 8 <i class="u">mois</i></b><span>Durée de vie client moyenne</span></li>
+      </ul>
+    </div>
     <p class="portee"><b>Du consultant à l’ETI.</b>Tous secteurs, marchés privé et public.</p>
   </div>
 </section>
@@ -567,7 +594,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     <div class="qui-tete">
       <div>
         <p class="repere">Qui sommes-nous</p>
-        <h2>Une société de développement commercial fondée par des directeurs commerciaux.</h2>
+        <h2>Une agence de direction externalisée fondée par des directeurs commerciaux.</h2>
       </div>
       <dl class="trio">
         <div><dt>Qui</dt><dd>Head of Sales, créée par <strong>deux directeurs commerciaux</strong> experts des stratégies digitales B2B.</dd></div>
