@@ -294,15 +294,40 @@ ul,ol{list-style:none}
 .ia{display:grid;grid-template-columns:5fr 7fr;gap:48px 72px;align-items:start;margin-top:var(--espace);padding-top:var(--espace);border-top:1px solid var(--filet-clair)}
 .ia .chapo{margin-top:20px;color:#cfcde3}
 .ia .chapo strong{color:var(--menthe);font-weight:600}
-.ia .photo{margin-top:40px}
-.ia .photo img{aspect-ratio:3/4}
+.signal{margin:40px 0 0;position:relative;color:var(--papier);background:linear-gradient(180deg,#252360 0%,#1c1a4b 58%,#1a1846 100%);clip-path:polygon(0 0,calc(100% - var(--entaille)) 0,100% var(--entaille),100% 100%,0 100%)}
+.radar{position:relative;aspect-ratio:4/3;overflow:hidden;background:radial-gradient(62% 74% at 36% 64%,rgba(30,155,151,.34),rgba(30,155,151,0) 72%)}
+.radar::before,.radar::after{content:"";position:absolute;background:rgba(141,216,211,.14)}
+.radar::before{left:0;right:0;top:64%;height:1px}
+.radar::after{top:0;bottom:0;left:36%;width:1px}
+.radar i{position:absolute;display:block}
+.anneau{left:36%;top:64%;aspect-ratio:1;border:1px solid rgba(141,216,211,.24);border-radius:50%;transform:translate(-50%,-50%)}
+.a1{width:22%}.a2{width:50%}.a3{width:80%}.a4{width:112%}
+.balayage{left:36%;top:64%;width:112%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) rotate(25deg);background:conic-gradient(from 0deg,rgba(141,216,211,0) 0deg,rgba(141,216,211,0) 285deg,rgba(141,216,211,.34) 360deg);animation:balayage 9s linear infinite}
+@keyframes balayage{from{transform:translate(-50%,-50%) rotate(25deg)}to{transform:translate(-50%,-50%) rotate(385deg)}}
+.point{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--menthe)}
+.p1{left:20%;top:30%;opacity:.55}.p2{left:60%;top:80%;opacity:.8}.p3{left:78%;top:52%;opacity:.45}.p4{left:13%;top:76%;opacity:.7}.p5{left:33%;top:18%;opacity:.4}
+.point.chaud{left:52%;top:30%;width:12px;height:12px;margin:-6px 0 0 -6px;background:var(--action);box-shadow:0 0 0 4px rgba(216,180,106,.22)}
+.point.chaud::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--action);animation:echo 2.6s ease-out infinite}
+@keyframes echo{from{transform:scale(1);opacity:.9}to{transform:scale(3.2);opacity:0}}
+.lien{left:52%;top:30%;bottom:0;width:1px;background:linear-gradient(180deg,rgba(216,180,106,.95),rgba(216,180,106,.35))}
+.etiquette{position:absolute;left:calc(52% + 18px);top:30%;transform:translateY(-50%);padding:5px 10px;font-weight:600;font-size:.8125rem;line-height:1.2;color:var(--action);background:rgba(21,20,58,.82);border:1px solid rgba(216,180,106,.55);white-space:nowrap}
+.fiche{position:relative;margin:0;padding:4px 24px 0;border-top:1px solid rgba(216,180,106,.45)}
+.fiche::before{content:"";position:absolute;left:52%;top:0;width:9px;height:9px;margin:-5px 0 0 -4px;border-radius:50%;background:var(--action)}
+.fiche div{display:grid;grid-template-columns:7.4em 1fr;column-gap:18px;align-items:baseline;padding:15px 0;border-top:1px solid rgba(255,255,255,.13)}
+.fiche div:first-child{border-top:0}
+.fiche dt,.fiche dd{margin:0}
+.fiche dt{font:500 italic 1.3125rem/1.25 var(--titre);color:var(--menthe);white-space:nowrap}
+.fiche dd b{display:block;font-weight:600;color:#fff;line-height:1.35}
+.fiche dd span{display:block;margin-top:2px;font-size:.9375rem;line-height:1.4;color:#cfcde3}
+.signal .note{margin:0;padding:2px 24px 18px;text-align:right;font-size:.8125rem;color:rgba(255,255,255,.55)}
+@media (max-width:480px){.fiche{padding-inline:20px}.fiche div{display:block;padding:13px 0 14px}.fiche dt{font-size:1.1875rem;margin-bottom:3px}.signal .note{padding-inline:20px}}
 .ia h4{margin:0 0 14px;font:600 .9375rem/1.3 var(--courant);color:var(--menthe)}
 .signaux{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-bottom:48px}
 .signaux li{padding:14px 0;border-bottom:1px solid var(--filet-clair);color:#fff}
 .apports li{padding:20px 24px;background:var(--indigo);border:1px solid var(--filet-clair);margin-top:12px}
 .apports b{display:block;color:#fff;font-weight:600}
 .apports span{color:#c9c7de}
-@media (max-width:900px){.offres,.ia{grid-template-columns:1fr}.offre{min-height:0}.ia .photo{max-width:420px}}
+@media (max-width:900px){.offres,.ia{grid-template-columns:1fr}.offre{min-height:0}.signal{max-width:440px}}
 @media (max-width:520px){.signaux{grid-template-columns:1fr}}
 </style>
 <section class="bloc sombre approche" id="approche">
@@ -329,7 +354,23 @@ ul,ol{list-style:none}
         <p class="repere">Our differentiator</p>
         <h2>Prospecting augmented by AI &amp; signal detection.</h2>
         <p class="chapo">AI doesn’t replace the rep: it tells them <strong>who to contact, when, and with what message</strong>. We combine both.</p>
-        <figure class="photo"><img src="../assets/ecran-signaux.jpg" width="500" height="667" loading="lazy" alt="Screen showing a prospecting funnel and a results curve"></figure>
+        <figure class="signal">
+          <div class="radar" aria-hidden="true">
+            <i class="anneau a1"></i><i class="anneau a2"></i><i class="anneau a3"></i><i class="anneau a4"></i>
+            <i class="balayage"></i>
+            <i class="point p1"></i><i class="point p2"></i><i class="point p3"></i><i class="point p4"></i><i class="point p5"></i>
+            <i class="lien"></i><i class="point chaud"></i>
+            <span class="etiquette">Funding round</span>
+          </div>
+          <figcaption>
+            <dl class="fiche">
+              <div><dt>Who</dt><dd><b>Sales director</b><span>Software vendor, 120 employees</span></dd></div>
+              <div><dt>When</dt><dd><b>This week</b><span>Round announced 3 days ago</span></dd></div>
+              <div><dt>Which message</dt><dd><b>Structuring the sales team</b><span>after the funding round</span></dd></div>
+            </dl>
+            <p class="note">Illustrative example</p>
+          </figcaption>
+        </figure>
       </div>
       <div>
         <h4>The signals we detect</h4>
