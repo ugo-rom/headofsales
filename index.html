@@ -10,6 +10,9 @@
 <meta name="description" content="Head of Sales : une équipe Sales senior, des signaux d'achat détectés par l'IA et un flux régulier de rendez-vous qualifiés. Prospection externalisée et structuration digitale pour les entreprises B2B.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="canonical" href="https://www.headofsales.fr/">
+<link rel="alternate" hreflang="fr" href="https://www.headofsales.fr/">
+<link rel="alternate" hreflang="en" href="https://www.headofsales.fr/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.headofsales.fr/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Head of Sales">
@@ -86,12 +89,19 @@ ul,ol{list-style:none}
 .entete nav a:hover{color:#fff;border-bottom-color:var(--menthe)}
 .entete .btn{padding:13px 20px;font-size:.75rem}
 .entete .btn .court{display:none}
-@media (max-width:1040px){
+.langues{display:flex;border:1px solid var(--filet-clair);font-size:.75rem;font-weight:700;letter-spacing:.1em;line-height:1}
+.langues > *{display:flex;align-items:center;justify-content:center;min-width:38px;height:38px;padding:0 8px;text-decoration:none}
+.langues span{background:rgba(255,255,255,.14);color:#fff}
+.langues a{color:#c4c2dc}
+.langues a:hover{background:var(--action);color:var(--encre)}
+@media (max-width:1140px){
   .entete .cadre{gap:0 16px;padding-top:12px}
   .entete .btn{margin-left:auto;padding:11px 14px;font-size:.75rem;letter-spacing:.1em}
-  .entete nav{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none}
+  .entete nav{order:3;flex:1 1 calc(100% - 110px);min-width:0;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
+  .langues{order:4;margin-bottom:6px}
+  .langues > *{height:34px}
   .entete nav::-webkit-scrollbar{display:none}
-  .entete nav ul{gap:24px;white-space:nowrap;padding:4px 0 6px}
+  .entete nav ul{gap:24px;white-space:nowrap;padding:4px 28px 6px 0}
   .entete nav a{display:inline-block;padding:8px 0}
   .marque img{height:28px}
 }
@@ -111,6 +121,7 @@ ul,ol{list-style:none}
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+    <div class="langues" role="group" aria-label="Langue du site"><span aria-current="true">FR</span><a href="en/" hreflang="en" lang="en" aria-label="English" data-langue>EN</a></div>
     <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="long">Prendre rendez-vous</span><span class="court">Rendez-vous</span></a>
   </div>
 </header>
@@ -760,9 +771,13 @@ ul,ol{list-style:none}
       <li><a href="#equipe">L’équipe</a></li>
       <li><a href="https://www.linkedin.com/company/head-of-sales-sas/" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Prendre rendez-vous</a></li>
+      <li><a href="en/" hreflang="en" lang="en" data-langue>English</a></li>
     </ul>
     <p>© 2026 Head of Sales. Développement commercial B2B, prospection externalisée et structuration digitale.</p>
   </div>
 </footer>
+<script>
+document.querySelectorAll('a[data-langue]').forEach(function(a){a.addEventListener('click',function(){var id='',seuil=window.innerHeight*.4;document.querySelectorAll('section[id]').forEach(function(s){if(seuil>s.getBoundingClientRect().top)id=s.id});if(id&&id!=='accueil')a.href=a.getAttribute('href').split('#')[0]+'#'+id})});
+</script>
 </body>
 </html>
