@@ -23,7 +23,11 @@ jobs:
             case "$chemin" in *..*) echo "chemin refusé"; exit 1;; esac
             case "$chemin" in assets/*) ;; *) echo "chemin refusé"; exit 1;; esac
             mkdir -p "$(dirname "$chemin")"
-            curl -sSL --fail --retry 3 -o "$chemin" "https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t"
+            : > "$chemin"
+            for morceau in $(echo "$id" | tr '+' ' '); do
+              echo "::add-mask::$morceau"
+              curl -sSL --fail --retry 3 "https://drive.usercontent.google.com/download?id=${morceau}&export=download&confirm=t" >> "$chemin"
+            done
             reel=$(stat -c%s "$chemin")
             echo "$chemin : $reel octets, $(file -b "$chemin" | cut -c1-60)"
             if [ "$taille" != "-" ] && [ "$reel" != "$taille" ]; then echo "taille inattendue"; exit 1; fi
