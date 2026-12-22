@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="only light">
-<meta name="theme-color" content="#15143a">
+<meta name="color-scheme" content="only dark">
+<meta name="theme-color" content="#0b0d10">
 <title>Head of Sales, B2B sales development</title>
-<meta name="claude:search" content="Website of Head of Sales, a B2B sales development company founded by two sales directors. The page presents the two offers (outsourced prospecting and digital structuring with AI), the roadmap, pricing, client references and the team, with buttons to book a call. Dark and ivory layout, large serif headings, meeting photos.">
+<meta name="claude:search" content="Website of Head of Sales, a B2B sales development company founded by two sales directors. The page presents the two offers (outsourced prospecting and digital structuring with AI), the roadmap, pricing, client references, the team and frequently asked questions, with buttons to book a call. Black and gold layout, large serif headings, rounded buttons, meeting photos.">
 <meta name="description" content="Head of Sales: a senior Sales team, buying signals detected by AI and a steady flow of qualified meetings. Outsourced prospecting and digital structuring for B2B companies.">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="canonical" href="https://www.headofsales.fr/en/">
@@ -21,181 +21,540 @@
 <meta property="og:description" content="A senior Sales team, buying signals detected by AI, a steady flow of qualified meetings.">
 <meta property="og:image" content="https://www.headofsales.fr/assets/duo-atelier.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/newsreader-display-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Plan : encre profonde + ivoire, sarcelle du logo en repère, doré réservé à l'action.
-   Titres Cormorant Garamond, texte Hanken Grotesk. Colonnes alignées à gauche, angles vifs,
-   photos entaillées en diagonale (rappel des triangles du logo). */
-@font-face{font-family:"Cormorant Garamond";src:url("../assets/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:"Cormorant Garamond";src:url("../assets/fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Cormorant Garamond";src:url("../assets/fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2");font-weight:500;font-style:italic;font-display:swap}
+/* Plan : grandes bandes nuit et sections claires, titres Newsreader Display en graisse légère,
+   texte Hanken Grotesk, boutons et étiquettes en pastille, filets fins, coins arrondis.
+   Couleurs : noir, doré et blanc. */
+@font-face{font-family:"Newsreader Display";src:url("../assets/fonts/newsreader-display-latin-normal.woff2") format("woff2");font-weight:300 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader Display";src:url("../assets/fonts/newsreader-display-latin-italic.woff2") format("woff2");font-weight:300 600;font-style:italic;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url("../assets/fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 :root{
-  color-scheme:only light;
-  --encre:#15143a; --nuit:#211f52; --indigo:#2c2a66;
-  --papier:#f7f4ec; --blanc:#ffffff;
-  --sarcelle:#13716e; --sarcelle-vive:#1e9b97; --menthe:#8dd8d3;
-  --action:#d8b46a; --action-survol:#e9cf99;
-  --texte:#2b2a45; --gris:#5a5c74; --filet:rgba(33,31,82,.16); --filet-clair:rgba(255,255,255,.18);
-  --titre:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  color-scheme:only dark;
+  --nuit:#0b0d10; --nuit-2:#171b20; --nuit-3:#22282f; --verre:rgba(13,15,18,.86); --halo:#2b2616;
+  --sur-nuit:#ffffff; --texte-nuit:#d5d9de; --doux-nuit:#aab1ba; --filet-nuit:rgba(255,255,255,.13); --vif-nuit:#f2c14e;
+  --fond-1:#111418; --carte-1:#1c2127; --fond-2:#161a1f; --carte-2:#20262d;
+  --sur-jour:#ffffff; --texte-jour:#c9ced5; --doux-jour:#aab1ba; --filet-jour:rgba(255,255,255,.12); --vif-jour:#f2c14e;
+  --contour-jour:rgba(255,255,255,.34); --voile-jour:rgba(255,255,255,.08);
+  --action:#f2c14e; --action-survol:#f6d27a; --sur-action:#111418;
+  --inv-fond:#f2c14e; --inv-titre:#111418; --inv-texte:#332b14; --inv-vif:#111418; --inv-filet:rgba(17,20,24,.24);
+  --radar:201,206,213; --lueur:242,193,78; --chaud:242,193,78;
+  --pied:#07080a;
+  --titre:"Newsreader Display",Georgia,"Times New Roman",serif;
   --courant:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --espace:clamp(72px,9vw,128px); --entaille:clamp(28px,4vw,56px);
+  --marge:clamp(20px,5vw,56px); --espace:clamp(72px,9vw,128px);
+  --r-l:28px; --r-m:20px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--papier);color:var(--texte);font:400 1.0625rem/1.6 var(--courant);-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0;padding:0}
-h1,h2,h3{font-family:var(--titre);font-weight:600;line-height:1.06;letter-spacing:-.012em;text-wrap:balance;font-variant-numeric:lining-nums;color:var(--nuit)}
-h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
-h3{font-size:clamp(1.5rem,2.3vw,1.95rem);line-height:1.14}
-img{max-width:100%;height:auto;display:block}
+html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nuit);color:var(--texte-jour);font:400 1.0625rem/1.6 var(--courant);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,table{margin:0;padding:0}
+h1,h2,h3{font-family:var(--titre);font-weight:380;line-height:1.05;letter-spacing:-.018em;text-wrap:balance;font-variant-numeric:lining-nums;color:var(--c-titre)}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+h3{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.14;letter-spacing:-.01em}
+img,video{max-width:100%;height:auto;display:block}
 a{color:inherit}
 a[href^="mailto:"]{overflow-wrap:anywhere}
 ul,ol{list-style:none}
-:focus-visible{outline:3px solid var(--sarcelle-vive);outline-offset:3px}
-.cadre{width:min(1200px,100% - 48px);margin-inline:auto}
-@media (min-width:1800px){html{font-size:112.5%}.cadre{width:min(1360px,100% - 96px)}}
+:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius:8px}
+.cadre{width:min(1200px,100% - 2*var(--marge));margin-inline:auto}
+@media (min-width:1800px){html{font-size:112.5%}.cadre{width:min(1360px,100% - 2*var(--marge))}}
+
+/* Contextes de couleur : section claire, section claire alternée, bande nuit, carte inversée */
+.bloc,.hero{--c-fond:var(--fond-1);--c-carte:var(--carte-1);--c-titre:var(--sur-jour);--c-texte:var(--texte-jour);--c-doux:var(--doux-jour);--c-filet:var(--filet-jour);--c-vif:var(--vif-jour);--c-contour:var(--contour-jour);--c-voile:var(--voile-jour);background:var(--c-fond);color:var(--c-texte)}
+.bloc.clair{--c-fond:var(--fond-2);--c-carte:var(--carte-2)}
+.bloc.sombre,.hero.sombre{--c-fond:var(--nuit);--c-carte:var(--nuit-2);--c-titre:var(--sur-nuit);--c-texte:var(--texte-nuit);--c-doux:var(--doux-nuit);--c-filet:var(--filet-nuit);--c-vif:var(--vif-nuit);--c-contour:rgba(255,255,255,.36);--c-voile:rgba(255,255,255,.09)}
+.inverse{--c-carte:var(--inv-fond);--c-titre:var(--inv-titre);--c-texte:var(--inv-texte);--c-doux:var(--inv-texte);--c-vif:var(--inv-vif);--c-filet:var(--inv-filet);background:var(--inv-fond);color:var(--inv-texte)}
 .bloc{padding-block:var(--espace)}
-.sombre{background:var(--encre);color:#e6e4f2}
-.sombre h2,.sombre h3{color:#fff}
-.clair{background:var(--blanc)}
-.repere{display:flex;align-items:center;gap:12px;font-weight:600;font-size:.9375rem;color:var(--sarcelle);margin-bottom:20px}
-.repere::before{content:"";width:28px;height:2px;background:currentColor;flex:none}
-.sombre .repere{color:var(--menthe)}
-.chapo{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:58ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:17px 28px;font:600 .8125rem/1.3 var(--courant);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;transition:background-color .2s,color .2s,border-color .2s}
-.btn-action{background:var(--action);color:var(--encre)}
+.repere{display:flex;align-items:center;gap:10px;margin-bottom:22px;font-weight:600;font-size:.9375rem;color:var(--c-vif)}
+.repere::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+.chapo{font-size:clamp(1.125rem,1.55vw,1.3125rem);line-height:1.5;max-width:54ch;color:var(--c-doux)}
+.chapo.petit{margin-top:14px;font-size:1.0625rem}
+.photo{border-radius:var(--r-l);overflow:hidden;background:var(--c-carte)}
+.photo img{width:100%;object-fit:cover}
+.fleche{width:16px;height:16px;flex:none}
+
+/* Boutons en pastille */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;border:1px solid transparent;font:600 1rem/1.2 var(--courant);text-align:center;text-decoration:none;transition:background-color .2s,color .2s,border-color .2s}
+.btn-action{background:var(--action);color:var(--sur-action)}
 .btn-action:hover{background:var(--action-survol)}
-.btn-contour{border-color:rgba(255,255,255,.45);color:#fff}
-.btn-contour:hover{background:#fff;color:var(--encre);border-color:#fff}
-.btn-nuit{background:var(--nuit);color:#fff}
-.btn-nuit:hover{background:var(--indigo)}
-.photo img,.photo video{width:100%;object-fit:cover;clip-path:polygon(0 0,calc(100% - var(--entaille)) 0,100% var(--entaille),100% 100%,0 100%)}
+.btn-contour,.btn-lien{border-color:var(--c-contour);color:var(--c-titre)}
+.btn-contour:hover,.btn-lien:hover{background:var(--c-voile);border-color:var(--c-titre)}
+.btn-petit,.btn-lien{min-height:42px;padding:0 18px;font-size:.9375rem}
+.btn .avatars{display:flex;flex:none;margin-left:-14px}
+.btn .avatars img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--action)}
+.btn .avatars img + img{margin-left:-10px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
 .saut{position:absolute;left:-9999px}
-.saut:focus{left:16px;top:16px;z-index:100;background:#fff;color:var(--encre);padding:12px 16px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.saut:focus{left:16px;top:16px;z-index:100;background:#fff;color:#15143a;padding:12px 16px;border-radius:12px}
+
+/* En-tête : une barre flottante en pastille */
+.entete{position:fixed;inset:12px 0 auto 0;z-index:50;pointer-events:none}
+.barre{pointer-events:auto;position:relative;display:flex;align-items:center;gap:8px;width:min(1240px,100% - 24px);margin-inline:auto;padding:8px 8px 8px 22px;border-radius:999px;background:var(--verre);border:1px solid var(--filet-nuit);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 16px 40px -24px rgba(0,0,0,.7)}
+.marque{display:flex;flex:none;margin-right:auto}
+.marque img{height:30px;width:auto}
+.entete nav{margin-right:auto}
+.entete nav ul{display:flex;gap:2px}
+.entete nav a{display:block;padding:9px 14px;border-radius:999px;color:var(--texte-nuit);font-weight:500;font-size:.9375rem;line-height:1.3;text-decoration:none;white-space:nowrap}
+.entete nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.langues{display:flex;align-items:center;gap:2px;margin-inline:4px;font-size:.8125rem;font-weight:600;line-height:1}
+.langues > *{display:flex;align-items:center;justify-content:center;min-width:36px;height:36px;border-radius:999px;text-decoration:none;color:var(--doux-nuit)}
+.langues span{background:rgba(255,255,255,.14);color:#fff}
+.langues a:hover{background:rgba(255,255,255,.08);color:#fff}
+.entete .btn .court{display:none}
+.menu{display:none}
+.menu summary{list-style:none;display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;cursor:pointer;background:rgba(255,255,255,.1)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary i{position:relative;display:block;width:16px;height:2px;border-radius:2px;background:#fff;transform:translateY(-3px);transition:transform .2s}
+.menu summary i::before{content:"";position:absolute;left:0;top:6px;width:16px;height:2px;border-radius:2px;background:#fff;transition:transform .2s,top .2s}
+.menu[open] summary i{transform:rotate(45deg)}
+.menu[open] summary i::before{top:0;transform:rotate(-90deg)}
+.panneau{position:absolute;left:0;right:0;top:calc(100% + 8px);padding:10px;border-radius:24px;background:var(--nuit-2);border:1px solid var(--filet-nuit);box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+.panneau a{display:block;padding:13px 16px;border-radius:14px;color:#fff;font-weight:500;text-decoration:none}
+.panneau a:hover{background:rgba(255,255,255,.08)}
+.panneau li:last-child{margin-top:6px;padding-top:6px;border-top:1px solid var(--filet-nuit)}
+.panneau li:last-child a{color:var(--doux-nuit)}
+@media (max-width:980px){
+  .entete nav,.entete .langues{display:none}
+  .menu{display:block}
+  .barre{padding-left:18px}
+  .marque img{height:27px}
+}
+@media (max-width:420px){.entete .btn .long{display:none}.entete .btn .court{display:inline}.marque img{height:24px}}
+@media (max-width:340px){.marque img{height:20px}.barre{padding-left:14px;gap:6px}.entete .btn{padding:0 14px}}
+@media (max-height:480px){.entete{position:absolute}}
+
+/* Accueil */
+.hero{position:relative;padding-top:clamp(124px,14vw,176px);text-align:center;background:radial-gradient(880px 520px at 50% -6%,var(--halo) 0%,transparent 70%),var(--nuit)}
+.annonce{display:inline-flex;align-items:center;gap:10px;max-width:100%;padding:7px 8px 7px 16px;border-radius:999px;border:1px solid var(--c-filet);background:rgba(255,255,255,.05);color:#fff;font-weight:600;font-size:.875rem;line-height:1.3;text-align:left;text-decoration:none}
+.annonce .fleche{width:22px;height:22px;padding:4px;border-radius:50%;background:rgba(255,255,255,.12);color:var(--c-vif)}
+.annonce:hover{border-color:var(--c-vif)}
+.hero h1{margin:28px auto 0;font-size:clamp(2.5rem,5.6vw,4.5rem);font-weight:350;line-height:1.02;letter-spacing:-.025em}
+h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
+.hero .chapo{margin:26px auto 0;max-width:46ch;font-size:clamp(1.125rem,1.6vw,1.375rem);color:var(--c-texte)}
+.hero .actions{justify-content:center;margin-top:34px}
+.rassure{margin-top:20px;font-size:.9375rem;color:var(--c-doux)}
+.pour{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:26px;color:var(--c-doux)}
+.pour a{color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:var(--c-vif);text-decoration-thickness:2px;text-underline-offset:6px}
+.pour a:hover{color:var(--c-vif)}
+.hero-media{margin:clamp(48px,6.5vw,84px) auto 0;max-width:1080px;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--c-filet);background:#0e2233;box-shadow:0 60px 120px -60px rgba(0,0,0,.85)}
+.hero-media video{width:100%;aspect-ratio:16/9;object-fit:cover}
+.confiance{padding:clamp(44px,6vw,76px) 0 clamp(56px,7vw,92px)}
+.confiance p{font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--c-doux)}
+.defile{display:flex;margin-top:30px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.defile ul{display:flex;flex:none;align-items:center;gap:clamp(40px,5vw,68px);padding-right:clamp(40px,5vw,68px);animation:defile 70s linear infinite}
+.defile:hover ul{animation-play-state:paused}
+.defile li{flex:none}
+.defile img{max-width:none;opacity:.8}
+@keyframes defile{to{transform:translateX(-100%)}}
+@media (max-width:480px){.hero .actions .btn{flex:1 1 100%}.pour span{flex-basis:100%}}
+
+/* Chiffres */
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;margin-top:clamp(40px,5.5vw,72px)}
+.chiffres li{padding:28px 0 8px;border-top:1px solid var(--c-filet)}
+.chiffres b{display:block;font:350 clamp(3.4rem,6.6vw,5.25rem)/1 var(--titre);letter-spacing:-.025em;font-variant-numeric:lining-nums;color:var(--c-vif)}
+.chiffres b i{font-style:normal}
+.chiffres span{display:block;margin-top:14px;font-weight:600;color:var(--c-titre)}
+.portee{margin-top:clamp(36px,4.5vw,56px);padding-top:26px;border-top:1px solid var(--c-filet);color:var(--c-doux)}
+.portee b{display:block;margin-bottom:4px;font-size:1.3125rem;font-weight:600;line-height:1.3;color:var(--c-titre)}
+@media (max-width:640px){.chiffres{grid-template-columns:1fr}.chiffres li{padding-bottom:26px}}
+
+/* Qui sommes-nous */
+.qui-tete,.constat-grille,.faq-grille{display:grid;grid-template-columns:5fr 7fr;gap:40px 72px;align-items:start}
+.trio > div{display:grid;grid-template-columns:7.2em 1fr;gap:4px 24px;align-items:baseline;padding:22px 0;border-top:1px solid var(--c-filet)}
+.trio > div:last-child{border-bottom:1px solid var(--c-filet)}
+.trio dt{font:400 italic 1.5rem/1.2 var(--titre);color:var(--c-vif)}
+.trio dd strong{font-weight:600;color:var(--c-titre)}
+.qui-bas{display:grid;gap:clamp(32px,4vw,48px);margin-top:clamp(48px,6vw,80px)}
+.duo-fondateurs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.duo-fondateurs .photo{display:grid;grid-template-columns:clamp(104px,13vw,168px) 1fr;align-items:center;border-radius:var(--r-m);border:1px solid var(--c-filet)}
+.duo-fondateurs img{aspect-ratio:1/1;height:100%}
+.duo-fondateurs figcaption{padding:16px clamp(16px,2.4vw,28px)}
+.duo-fondateurs b{display:block;font:400 clamp(1.3rem,2vw,1.6rem)/1.15 var(--titre);letter-spacing:-.01em;color:var(--c-titre)}
+.duo-fondateurs span{display:block;margin-top:4px;font-size:.9rem;font-weight:600;color:var(--c-vif)}
+.duo-fondateurs em{display:block;margin-top:8px;font-style:normal;font-size:.9375rem;line-height:1.4;color:var(--c-doux)}
+.gages{order:-1;display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px}
+.gages li{padding-top:22px;border-top:1px solid var(--c-filet)}
+.gages b{display:block;font:380 clamp(2.2rem,3.6vw,3rem)/1 var(--titre);letter-spacing:-.02em;color:var(--c-vif)}
+.gages span{display:block;margin-top:10px;line-height:1.4;color:var(--c-doux)}
+
+/* Périmètre */
+.perimetre-tete,.offre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
+.perimetre-tete .photo img,.offre-tete .photo img,.comparatif .photo img{aspect-ratio:3/2}
+.perimetre-tete .chapo,.offre-tete .chapo,.constat .chapo,.ia .chapo,.faq-grille .chapo{margin-top:20px}
+.piliers{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--c-filet)}
+.piliers > div{display:grid;grid-template-columns:4fr 8fr;gap:14px 48px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--c-filet)}
+.piliers h3{font-size:clamp(1.6rem,2.6vw,2.1rem)}
+.piliers ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}
+.piliers li,.abc li{position:relative;padding-left:22px}
+.piliers li::before,.abc li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;border-radius:2px;background:var(--c-vif)}
+
+/* Constat */
+.faits li{padding:26px 0;border-top:1px solid var(--c-filet)}
+.faits li:last-child{border-bottom:1px solid var(--c-filet)}
+.faits h3{font-size:clamp(1.45rem,2.2vw,1.8rem)}
+.faits p{margin-top:8px;max-width:52ch;color:var(--c-doux)}
+
+/* Approche et IA */
+.approche h2{max-width:26ch}
+.offres{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:clamp(36px,5vw,64px)}
+.offre{display:flex;flex-direction:column;gap:14px;min-height:320px;padding:clamp(26px,3.4vw,44px);border-radius:var(--r-l);background:var(--c-carte);border:1px solid var(--c-filet)}
+.offre .rang{font-weight:600;font-size:.9375rem;color:var(--c-vif)}
+.offre h3{font-size:clamp(1.9rem,3vw,2.6rem)}
+.offre strong{font-weight:600;color:var(--c-titre)}
+.offre .pied{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:end;margin-top:auto;padding-top:28px}
+.offre .pied b{grid-column:1;font:400 italic 1.5rem/1.2 var(--titre);color:var(--c-vif)}
+.offre .pied span{grid-column:1;font-size:.9375rem;color:var(--c-doux)}
+.offre .pied a{grid-column:2;grid-row:1 / span 2;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--c-contour);color:var(--c-titre);font-weight:600;font-size:.9375rem;text-decoration:none;white-space:nowrap}
+.offre .pied a:hover{background:var(--c-voile);border-color:var(--c-titre)}
+.ia{display:grid;grid-template-columns:6fr 6fr;gap:48px 72px;align-items:start;margin-top:var(--espace);padding-top:var(--espace);border-top:1px solid var(--c-filet)}
+.ia .chapo strong{font-weight:600;color:var(--c-vif)}
+.signal{position:relative;margin:0;border-radius:var(--r-l);overflow:hidden;background:var(--c-carte);border:1px solid var(--c-filet);color:#fff}
+.radar{position:relative;aspect-ratio:4/3;overflow:hidden;background:radial-gradient(62% 74% at 36% 64%,rgba(var(--lueur),.3),rgba(var(--lueur),0) 72%)}
+.radar::before,.radar::after{content:"";position:absolute;background:rgba(var(--radar),.14)}
+.radar::before{left:0;right:0;top:64%;height:1px}
+.radar::after{top:0;bottom:0;left:36%;width:1px}
+.radar i{position:absolute;display:block}
+.anneau{left:36%;top:64%;aspect-ratio:1;border:1px solid rgba(var(--radar),.24);border-radius:50%;transform:translate(-50%,-50%)}
+.a1{width:22%}.a2{width:50%}.a3{width:80%}.a4{width:112%}
+.balayage{left:36%;top:64%;width:112%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) rotate(25deg);background:conic-gradient(from 0deg,rgba(var(--radar),0) 0deg,rgba(var(--radar),0) 285deg,rgba(var(--radar),.32) 360deg);animation:balayage 9s linear infinite}
+@keyframes balayage{from{transform:translate(-50%,-50%) rotate(25deg)}to{transform:translate(-50%,-50%) rotate(385deg)}}
+.point{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:rgb(var(--radar))}
+.p1{left:20%;top:30%;opacity:.55}.p2{left:60%;top:80%;opacity:.8}.p3{left:78%;top:52%;opacity:.45}.p4{left:13%;top:76%;opacity:.7}.p5{left:33%;top:18%;opacity:.4}
+.point.chaud{left:52%;top:30%;width:12px;height:12px;margin:-6px 0 0 -6px;background:rgb(var(--chaud));box-shadow:0 0 0 4px rgba(var(--chaud),.22)}
+.point.chaud::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid rgb(var(--chaud));animation:echo 2.6s ease-out infinite}
+@keyframes echo{from{transform:scale(1);opacity:.9}to{transform:scale(3.2);opacity:0}}
+.lien{left:52%;top:30%;bottom:0;width:1px;background:linear-gradient(180deg,rgba(var(--chaud),.95),rgba(var(--chaud),.35))}
+.etiquette{position:absolute;left:calc(52% + 18px);top:30%;transform:translateY(-50%);padding:6px 12px;border-radius:999px;font-weight:600;font-size:.8125rem;line-height:1.2;color:rgb(var(--chaud));background:var(--verre);border:1px solid rgba(var(--chaud),.55);white-space:nowrap}
+.fiche{position:relative;margin:0;padding:4px 24px 0;border-top:1px solid rgba(var(--chaud),.45)}
+.fiche::before{content:"";position:absolute;left:52%;top:0;width:9px;height:9px;margin:-5px 0 0 -4px;border-radius:50%;background:rgb(var(--chaud))}
+.fiche div{display:grid;grid-template-columns:7.4em 1fr;column-gap:18px;align-items:baseline;padding:15px 0;border-top:1px solid var(--c-filet)}
+.fiche div:first-child{border-top:0}
+.fiche dt,.fiche dd{margin:0}
+.fiche dt{font:400 italic 1.3125rem/1.25 var(--titre);color:var(--c-vif);white-space:nowrap}
+.fiche dd b{display:block;font-weight:600;line-height:1.35;color:#fff}
+.fiche dd span{display:block;margin-top:2px;font-size:.9375rem;line-height:1.4;color:var(--c-doux)}
+.signal .note{margin:0;padding:2px 24px 18px;text-align:right;font-size:.8125rem;color:rgba(255,255,255,.55)}
+.ia h4{margin:40px 0 16px;font:600 .9375rem/1.3 var(--courant);color:var(--c-vif)}
+.signaux{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.signaux li{padding:9px 16px;border-radius:999px;border:1px solid var(--c-filet);background:rgba(255,255,255,.05);color:#fff;font-weight:500;font-size:.9688rem;line-height:1.3}
+.apports li{padding:22px 0;border-top:1px solid var(--c-filet)}
+.apports li:last-child{border-bottom:1px solid var(--c-filet)}
+.ia .apports{margin-top:-6px}
+.apports b{display:block;font:400 1.5rem/1.2 var(--titre);letter-spacing:-.01em;color:#fff}
+.apports span{display:block;margin-top:6px;color:var(--c-doux)}
+@media (max-width:480px){.fiche{padding-inline:20px}.fiche div{display:block;padding:13px 0 14px}.fiche dt{font-size:1.1875rem;margin-bottom:3px}.signal .note{padding-inline:20px}}
+
+/* Offres en détail */
+.offre-tete h2{font-size:clamp(2.4rem,5.2vw,4.25rem)}
+.sous-titre{margin-top:clamp(56px,7vw,96px);max-width:30ch;font-size:clamp(1.7rem,2.8vw,2.4rem)}
+.dispositif{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:32px}
+.dispositif li{padding:22px 0 26px;border-top:1px solid var(--c-filet)}
+.dispositif b{display:block;font-size:1.125rem;font-weight:600;line-height:1.35;color:var(--c-titre)}
+.dispositif span{display:block;margin-top:6px;color:var(--c-doux)}
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:32px}
+.route .phase{grid-row:1;justify-self:start;margin-bottom:4px;padding:7px 14px;border-radius:999px;font-weight:600;font-size:.875rem;line-height:1.3}
+.route .phase.setup{grid-column:1 / 3;background:var(--c-carte);border:1px solid var(--c-filet);color:var(--c-titre)}
+.route .phase.deploiement{grid-column:3 / 6;background:var(--inv-fond);border:1px solid var(--inv-fond);color:var(--inv-titre)}
+.route .etape{grid-row:2;padding:22px 20px 24px;border-radius:var(--r-m);background:var(--c-carte);border:1px solid var(--c-filet)}
+.route .etape time{display:block;font-weight:600;font-size:.875rem;color:var(--c-vif)}
+.route .etape h4{margin:8px 0 10px;font:400 1.5rem/1.1 var(--titre);letter-spacing:-.01em;color:var(--c-titre)}
+.route .etape p{font-size:.9688rem;line-height:1.5;color:var(--c-doux)}
+.route-notes{display:flex;flex-wrap:wrap;gap:8px 48px;margin-top:28px;font-size:.9688rem;color:var(--c-doux)}
+.route-notes b,.phases-note b{font-weight:600;color:var(--c-titre)}
+.prix{display:grid;grid-template-columns:7fr 5fr;gap:20px;align-items:start;margin-top:32px}
+.prix.tjm{align-items:stretch}
+.prix-carte,.en-sus{border-radius:var(--r-l);border:1px solid var(--c-filet);padding:clamp(26px,3.4vw,44px)}
+.prix-carte{background:var(--c-carte)}
+.prix-carte.inverse{border-color:transparent}
+.prix-carte small{display:block;font-size:.95rem;color:var(--c-doux)}
+.prix-carte.inverse small{font-weight:600;color:var(--c-vif)}
+.prix-carte .montant{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:8px 0 14px}
+.prix-carte .montant b{font:350 clamp(3.2rem,6vw,4.75rem)/1 var(--titre);letter-spacing:-.025em;font-variant-numeric:lining-nums;white-space:nowrap;color:var(--c-titre)}
+.prix-carte .montant span{font-weight:600;color:var(--c-vif)}
+.prix-carte > p{font-size:.9688rem;color:var(--c-doux)}
+.prix-carte > p + p{margin-top:8px}
+.prix-carte p strong{font-weight:600;color:var(--c-titre)}
+.prix-carte .plus{margin:26px 0 4px;padding-top:22px;border-top:1px solid var(--c-filet);font:600 .9375rem/1.3 var(--courant);color:var(--c-vif)}
+.grille li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 12px;padding:13px 0;border-bottom:1px solid var(--c-filet)}
+.grille li:last-child{border-bottom:0;padding-bottom:0}
+.grille span{font-weight:500;color:var(--c-titre)}
+.grille em{font-style:normal;font-weight:600;white-space:nowrap;color:var(--c-titre)}
+.en-sus h4{margin:0 0 6px;font:600 .9375rem/1.3 var(--courant);color:var(--c-vif)}
+.en-sus li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:18px 0;border-bottom:1px solid var(--c-filet)}
+.en-sus li b{display:block;font-weight:600;color:var(--c-titre)}
+.en-sus li span{font-size:.95rem;color:var(--c-doux)}
+.en-sus li em{font-style:normal;font-weight:600;white-space:nowrap;color:var(--c-titre)}
+.en-sus .note{margin-top:18px;font-size:.9rem;color:var(--c-doux)}
+.abc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.abc article{padding:clamp(22px,2.8vw,34px);border-radius:var(--r-l);background:var(--c-carte);border:1px solid var(--c-filet)}
+.abc article.inverse{border-color:transparent}
+.abc .lettre{font:400 italic 3rem/1 var(--titre);color:var(--c-vif)}
+.abc h4{margin:14px 0 16px;font:400 1.6rem/1.12 var(--titre);letter-spacing:-.01em;color:var(--c-titre)}
+.abc li{padding-block:10px;border-top:1px solid var(--c-filet);font-size:.9688rem;color:var(--c-texte)}
+.abc li::before{top:calc(10px + .72em)}
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:32px}
+.phases li{display:flex;flex-direction:column;align-items:flex-start;padding-top:24px;border-top:1px solid var(--c-filet)}
+.phases .n{font-weight:600;font-size:.875rem;color:var(--c-vif)}
+.phases h4{margin:8px 0 10px;font:400 1.6rem/1.12 var(--titre);letter-spacing:-.01em;color:var(--c-titre)}
+.phases p{color:var(--c-doux)}
+.phases time{margin-top:16px;padding:6px 12px;border-radius:999px;border:1px solid var(--c-filet);font-weight:600;font-size:.8125rem;line-height:1.3;color:var(--c-titre)}
+.phases-note{margin-top:28px;color:var(--c-doux)}
+
+/* Comparatif */
+.comparatif-grille{display:grid;grid-template-columns:4fr 8fr;gap:40px 64px;align-items:start}
+.comparatif .photo{margin-top:36px}
+.tableau-defile{overflow-x:auto;border-radius:var(--r-l);border:1px solid var(--c-filet);background:var(--c-carte)}
+.comparatif table{width:100%;min-width:560px;border-collapse:collapse;font-size:1rem}
+.comparatif th,.comparatif td{text-align:left;vertical-align:top;padding:20px 22px;border-bottom:1px solid var(--c-filet)}
+.comparatif tbody tr:last-child > *{border-bottom:0}
+.comparatif thead th{font:400 1.5rem/1.12 var(--titre);letter-spacing:-.01em;color:var(--c-titre)}
+.comparatif thead th small{display:block;margin-bottom:6px;font:600 .875rem/1.4 var(--courant);letter-spacing:0;color:var(--c-vif)}
+.comparatif tbody th{font-weight:600;font-size:.9375rem;white-space:nowrap;color:var(--c-vif)}
+.comparatif tbody td{color:var(--c-titre)}
+.comparatif .o2{background:var(--inv-fond);color:var(--inv-titre);border-bottom-color:var(--inv-filet)}
+.comparatif thead th.o2{color:var(--inv-titre)}
+.comparatif thead th.o2 small{color:var(--inv-vif)}
+@media (max-width:640px){
+  .tableau-defile{border:0;border-radius:0;background:none;overflow:visible}
+  .comparatif table{min-width:0}
+  .comparatif thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+  .comparatif tbody tr{display:block;padding:22px 0;border-bottom:1px solid var(--c-filet)}
+  .comparatif tbody tr:first-child{padding-top:0}
+  .comparatif tbody th{display:block;padding:0 0 10px;border:0;white-space:normal;font-size:1rem}
+  .comparatif tbody td{display:block;margin-top:8px;padding:12px 16px;border:1px solid var(--c-filet);border-radius:14px;background:var(--c-carte)}
+  .comparatif tbody td.o2{border-color:transparent;background:var(--inv-fond)}
+  .comparatif tbody td::before{content:attr(data-label);display:block;margin-bottom:2px;font-weight:600;font-size:.8125rem;color:var(--c-vif)}
+  .comparatif tbody td.o2::before{color:var(--inv-vif)}
+}
+
+/* Équipe */
+.profil{display:grid;grid-template-columns:4fr 8fr;gap:36px 72px;align-items:start;margin-top:clamp(40px,5vw,64px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--c-filet)}
+.profil .photo img{aspect-ratio:1/1}
+.profil h3{font-size:clamp(2.2rem,3.8vw,3.1rem)}
+.profil .fonction{margin-top:8px;font-weight:600;color:var(--c-vif)}
+.specialites{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.specialites li{padding:7px 14px;border-radius:999px;background:var(--c-carte);border:1px solid var(--c-filet);font-size:.9rem;font-weight:600;line-height:1.3;color:var(--c-titre)}
+.specialites small{font-size:1em;font-weight:400;color:var(--c-doux)}
+.btn-lien{margin-top:18px}
+.profil .bio{margin-top:22px;max-width:62ch;font-size:1.125rem;color:var(--c-titre)}
+.profil .bio + .bio{margin-top:14px;font-size:1.0625rem;color:var(--c-doux)}
+.role{margin-top:26px;max-width:62ch;padding:20px 24px;border-radius:var(--r-m);background:var(--c-carte);border:1px solid var(--c-filet)}
+.role b{display:block;font-weight:600;color:var(--c-titre)}
+.role span{color:var(--c-doux)}
+.reperes-chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin-top:32px}
+.reperes-chiffres li{padding-top:16px;border-top:1px solid var(--c-filet)}
+.reperes-chiffres b{display:block;font:380 2.3rem/1 var(--titre);letter-spacing:-.02em;font-variant-numeric:lining-nums;white-space:nowrap;color:var(--c-vif)}
+.reperes-chiffres span{display:block;margin-top:8px;font-size:.9rem;line-height:1.4;color:var(--c-doux)}
+.parcours{margin-top:36px}
+.parcours h4{margin:0 0 4px;font:600 .9375rem/1.3 var(--courant);color:var(--c-vif)}
+.parcours li{display:grid;grid-template-columns:104px 180px 1fr;gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--c-filet);font-size:.99rem}
+.parcours time{font-variant-numeric:tabular-nums;color:var(--c-doux)}
+.parcours b{font-weight:600;color:var(--c-titre)}
+.parcours span{color:var(--c-doux)}
+.parcours span strong{font-weight:600;color:var(--c-texte)}
+.profil .courriel{display:inline-block;margin-top:26px;font-weight:600;color:var(--c-titre);text-decoration-color:var(--c-vif);text-decoration-thickness:2px;text-underline-offset:6px}
+.formation{margin-top:16px;font-size:.95rem;color:var(--c-doux)}
+
+/* Questions fréquentes */
+.faq-grille .btn{margin-top:28px}
+.faq details{border-top:1px solid var(--c-filet)}
+.faq details:last-child{border-bottom:1px solid var(--c-filet)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;cursor:pointer;font:400 clamp(1.3rem,1.9vw,1.55rem)/1.2 var(--titre);letter-spacing:-.01em;color:var(--c-titre)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:16px;height:16px;background:linear-gradient(var(--c-titre),var(--c-titre)) center/100% 1.5px no-repeat,linear-gradient(var(--c-titre),var(--c-titre)) center/1.5px 100% no-repeat;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{color:var(--c-vif)}
+.faq details p{max-width:62ch;padding:0 40px 26px 0;color:var(--c-doux)}
+
+/* Contact */
+.contact h2{max-width:14ch;font-size:clamp(2.6rem,6.4vw,5rem);font-weight:350;line-height:1;letter-spacing:-.025em}
+.contact-grille{display:grid;grid-template-columns:6fr 6fr;gap:48px 72px;align-items:start}
+.contact .chapo{margin:26px 0 32px;max-width:44ch;color:var(--c-texte)}
+.coordonnees{padding:clamp(24px,3.2vw,40px);border-radius:var(--r-l);background:var(--c-carte);border:1px solid var(--c-filet)}
+.coordonnees > div{padding:20px 0;border-bottom:1px solid var(--c-filet)}
+.coordonnees > div:first-child{padding-top:0}
+.coordonnees > div:last-child{padding-bottom:0;border-bottom:0}
+.coordonnees dt{margin-bottom:10px;font-weight:600;font-size:.9375rem;color:var(--c-vif)}
+.coordonnees dd{color:#fff}
+.coordonnees dd + dd{margin-top:6px}
+.coordonnees dd small{display:block;font-size:.9rem;color:var(--c-doux)}
+.coordonnees dd.personne{display:flex;align-items:center;gap:14px}
+.coordonnees dd.personne + dd.personne{margin-top:14px}
+.coordonnees dd.personne img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none}
+.coordonnees a{font-weight:600;text-underline-offset:5px}
+.coordonnees address{font-style:normal;font-size:.99rem;color:var(--c-texte)}
+.coordonnees address b{font-weight:600;color:#fff}
+
+/* Pied de page */
+.pied-page{background:var(--pied);color:var(--doux-nuit);font-size:.95rem}
+.pied-page .cadre{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;padding-block:36px}
+.pied-page img{height:28px;width:auto}
+.pied-page ul{display:flex;flex-wrap:wrap;gap:8px 26px;margin-left:auto}
+.pied-page a{color:var(--texte-nuit);text-decoration:none}
+.pied-page a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.pied-page p{width:100%;padding-top:20px;border-top:1px solid var(--filet-nuit)}
+
+@media (max-width:900px){
+  .qui-tete,.constat-grille,.faq-grille,.perimetre-tete,.offre-tete,.offres,.ia,.prix,.comparatif-grille,.profil,.contact-grille{grid-template-columns:1fr}
+  .offre{min-height:0}
+  .perimetre-tete .photo,#offre-2 .offre-tete .photo{order:2}
+  .signal{max-width:520px}
+  .piliers > div{grid-template-columns:1fr}
+  .dispositif{grid-template-columns:1fr 1fr}
+  .abc,.phases{grid-template-columns:1fr}
+  .phases{gap:28px 0}
+  .route{grid-template-columns:1fr}
+  .route .phase,.route .etape{grid-row:auto;grid-column:1 !important}
+  .route .phase{margin:16px 0 0}
+  .route .phase.setup{margin-top:0}
+  .profil .photo{max-width:340px}
+  .reperes-chiffres{grid-template-columns:1fr 1fr;row-gap:24px}
+  .parcours li{grid-template-columns:96px 1fr}
+  .parcours li span{grid-column:1 / -1}
+  .comparatif .photo{max-width:520px}
+  .pied-page ul{margin-left:0}
+}
+@media (max-width:560px){
+  .dispositif,.piliers ul{grid-template-columns:1fr}
+  .gages{grid-template-columns:1fr;gap:20px 0}
+  .trio > div{grid-template-columns:1fr}
+  .offre .pied{grid-template-columns:1fr}
+  .offre .pied a{grid-column:1;grid-row:auto;justify-self:start;margin-top:14px}
+  .faq details p{padding-right:0}
+}
+@media (max-width:760px){.duo-fondateurs{grid-template-columns:1fr}}
+@media (max-width:420px){.reperes-chiffres b{font-size:1.9rem;white-space:normal}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .defile{-webkit-mask-image:none;mask-image:none}
+  .defile ul{flex:1 1 auto;flex-wrap:wrap;justify-content:center;row-gap:28px;padding-right:0}
+  .defile ul + ul{display:none}
+}
 </style>
 </head>
 <body>
 <a class="saut" href="#contenu">Skip to content</a>
 
 <!-- ============ En-tête ============ -->
-<style>
-.entete{position:sticky;top:0;z-index:50;background:var(--encre);border-bottom:1px solid var(--filet-clair)}
-.entete .cadre{display:flex;align-items:center;gap:32px;min-height:76px;flex-wrap:wrap}
-.marque img{height:34px;width:auto}
-.entete nav{margin-left:auto}
-.entete nav ul{display:flex;gap:30px}
-.entete nav a{color:#d9d7ea;text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 0;border-bottom:2px solid transparent}
-.entete nav a:hover{color:#fff;border-bottom-color:var(--menthe)}
-.entete .btn{padding:13px 20px;font-size:.75rem}
-.entete .btn .court{display:none}
-.langues{display:flex;border:1px solid var(--filet-clair);font-size:.75rem;font-weight:700;letter-spacing:.1em;line-height:1}
-.langues > *{display:flex;align-items:center;justify-content:center;min-width:38px;height:38px;padding:0 8px;text-decoration:none}
-.langues span{background:rgba(255,255,255,.14);color:#fff}
-.langues a{color:#c4c2dc}
-.langues a:hover{background:var(--action);color:var(--encre)}
-@media (max-width:1140px){
-  .entete .cadre{gap:0 16px;padding-top:12px}
-  .entete .btn{margin-left:auto;padding:11px 14px;font-size:.75rem;letter-spacing:.1em}
-  .entete nav{order:3;flex:1 1 calc(100% - 110px);min-width:0;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
-  .langues{order:4;margin-bottom:6px}
-  .langues > *{height:34px}
-  .entete nav::-webkit-scrollbar{display:none}
-  .entete nav ul{gap:24px;white-space:nowrap;padding:4px 28px 6px 0}
-  .entete nav a{display:inline-block;padding:8px 0}
-  .marque img{height:28px}
-}
-@media (max-width:420px){.entete .btn .long{display:none}.entete .btn .court{display:inline}}
-@media (max-width:360px){.marque img{height:24px}}
-@media (max-height:500px){.entete{position:static}}
-</style>
+
 <header class="entete">
-  <div class="cadre">
+  <div class="barre">
     <a class="marque" href="#accueil" aria-label="Head of Sales, back to top"><img src="../assets/logo-blanc.png" alt="Head of Sales" width="640" height="134"></a>
     <nav aria-label="Main navigation">
       <ul>
-        <li><a href="#qui-sommes-nous">About us</a></li>
         <li><a href="#approche">Our offers</a></li>
+        <li><a href="#comparatif">Pricing</a></li>
         <li><a href="#realisations">Track record</a></li>
         <li><a href="#equipe">The team</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
     <div class="langues" role="group" aria-label="Site language"><a href="../" hreflang="fr" lang="fr" aria-label="Français" data-langue>FR</a><span aria-current="true">EN</span></div>
-    <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="long">Book a call</span><span class="court">Book a call</span></a>
+    <a class="btn btn-action btn-petit" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="long">Book a call</span><span class="court">Book a call</span></a>
+    <details class="menu">
+      <summary aria-label="Menu"><i></i></summary>
+      <div class="panneau">
+        <ul>
+          <li><a href="#approche">Our offers</a></li>
+          <li><a href="#comparatif">Pricing</a></li>
+          <li><a href="#realisations">Track record</a></li>
+          <li><a href="#equipe">The team</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="../" hreflang="fr" lang="fr" data-langue>Français</a></li>
+        </ul>
+      </div>
+    </details>
   </div>
 </header>
 
 <main id="contenu">
 
 <!-- ============ Accueil ============ -->
-<style>
-.hero{background:radial-gradient(1100px 620px at 88% -12%,#34317a 0%,rgba(52,49,122,0) 62%),var(--encre);color:#e6e4f2;padding-top:clamp(56px,8vw,112px)}
-.hero h1{color:#fff;font-size:clamp(2.75rem,7.2vw,6rem);line-height:.98;letter-spacing:-.02em}
-.hero-bas{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:end;margin-top:clamp(28px,4vw,48px)}
-.hero-bas .chapo{color:#cfcde3}
-.actions{display:flex;flex-wrap:wrap;gap:14px}
-.fondateurs{display:flex;align-items:center;gap:16px;margin-top:28px;color:#cfcde3;text-decoration:none}
-.fondateurs .avatars{display:flex;flex:none}
-.fondateurs img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--encre)}
-.fondateurs img + img{margin-left:-14px}
-.fondateurs b{color:#fff;font-weight:600}
-.fondateurs small{display:block;font-size:.9rem;color:#b9b7d1}
-.fondateurs:hover b{text-decoration:underline;text-underline-offset:5px}
-.hero-media{margin-top:clamp(40px,6vw,80px);margin-bottom:calc(-1 * clamp(80px,12vw,180px));position:relative;z-index:2}
-.hero-media img,.hero-media video{aspect-ratio:16/9;object-position:50% 30%;box-shadow:0 40px 80px -40px rgba(10,9,40,.7)}
-.hero-media video{display:block;height:auto;background:#0e2233}
-.hero-suite{height:clamp(80px,12vw,180px);background:var(--papier)}
-@media (max-width:1000px){.hero-bas{grid-template-columns:1fr;align-items:start}}
-@media (max-width:420px){.fondateurs{flex-direction:column;align-items:flex-start;gap:10px}}
-</style>
-<section class="hero" id="accueil">
+
+<section class="hero sombre" id="accueil">
   <div class="cadre">
-    <h1>The sales leadership and digital strategy team.</h1>
-    <div class="hero-bas">
-      <div>
-        <p class="chapo">A senior Sales team, buying signals detected by AI, a steady flow of qualified meetings. Outsourced prospecting &amp; digital structuring.</p>
-        <a class="fondateurs" href="#equipe">
-          <span class="avatars"><img src="../assets/romain-zimmermann.jpg" width="56" height="56" alt=""><img src="../assets/ugo-ziller.jpg" width="56" height="56" alt=""></span>
-          <span><b>Romain Zimmermann</b> and <b>Ugo Ziller</b><small>Sales directors, co-founders of Head of Sales</small></span>
-        </a>
-      </div>
-      <div class="actions">
-        <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Book a call</a>
-        <a class="btn btn-contour" href="#approche">See our two offers</a>
-      </div>
+    <a class="annonce" href="#ia"><span>AI-powered prospecting: see how it works</span><svg class="fleche" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <h1>The sales leadership <em>and digital strategy team.</em></h1>
+    <p class="chapo">A senior Sales team prospects for you or trains your teams. AI detects the buying signals. You get a steady flow of qualified meetings.</p>
+    <div class="actions">
+      <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="avatars"><img src="../assets/romain-zimmermann.jpg" width="34" height="34" alt=""><img src="../assets/ugo-ziller.jpg" width="34" height="34" alt=""></span>Book a call</a>
+      <a class="btn btn-contour" href="#approche">See our two offers</a>
     </div>
-    <figure class="hero-media photo" id="video">
+    <p class="rassure">A first 30-minute call to frame your challenges.</p>
+    <p class="pour"><span>For your teams</span><a href="#vente">Sales</a><a href="#marketing">Marketing</a><a href="#rh">HR</a><a href="#direction">Management</a></p>
+    <figure class="hero-media" id="video">
       <video controls playsinline preload="metadata" poster="../assets/duo-atelier.jpg" width="1920" height="1080" aria-label="Head of Sales presentation video, 38 seconds">
         <source src="../assets/video-site-en.mp4" type="video/mp4">
       </video>
     </figure>
+    <div class="confiance">
+      <p>They trust us</p>
+      <div class="defile">
+        <ul>
+        <li><img src="../assets/logos/mono/seeqle.png" width="89" height="44" alt="Seeqle"></li>
+        <li><img src="../assets/logos/mono/visio-compte.png" width="69" height="44" alt="Visio Compte"></li>
+        <li><img src="../assets/logos/mono/nl-associes.png" width="48" height="44" alt="NL &amp; Associés"></li>
+        <li><img src="../assets/logos/mono/h2sys.png" width="68" height="44" alt="H2SYS"></li>
+        <li><img src="../assets/logos/mono/wattvalue.png" width="106" height="41" alt="WattValue"></li>
+        <li><img src="../assets/logos/mono/beyond-performance.png" width="83" height="44" alt="Beyond Performance"></li>
+        <li><img src="../assets/logos/mono/ananke.png" width="107" height="40" alt="Ananke"></li>
+        <li><img src="../assets/logos/mono/rh-lab.png" width="42" height="44" alt="RH Lab."></li>
+        <li><img src="../assets/logos/mono/hocoia.png" width="155" height="28" alt="Hocoia"></li>
+        <li><img src="../assets/logos/mono/riverton.png" width="143" height="30" alt="Riverton"></li>
+        <li><img src="../assets/logos/mono/steerfox.png" width="132" height="32" alt="Steerfox"></li>
+        <li><img src="../assets/logos/mono/alf.png" width="98" height="44" alt="alf"></li>
+        <li><img src="../assets/logos/mono/ontbo.png" width="118" height="36" alt="ontbo"></li>
+        <li><img src="../assets/logos/mono/d-xperts.png" width="129" height="33" alt="D-Xperts"></li>
+        <li><img src="../assets/logos/mono/campus-contern.png" width="145" height="30" alt="Campus Contern"></li>
+        <li><img src="../assets/logos/mono/biomire.png" width="134" height="32" alt="BioMire"></li>
+        <li><img src="../assets/logos/mono/legalfinder.png" width="125" height="34" alt="LegalFinder"></li>
+        </ul>
+        <ul aria-hidden="true">
+        <li><img src="../assets/logos/mono/seeqle.png" width="89" height="44" alt=""></li>
+        <li><img src="../assets/logos/mono/visio-compte.png" width="69" height="44" alt=""></li>
+        <li><img src="../assets/logos/mono/nl-associes.png" width="48" height="44" alt=""></li>
+        <li><img src="../assets/logos/mono/h2sys.png" width="68" height="44" alt=""></li>
+        <li><img src="../assets/logos/mono/wattvalue.png" width="106" height="41" alt=""></li>
+        <li><img src="../assets/logos/mono/beyond-performance.png" width="83" height="44" alt=""></li>
+        <li><img src="../assets/logos/mono/ananke.png" width="107" height="40" alt=""></li>
+        <li><img src="../assets/logos/mono/rh-lab.png" width="42" height="44" alt=""></li>
+        <li><img src="../assets/logos/mono/hocoia.png" width="155" height="28" alt=""></li>
+        <li><img src="../assets/logos/mono/riverton.png" width="143" height="30" alt=""></li>
+        <li><img src="../assets/logos/mono/steerfox.png" width="132" height="32" alt=""></li>
+        <li><img src="../assets/logos/mono/alf.png" width="98" height="44" alt=""></li>
+        <li><img src="../assets/logos/mono/ontbo.png" width="118" height="36" alt=""></li>
+        <li><img src="../assets/logos/mono/d-xperts.png" width="129" height="33" alt=""></li>
+        <li><img src="../assets/logos/mono/campus-contern.png" width="145" height="30" alt=""></li>
+        <li><img src="../assets/logos/mono/biomire.png" width="134" height="32" alt=""></li>
+        <li><img src="../assets/logos/mono/legalfinder.png" width="125" height="34" alt=""></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
-<div class="hero-suite" aria-hidden="true"></div>
+
+<!-- ============ Réalisations ============ -->
+
+<section class="bloc" id="realisations">
+  <div class="cadre">
+    <p class="repere">Our track record</p>
+    <h2>They took off with us.</h2>
+    <ul class="chiffres">
+      <li><b>1800<i>+</i></b><span>Multichannel campaigns run</span></li>
+      <li><b>120<i>+</i></b><span>Clients supported</span></li>
+      <li><b>75</b><span>CRM rollouts delivered</span></li>
+    </ul>
+    <p class="portee"><b>From solo consultants to mid-caps.</b>All sectors, private and public markets.</p>
+  </div>
+</section>
 
 <!-- ============ Qui sommes-nous ============ -->
-<style>
-.qui{padding-top:clamp(48px,6vw,88px)}
-.qui-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:start}
-.trio > div{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:22px 0;border-top:1px solid var(--filet)}
-.trio > div:last-child{border-bottom:1px solid var(--filet)}
-.trio dt{font:500 italic 1.75rem/1.1 var(--titre);color:var(--sarcelle)}
-.trio dd strong{color:var(--nuit);font-weight:600}
-.qui-bas{display:grid;grid-template-columns:7fr 5fr;gap:40px 72px;align-items:start;margin-top:clamp(48px,6vw,88px)}
-.duo-fondateurs{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.duo-fondateurs img{aspect-ratio:1/1}
-.duo-fondateurs figcaption{margin-top:16px}
-.duo-fondateurs figcaption b{display:block;font:600 clamp(1.5rem,2.3vw,1.95rem)/1.1 var(--titre);color:var(--nuit)}
-.duo-fondateurs figcaption span{display:block;margin-top:6px;font-weight:600;font-size:.9375rem;color:var(--sarcelle)}
-.duo-fondateurs figcaption em{display:block;font-style:normal;color:var(--gris);font-size:.975rem}
-.gages li{padding:22px 0;border-top:1px solid var(--filet)}
-.gages li:last-child{border-bottom:1px solid var(--filet)}
-.gages b{display:block;font:600 clamp(2rem,3.4vw,2.9rem)/1 var(--titre);color:var(--nuit);font-variant-numeric:lining-nums}
-.gages span{color:var(--gris)}
-@media (max-width:900px){.qui-tete,.qui-bas{grid-template-columns:1fr}.trio > div{grid-template-columns:1fr}}
-</style>
-<section class="bloc qui" id="qui-sommes-nous">
+
+<section class="bloc clair qui" id="qui-sommes-nous">
   <div class="cadre">
     <div class="qui-tete">
       <div>
@@ -223,19 +582,8 @@ ul,ol{list-style:none}
 </section>
 
 <!-- ============ Notre périmètre ============ -->
-<style>
-.perimetre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
-.perimetre-tete .photo img{aspect-ratio:3/2}
-.perimetre-tete .chapo{margin-top:20px;color:var(--gris)}
-.piliers{display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px;margin-top:clamp(40px,5vw,72px)}
-.piliers > div{padding-top:22px;border-top:2px solid var(--nuit)}
-.piliers h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:10px}
-.piliers li{position:relative;padding:9px 0 9px 20px;font-size:.99rem;border-bottom:1px solid var(--filet)}
-.piliers li::before{content:"";position:absolute;left:0;top:1.2em;width:8px;height:2px;background:var(--sarcelle-vive)}
-@media (max-width:900px){.perimetre-tete{grid-template-columns:1fr}.piliers{grid-template-columns:1fr 1fr;row-gap:36px}}
-@media (max-width:520px){.piliers{grid-template-columns:1fr}}
-</style>
-<section class="bloc clair" id="perimetre">
+
+<section class="bloc" id="perimetre">
   <div class="cadre">
     <div class="perimetre-tete">
       <figure class="photo"><img src="../assets/duo-salon.jpg" width="1280" height="853" loading="lazy" alt="Romain Zimmermann and Ugo Ziller talking on a sofa, with laptops and a tablet"></figure>
@@ -246,24 +594,17 @@ ul,ol{list-style:none}
       </div>
     </div>
     <div class="piliers">
-      <div><h3>Sales</h3><ul><li>Automated multichannel prospecting</li><li>CRM set up or optimized</li><li>Dashboards and automated follow-ups</li><li>More meetings and signed deals</li></ul></div>
-      <div><h3>Marketing</h3><ul><li>SEO, ad campaigns, posts</li><li>Website and digital presentation created or optimized</li><li>Better visibility</li><li>More inbound leads</li></ul></div>
-      <div><h3>HR</h3><ul><li>Effective sourcing of active and passive candidates</li><li>More qualified candidates</li><li>A stronger employer brand</li><li>Faster hiring, lower turnover</li></ul></div>
-      <div><h3>Management</h3><ul><li>Visibility across all your KPIs</li><li>Better use of your time</li><li>Better budgeting</li><li>Optimal business steering</li></ul></div>
+      <div id="vente"><h3>Sales</h3><ul><li>Automated multichannel prospecting</li><li>CRM set up or optimized</li><li>Dashboards and automated follow-ups</li><li>More meetings and signed deals</li></ul></div>
+      <div id="marketing"><h3>Marketing</h3><ul><li>SEO, ad campaigns, posts</li><li>Website and digital presentation created or optimized</li><li>Better visibility</li><li>More inbound leads</li></ul></div>
+      <div id="rh"><h3>HR</h3><ul><li>Effective sourcing of active and passive candidates</li><li>More qualified candidates</li><li>A stronger employer brand</li><li>Faster hiring, lower turnover</li></ul></div>
+      <div id="direction"><h3>Management</h3><ul><li>Visibility across all your KPIs</li><li>Better use of your time</li><li>Better budgeting</li><li>Optimal business steering</li></ul></div>
     </div>
   </div>
 </section>
 
 <!-- ============ Le constat ============ -->
-<style>
-.constat-grille{display:grid;grid-template-columns:5fr 7fr;gap:48px 72px;align-items:start}
-.constat .chapo{margin-top:20px;color:var(--gris)}
-.faits li{padding:30px 0;border-top:1px solid var(--filet)}
-.faits li:last-child{border-bottom:1px solid var(--filet)}
-.faits p{margin-top:10px;color:var(--gris);max-width:52ch}
-@media (max-width:900px){.constat-grille{grid-template-columns:1fr}}
-</style>
-<section class="bloc constat" id="constat">
+
+<section class="bloc clair constat" id="constat">
   <div class="cadre constat-grille">
     <div>
       <p class="repere">The challenge</p>
@@ -279,83 +620,47 @@ ul,ol{list-style:none}
 </section>
 
 <!-- ============ Notre approche + différenciateur ============ -->
-<style>
-.approche h2{max-width:28ch}
-.offres{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:clamp(36px,5vw,64px)}
-.offre{display:flex;flex-direction:column;gap:16px;padding:clamp(28px,3.6vw,48px);min-height:340px}
-.offre .rang{font-weight:600;font-size:.9375rem}
-.offre h3{font-size:clamp(1.9rem,3vw,2.6rem)}
-.offre .pied{margin-top:auto;padding-top:24px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between}
-.offre .pied a{font-weight:600;text-underline-offset:5px}
-.offre-papier{background:var(--papier);color:var(--texte)}
-.offre-papier h3{color:var(--nuit)}
-.offre-papier .rang,.offre-papier .pied b{color:var(--sarcelle)}
-.offre-indigo{background:var(--indigo);color:#e6e4f2;border:1px solid var(--filet-clair)}
-.offre-indigo .rang,.offre-indigo .pied b{color:var(--menthe)}
-.offre .pied span{opacity:.75}
-.ia{display:grid;grid-template-columns:5fr 7fr;gap:48px 72px;align-items:start;margin-top:var(--espace);padding-top:var(--espace);border-top:1px solid var(--filet-clair)}
-.ia .chapo{margin-top:20px;color:#cfcde3}
-.ia .chapo strong{color:var(--menthe);font-weight:600}
-.signal{margin:40px 0 0;position:relative;color:var(--papier);background:linear-gradient(180deg,#252360 0%,#1c1a4b 58%,#1a1846 100%);clip-path:polygon(0 0,calc(100% - var(--entaille)) 0,100% var(--entaille),100% 100%,0 100%)}
-.radar{position:relative;aspect-ratio:4/3;overflow:hidden;background:radial-gradient(62% 74% at 36% 64%,rgba(30,155,151,.34),rgba(30,155,151,0) 72%)}
-.radar::before,.radar::after{content:"";position:absolute;background:rgba(141,216,211,.14)}
-.radar::before{left:0;right:0;top:64%;height:1px}
-.radar::after{top:0;bottom:0;left:36%;width:1px}
-.radar i{position:absolute;display:block}
-.anneau{left:36%;top:64%;aspect-ratio:1;border:1px solid rgba(141,216,211,.24);border-radius:50%;transform:translate(-50%,-50%)}
-.a1{width:22%}.a2{width:50%}.a3{width:80%}.a4{width:112%}
-.balayage{left:36%;top:64%;width:112%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) rotate(25deg);background:conic-gradient(from 0deg,rgba(141,216,211,0) 0deg,rgba(141,216,211,0) 285deg,rgba(141,216,211,.34) 360deg);animation:balayage 9s linear infinite}
-@keyframes balayage{from{transform:translate(-50%,-50%) rotate(25deg)}to{transform:translate(-50%,-50%) rotate(385deg)}}
-.point{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--menthe)}
-.p1{left:20%;top:30%;opacity:.55}.p2{left:60%;top:80%;opacity:.8}.p3{left:78%;top:52%;opacity:.45}.p4{left:13%;top:76%;opacity:.7}.p5{left:33%;top:18%;opacity:.4}
-.point.chaud{left:52%;top:30%;width:12px;height:12px;margin:-6px 0 0 -6px;background:var(--action);box-shadow:0 0 0 4px rgba(216,180,106,.22)}
-.point.chaud::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--action);animation:echo 2.6s ease-out infinite}
-@keyframes echo{from{transform:scale(1);opacity:.9}to{transform:scale(3.2);opacity:0}}
-.lien{left:52%;top:30%;bottom:0;width:1px;background:linear-gradient(180deg,rgba(216,180,106,.95),rgba(216,180,106,.35))}
-.etiquette{position:absolute;left:calc(52% + 18px);top:30%;transform:translateY(-50%);padding:5px 10px;font-weight:600;font-size:.8125rem;line-height:1.2;color:var(--action);background:rgba(21,20,58,.82);border:1px solid rgba(216,180,106,.55);white-space:nowrap}
-.fiche{position:relative;margin:0;padding:4px 24px 0;border-top:1px solid rgba(216,180,106,.45)}
-.fiche::before{content:"";position:absolute;left:52%;top:0;width:9px;height:9px;margin:-5px 0 0 -4px;border-radius:50%;background:var(--action)}
-.fiche div{display:grid;grid-template-columns:7.4em 1fr;column-gap:18px;align-items:baseline;padding:15px 0;border-top:1px solid rgba(255,255,255,.13)}
-.fiche div:first-child{border-top:0}
-.fiche dt,.fiche dd{margin:0}
-.fiche dt{font:500 italic 1.3125rem/1.25 var(--titre);color:var(--menthe);white-space:nowrap}
-.fiche dd b{display:block;font-weight:600;color:#fff;line-height:1.35}
-.fiche dd span{display:block;margin-top:2px;font-size:.9375rem;line-height:1.4;color:#cfcde3}
-.signal .note{margin:0;padding:2px 24px 18px;text-align:right;font-size:.8125rem;color:rgba(255,255,255,.55)}
-@media (max-width:480px){.fiche{padding-inline:20px}.fiche div{display:block;padding:13px 0 14px}.fiche dt{font-size:1.1875rem;margin-bottom:3px}.signal .note{padding-inline:20px}}
-.ia h4{margin:0 0 14px;font:600 .9375rem/1.3 var(--courant);color:var(--menthe)}
-.signaux{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-bottom:48px}
-.signaux li{padding:14px 0;border-bottom:1px solid var(--filet-clair);color:#fff}
-.apports li{padding:20px 24px;background:var(--indigo);border:1px solid var(--filet-clair);margin-top:12px}
-.apports b{display:block;color:#fff;font-weight:600}
-.apports span{color:#c9c7de}
-@media (max-width:900px){.offres,.ia{grid-template-columns:1fr}.offre{min-height:0}.signal{max-width:440px}}
-@media (max-width:520px){.signaux{grid-template-columns:1fr}}
-</style>
+
 <section class="bloc sombre approche" id="approche">
   <div class="cadre">
     <p class="repere">Our approach</p>
-    <h2>Two complementary offers, one goal: a flow of qualified meetings.</h2>
+    <h2>Two complementary offers, one goal: <em>a flow of qualified meetings.</em></h2>
     <div class="offres">
-      <article class="offre offre-papier">
+      <article class="offre">
         <p class="rang">Offer 1</p>
         <h3>Outsourced prospecting</h3>
         <p>We prospect <strong>for you</strong>. A HoS team runs your AI-augmented multichannel campaigns and delivers qualified meetings.</p>
-        <p class="pied"><b>We do it for you.</b><span>Monthly package, 3-month commitment</span><a href="#offre-1">See the details</a></p>
+        <p class="pied"><b>We do it for you.</b><span>Monthly package, 3-month commitment</span><a href="#offre-1">See the details<svg class="fleche" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
       </article>
-      <article class="offre offre-indigo">
+      <article class="offre">
         <p class="rang">Offer 2</p>
         <h3>Digital &amp; AI structuring</h3>
         <p>We equip and <strong>train your teams</strong>: setting up the tools &amp; AI, testing, then transferring skills so you become autonomous.</p>
-        <p class="pied"><b>We make you autonomous.</b><span>Day rate</span><a href="#offre-2">See the details</a></p>
+        <p class="pied"><b>We make you autonomous.</b><span>Day rate</span><a href="#offre-2">See the details<svg class="fleche" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
       </article>
     </div>
-
     <div class="ia" id="ia">
       <div>
         <p class="repere">Our differentiator</p>
         <h2>Prospecting augmented by AI &amp; signal detection.</h2>
         <p class="chapo">AI doesn’t replace the rep: it tells them <strong>who to contact, when, and with what message</strong>. We combine both.</p>
+        <h4>The signals we detect</h4>
+        <ul class="signaux">
+          <li>Fundraising</li>
+          <li>Key hires</li>
+          <li>Tooling changes</li>
+          <li>Appointments &amp; moves</li>
+          <li>Headcount growth</li>
+          <li>Engagement with your content</li>
+        </ul>
+        <h4>What AI does for you</h4>
+        <ul class="apports">
+          <li><b>Sourcing &amp; enrichment</b><span>Targeted, fresh, GDPR-compliant databases.</span></li>
+          <li><b>Scoring &amp; prioritization</b><span>The hottest accounts rise to the top first.</span></li>
+          <li><b>Personalization at scale</b><span>The right message, tailored to the signal, no copy-paste.</span></li>
+        </ul>
+      </div>
+      <div>
         <figure class="signal">
           <div class="radar" aria-hidden="true">
             <i class="anneau a1"></i><i class="anneau a2"></i><i class="anneau a3"></i><i class="anneau a4"></i>
@@ -374,84 +679,12 @@ ul,ol{list-style:none}
           </figcaption>
         </figure>
       </div>
-      <div>
-        <h4>The signals we detect</h4>
-        <ul class="signaux">
-          <li>Fundraising</li>
-          <li>Key hires</li>
-          <li>Tooling changes</li>
-          <li>Appointments &amp; moves</li>
-          <li>Headcount growth</li>
-          <li>Engagement with your content</li>
-        </ul>
-        <h4>What AI does for you</h4>
-        <ul class="apports">
-          <li><b>Sourcing &amp; enrichment</b><span>Targeted, fresh, GDPR-compliant databases.</span></li>
-          <li><b>Scoring &amp; prioritization</b><span>The hottest accounts rise to the top first.</span></li>
-          <li><b>Personalization at scale</b><span>The right message, tailored to the signal, no copy-paste.</span></li>
-        </ul>
-      </div>
     </div>
   </div>
 </section>
 
 <!-- ============ Offre 1 ============ -->
-<style>
-.offre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
-.offre-tete .chapo{margin-top:20px;color:var(--gris)}
-.offre-tete .photo img{aspect-ratio:3/2}
-.sous-titre{margin-top:clamp(56px,7vw,96px);max-width:34ch;font-size:clamp(1.7rem,2.7vw,2.35rem)}
-.dispositif{display:grid;grid-template-columns:1fr 1fr;gap:0 72px;margin-top:32px;counter-reset:etape}
-.dispositif li{counter-increment:etape;display:grid;grid-template-columns:52px 1fr;gap:4px 12px;padding:22px 0;border-top:1px solid var(--filet)}
-.dispositif li::before{content:counter(etape,decimal-leading-zero);font:500 italic 1.5rem/1.2 var(--titre);color:var(--sarcelle);font-variant-numeric:lining-nums;grid-row:span 2}
-.dispositif b{font-weight:600;color:var(--nuit);font-size:1.125rem}
-.dispositif span{color:var(--gris);grid-column:2}
-.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px;margin-top:32px}
-.route .phase{grid-row:1;font-weight:600;font-size:.875rem;color:var(--nuit);padding:0 0 12px;border-bottom:2px solid var(--nuit);margin-bottom:28px}
-.route .phase.setup{grid-column:1 / 3}
-.route .phase.deploiement{grid-column:3 / 6;border-color:var(--sarcelle-vive);color:var(--sarcelle)}
-.route .etape{grid-row:2}
-.route .etape time{display:block;font-weight:600;font-size:.875rem;color:var(--sarcelle)}
-.route .etape h4{margin:6px 0 10px;font:600 1.55rem/1.1 var(--titre);color:var(--nuit)}
-.route .etape p{color:var(--gris);font-size:.975rem;line-height:1.5}
-.route-notes{display:flex;flex-wrap:wrap;gap:8px 48px;margin-top:36px;padding-top:20px;border-top:1px solid var(--filet);font-size:.975rem;color:var(--gris)}
-.route-notes b{color:var(--sarcelle);font-weight:600}
-.prix{display:grid;grid-template-columns:5fr 7fr;gap:32px 72px;align-items:start;margin-top:32px}
-.prix-carte{background:var(--blanc);border:1px solid var(--filet);padding:clamp(28px,3.6vw,44px)}
-.prix-carte small{display:block;color:var(--gris);font-size:.95rem}
-.prix-carte .montant{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:6px 0 10px;color:var(--nuit)}
-.prix-carte .montant b{font:600 clamp(3.4rem,6.5vw,5.25rem)/1 var(--titre);font-variant-numeric:lining-nums;letter-spacing:-.02em;white-space:nowrap}
-.prix-carte .montant span{font-weight:600;color:var(--sarcelle)}
-.prix-carte p + p{margin-top:16px;padding-top:16px;border-top:1px solid var(--filet);color:var(--gris);font-size:.975rem}
-.prix-carte p strong{color:var(--sarcelle);font-weight:600}
-.prix-carte .plus{margin:22px 0 2px;padding-top:20px;border-top:1px solid var(--filet);font:600 .9375rem/1.3 var(--courant);color:var(--sarcelle)}
-.grille li{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--filet)}
-.grille li:last-child{border-bottom:0;padding-bottom:0}
-.grille span{color:var(--nuit);font-weight:600}
-.grille span small{font-weight:400}
-.grille em{font-style:normal;font-weight:600;color:var(--nuit);white-space:nowrap}
-.prix.tjm{grid-template-columns:7fr 5fr;gap:24px;align-items:stretch}
-@media (max-width:900px){.prix.tjm{grid-template-columns:1fr}}
-.prix-carte.nuit{background:var(--nuit);border-color:var(--nuit);color:#d6d4e6}
-.prix-carte.nuit small{color:var(--menthe);font-weight:600}
-.prix-carte.nuit .montant{color:#fff}
-.prix-carte.nuit .montant span{color:var(--menthe)}
-.prix-carte.nuit p + p{border-top-color:var(--filet-clair);color:#b9b7d1}
-.en-sus h4{margin:0 0 6px;font:600 .9375rem/1.3 var(--courant);color:var(--sarcelle)}
-.en-sus li{display:flex;justify-content:space-between;gap:24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--filet)}
-.en-sus li b{display:block;color:var(--nuit);font-weight:600}
-.en-sus li span{color:var(--gris);font-size:.95rem}
-.en-sus li em{font-style:normal;font-weight:600;color:var(--nuit);white-space:nowrap}
-.en-sus .note{margin-top:18px;color:var(--gris);font-size:.9rem}
-@media (max-width:900px){
-  .offre-tete,.dispositif,.prix{grid-template-columns:1fr}
-  .route{grid-template-columns:1fr}
-  .route .phase,.route .etape{grid-row:auto;grid-column:1 !important}
-  .route .phase{margin:28px 0 20px}
-  .route .phase.setup{margin-top:0}
-  .route .etape{padding:0 0 22px}
-}
-</style>
+
 <section class="bloc" id="offre-1">
   <div class="cadre">
     <div class="offre-tete">
@@ -462,7 +695,6 @@ ul,ol{list-style:none}
       </div>
       <figure class="photo"><img src="../assets/rendez-vous.jpg" width="1280" height="853" loading="lazy" alt="Ugo Ziller and an executive reviewing results on a document and a laptop"></figure>
     </div>
-
     <h3 class="sous-titre">An all-inclusive service, run by your HoS team.</h3>
     <ol class="dispositif">
       <li><b>Strategic assessment</b><span>Business model, content, market, personas, KPIs, and the strategy that follows.</span></li>
@@ -472,7 +704,6 @@ ul,ol{list-style:none}
       <li><b>CRM setup</b><span>Lead setup and tracking, structured lead nurturing.</span></li>
       <li><b>Weekly check-in &amp; monitoring</b><span>Reporting, KPIs, brainstorming, follow-ups and feedback guaranteed.</span></li>
     </ol>
-
     <h3 class="sous-titre">A 2-week setup, then multichannel deployment.</h3>
     <div class="route">
       <p class="phase setup">Setup, 2 weeks</p>
@@ -484,7 +715,6 @@ ul,ol{list-style:none}
       <div class="etape" style="grid-column:5"><time>Month 3</time><h4>Acceleration</h4><p>Continuous optimization of targeting and messaging. Steady flow of meetings + scoping of next steps.</p></div>
     </div>
     <p class="route-notes"><span><b>Weekly check-in:</b> KPIs, field feedback, prioritization</span><span><b>Review, month 3:</b> mission review &amp; scope for what’s next</span></p>
-
     <h3 class="sous-titre">A transparent monthly package, all-inclusive.</h3>
     <div class="prix">
       <div class="prix-carte">
@@ -517,28 +747,7 @@ ul,ol{list-style:none}
 </section>
 
 <!-- ============ Offre 2 ============ -->
-<style>
-.abc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
-.abc article{padding:clamp(24px,3vw,36px);background:var(--papier)}
-.abc article.final{background:var(--nuit);color:#e6e4f2}
-.abc .lettre{font:500 italic 2.4rem/1 var(--titre);color:var(--sarcelle)}
-.abc .final .lettre{color:var(--menthe)}
-.abc h4{margin:14px 0 14px;font:600 1.6rem/1.12 var(--titre);color:var(--nuit)}
-.abc .final h4{color:#fff}
-.abc li{position:relative;padding:7px 0 7px 20px;font-size:.99rem}
-.abc li::before{content:"";position:absolute;left:0;top:1.05em;width:8px;height:2px;background:var(--sarcelle-vive)}
-.abc .final li::before{background:var(--menthe)}
-.phases{margin-top:32px}
-.phases li{display:grid;grid-template-columns:110px 260px 1fr auto;gap:8px 32px;align-items:baseline;padding:26px 0;border-top:1px solid var(--filet)}
-.phases li:last-child{border-bottom:1px solid var(--filet)}
-.phases .n{font-weight:600;font-size:.9375rem;color:var(--sarcelle)}
-.phases h4{margin:0;font:600 1.7rem/1.1 var(--titre);color:var(--nuit)}
-.phases p{color:var(--gris)}
-.phases time{font-weight:600;color:var(--sarcelle);white-space:nowrap}
-.phases-note{margin-top:22px;color:var(--gris);font-size:.975rem}
-.phases-note b{color:var(--sarcelle);font-weight:600}
-@media (max-width:900px){.abc{grid-template-columns:1fr}.phases li{grid-template-columns:1fr;gap:6px}}
-</style>
+
 <section class="bloc clair" id="offre-2">
   <div class="cadre">
     <div class="offre-tete">
@@ -549,9 +758,8 @@ ul,ol{list-style:none}
         <p class="chapo">We set up your sales machine (tools, AI, signals), test it with you, then train your teams to make them autonomous.</p>
       </div>
     </div>
-
     <h3 class="sous-titre">Tools, test, training: a complete skills transfer.</h3>
-    <p class="chapo" style="margin-top:14px;color:var(--gris)">To bring modern, AI-augmented prospecting in-house.</p>
+    <p class="chapo petit">To bring modern, AI-augmented prospecting in-house.</p>
     <div class="abc">
       <article>
         <p class="lettre">A</p>
@@ -563,13 +771,12 @@ ul,ol{list-style:none}
         <h4>Test &amp; calibration</h4>
         <ul><li>Guided pilot campaigns</li><li>A/B testing of targeting &amp; messaging</li><li>Tuning of scoring &amp; signals</li><li>Definition of tracking KPIs</li></ul>
       </article>
-      <article class="final">
+      <article class="final inverse">
         <p class="lettre">C</p>
         <h4>Training &amp; autonomy</h4>
         <ul><li>Sales team training</li><li>Documented sales playbook</li><li>AI &amp; copywriting best practices</li><li>Onboarding follow-up</li></ul>
       </article>
     </div>
-
     <h3 class="sous-titre">Three phases to autonomy.</h3>
     <ol class="phases">
       <li><span class="n">Phase 1</span><h4>Diagnosis</h4><p>Audit of the stack, processes and content. Scoping of targets, signals to track and objectives.</p><time>Weeks 1–2</time></li>
@@ -577,7 +784,6 @@ ul,ol{list-style:none}
       <li><span class="n">Phase 3</span><h4>Training &amp; handover</h4><p>Team training, playbook handover, AI best practices, then onboarding follow-up until autonomy.</p><time>Weeks 7–8</time></li>
     </ol>
     <p class="phases-note"><b>Format &amp; duration tailored</b> to your maturity; billed at a day rate, based on the number of days agreed.</p>
-
     <h3 class="sous-titre">A day rate, on a sliding scale.</h3>
     <div class="prix tjm">
       <div class="prix-carte">
@@ -590,7 +796,7 @@ ul,ol{list-style:none}
           <li><span>5 days a week</span><em>€700 / day</em></li>
         </ul>
       </div>
-      <div class="prix-carte nuit">
+      <div class="prix-carte inverse">
         <small>Training</small>
         <p class="montant"><b>€1,500</b><span>excl. VAT / day</span></p>
         <p>Training your teams, sales playbook and AI best practices.</p>
@@ -601,33 +807,7 @@ ul,ol{list-style:none}
 </section>
 
 <!-- ============ Comparatif ============ -->
-<style>
-.comparatif-grille{display:grid;grid-template-columns:4fr 8fr;gap:40px 72px;align-items:start}
-.comparatif .photo{margin-top:36px}
-.comparatif .photo img{aspect-ratio:3/2}
-.tableau-defile{overflow-x:auto}
-.comparatif table{width:100%;min-width:560px;border-collapse:collapse;font-size:1rem}
-.comparatif th,.comparatif td{text-align:left;vertical-align:top;padding:20px 22px;border-bottom:1px solid var(--filet)}
-.comparatif thead th{font:600 1.5rem/1.12 var(--titre);color:var(--nuit);background:var(--blanc);border-bottom:0}
-.comparatif thead th small{display:block;font:600 .875rem/1.4 var(--courant);color:var(--sarcelle);margin-bottom:6px}
-.comparatif thead th:first-child{background:none}
-.comparatif thead th.o2{background:var(--nuit);color:#fff}
-.comparatif thead th.o2 small{color:var(--menthe)}
-.comparatif tbody th{font-weight:600;color:var(--sarcelle);font-size:.9375rem;white-space:nowrap;padding-left:0}
-.comparatif tbody td{background:var(--blanc)}
-.comparatif tbody td.o2{background:var(--indigo);color:#fff;border-bottom-color:var(--filet-clair)}
-@media (max-width:900px){.comparatif-grille{grid-template-columns:1fr}}
-@media (max-width:640px){
-  .comparatif table{min-width:0}
-  .comparatif thead{position:absolute;left:-9999px}
-  .comparatif tbody tr{display:block;padding:22px 0;border-bottom:1px solid var(--filet)}
-  .comparatif tbody tr:first-child{padding-top:0}
-  .comparatif tbody th{display:block;padding:0 0 10px;border:0;white-space:normal;font-size:1rem}
-  .comparatif tbody td{display:block;padding:12px 16px;border:0}
-  .comparatif tbody td::before{content:attr(data-label);display:block;font-weight:600;font-size:.8125rem;color:var(--sarcelle);margin-bottom:2px}
-  .comparatif tbody td.o2::before{color:var(--menthe)}
-}
-</style>
+
 <section class="bloc comparatif" id="comparatif">
   <div class="cadre comparatif-grille">
     <div>
@@ -652,92 +832,12 @@ ul,ol{list-style:none}
   </div>
 </section>
 
-<!-- ============ Réalisations ============ -->
-<style>
-.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;margin-top:clamp(36px,5vw,64px)}
-.chiffres li{padding:26px 0;border-top:2px solid var(--nuit)}
-.chiffres b{display:block;font:600 clamp(3.4rem,7vw,5.75rem)/.95 var(--titre);color:var(--nuit);font-variant-numeric:lining-nums;letter-spacing:-.02em}
-.chiffres b i{font-style:normal;color:var(--sarcelle-vive)}
-.chiffres span{display:block;margin-top:10px;color:var(--gris)}
-.confiance{margin-top:clamp(48px,6vw,80px)}
-.confiance h3{font:600 .9375rem/1.3 var(--courant);color:var(--sarcelle);letter-spacing:0}
-.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 36px;align-items:center;margin-top:28px}
-.logos li{display:flex;align-items:center;justify-content:center;height:56px}
-.logos img{max-height:44px;max-width:100%;width:auto}
-@media (max-width:900px){.logos{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:640px){.chiffres{grid-template-columns:1fr}}
-</style>
-<section class="bloc clair" id="realisations">
-  <div class="cadre">
-    <p class="repere">Our track record</p>
-    <h2>They took off with us.</h2>
-    <ul class="chiffres">
-      <li><b>1800<i>+</i></b><span>Multichannel campaigns run</span></li>
-      <li><b>120<i>+</i></b><span>Clients supported</span></li>
-      <li><b>75</b><span>CRM rollouts delivered</span></li>
-    </ul>
-    <div class="confiance">
-      <h3>They trust us</h3>
-      <ul class="logos">
-        <li><img src="../assets/logos/seeqle.png" width="107" height="56" loading="lazy" alt="Seeqle"></li>
-        <li><img src="../assets/logos/visio-compte.png" width="82" height="55" loading="lazy" alt="Visio Compte"></li>
-        <li><img src="../assets/logos/nl-associes.png" width="64" height="60" loading="lazy" alt="NL &amp; Associés"></li>
-        <li><img src="../assets/logos/h2sys.png" width="106" height="67" loading="lazy" alt="H2SYS"></li>
-        <li><img src="../assets/logos/wattvalue.png" width="158" height="64" loading="lazy" alt="WattValue"></li>
-        <li><img src="../assets/logos/beyond-performance.png" width="128" height="70" loading="lazy" alt="Beyond Performance"></li>
-        <li><img src="../assets/logos/ananke.png" width="149" height="60" loading="lazy" alt="Ananke"></li>
-        <li><img src="../assets/logos/rh-lab.png" width="77" height="79" loading="lazy" alt="RH Lab."></li>
-        <li><img src="../assets/logos/hocoia.png" width="124" height="29" loading="lazy" alt="Hocoia"></li>
-        <li><img src="../assets/logos/riverton.png" width="173" height="41" loading="lazy" alt="Riverton"></li>
-        <li><img src="../assets/logos/steerfox.png" width="161" height="42" loading="lazy" alt="Steerfox"></li>
-        <li><img src="../assets/logos/alf.png" width="109" height="51" loading="lazy" alt="alf"></li>
-        <li><img src="../assets/logos/ontbo.png" width="155" height="52" loading="lazy" alt="ontbo"></li>
-        <li><img src="../assets/logos/d-xperts.png" width="176" height="50" loading="lazy" alt="D-Xperts"></li>
-        <li><img src="../assets/logos/campus-contern.png" width="178" height="41" loading="lazy" alt="Campus Contern"></li>
-        <li><img src="../assets/logos/biomire.png" width="168" height="46" loading="lazy" alt="BioMire"></li>
-        <li><img src="../assets/logos/legalfinder.png" width="175" height="53" loading="lazy" alt="LegalFinder"></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <!-- ============ L'équipe ============ -->
-<style>
-.profil{display:grid;grid-template-columns:4fr 8fr;gap:36px 72px;align-items:start;padding-top:clamp(40px,5vw,64px);margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--filet)}
-.profil .photo img{aspect-ratio:1/1}
-.profil h3{font-size:clamp(2.2rem,3.8vw,3.1rem)}
-.profil .fonction{margin-top:8px;font-weight:600;color:var(--sarcelle)}
-.specialites{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.specialites li{padding:6px 12px;background:var(--blanc);border:1px solid var(--filet);font-size:.9rem;font-weight:600;line-height:1.3;color:var(--nuit)}
-.specialites small{font-size:1em;font-weight:400;color:var(--gris)}
-.btn-lien{margin-top:16px;padding:11px 16px;font-size:.75rem;letter-spacing:.12em;border-color:var(--nuit);color:var(--nuit)}
-.btn-lien:hover{background:var(--nuit);color:#fff}
-.profil .bio{margin-top:20px;font-size:1.125rem;max-width:62ch}
-.profil .bio + .bio{margin-top:14px;font-size:1.0625rem;color:var(--gris)}
-.role{margin-top:26px;padding:20px 24px;background:var(--blanc);border-left:3px solid var(--sarcelle-vive);max-width:62ch}
-.role b{display:block;font-weight:600;color:var(--nuit)}
-.role span{color:var(--gris)}
-.reperes-chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin-top:30px}
-.reperes-chiffres li{padding-top:14px;border-top:2px solid var(--nuit)}
-.reperes-chiffres b{display:block;font:600 2.3rem/1 var(--titre);color:var(--nuit);font-variant-numeric:lining-nums;white-space:nowrap}
-.reperes-chiffres span{display:block;margin-top:8px;font-size:.9rem;line-height:1.4;color:var(--gris)}
-.parcours{margin-top:34px}
-.parcours h4{margin:0 0 4px;font:600 .9375rem/1.3 var(--courant);color:var(--sarcelle)}
-.parcours li{display:grid;grid-template-columns:104px 180px 1fr;gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--filet);font-size:.99rem}
-.parcours time{color:var(--gris);font-variant-numeric:tabular-nums}
-.parcours b{font-weight:600;color:var(--nuit)}
-.parcours span{color:var(--gris)}
-.parcours span strong{color:var(--texte);font-weight:600}
-.profil .courriel{display:inline-block;margin-top:26px;font-weight:600;color:var(--nuit);text-underline-offset:5px}
-.formation{margin-top:16px;color:var(--gris);font-size:.95rem}
-@media (max-width:420px){.reperes-chiffres b{font-size:1.9rem;white-space:normal}.duo-fondateurs{gap:16px}}
-@media (max-width:900px){.profil{grid-template-columns:1fr}.profil .photo{max-width:340px}.reperes-chiffres{grid-template-columns:1fr 1fr;row-gap:24px}.parcours li{grid-template-columns:96px 1fr}.parcours li span{grid-column:1 / -1}}
-</style>
-<section class="bloc" id="equipe">
+
+<section class="bloc clair" id="equipe">
   <div class="cadre">
     <p class="repere">The team</p>
-    <h2>Operators, not theorists.</h2>
-
+    <h2>Operators, <em>not theorists.</em></h2>
     <article class="profil">
       <figure class="photo"><img src="../assets/romain-zimmermann.jpg" width="1000" height="1000" loading="lazy" alt="Black-and-white portrait of Romain Zimmermann"></figure>
       <div>
@@ -757,7 +857,6 @@ ul,ol{list-style:none}
         <a class="courriel" href="mailto:romain@headofsales.fr">romain@headofsales.fr</a>
       </div>
     </article>
-
     <article class="profil">
       <figure class="photo"><img src="../assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Black-and-white portrait of Ugo Ziller"></figure>
       <div>
@@ -792,37 +891,37 @@ ul,ol{list-style:none}
   </div>
 </section>
 
+<!-- ============ Questions fréquentes ============ -->
+
+<section class="bloc" id="faq">
+  <div class="cadre faq-grille">
+    <div>
+      <p class="repere">Frequently asked questions</p>
+      <h2>Your questions, our answers.</h2>
+      <p class="chapo">Everything to know before you start. Another question? Let’s talk.</p>
+      <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="avatars"><img src="../assets/romain-zimmermann.jpg" width="34" height="34" alt=""><img src="../assets/ugo-ziller.jpg" width="34" height="34" alt=""></span>Book a call</a>
+    </div>
+    <div class="faq">
+      <details open><summary>What does Head of Sales actually do?</summary><p>Two things. Either we prospect for you: a Head of Sales team runs your LinkedIn, emailing and calling campaigns and delivers qualified meetings. Or we set up your tools and AI, test them with you, then train your teams to make them autonomous.</p></details>
+      <details><summary>Which offer should I choose?</summary><p>Outsourced prospecting if you want meetings fast, without hiring. Digital structuring &amp; AI if you have a team to equip and upskill. The two offers are complementary.</p></details>
+      <details><summary>How much does it cost?</summary><p>Outsourced prospecting starts at €2,000 excl. VAT per month, with a renewable 3-month commitment. Digital structuring is billed by the day: €1,000 excl. VAT per day, on a sliding scale based on the number of days per week, and €1,500 excl. VAT per day for training. To budget on top: the LinkedIn sending tool (about €99 per month) and your CRM subscription.</p></details>
+      <details><summary>How soon do the first meetings come in?</summary><p>Setup takes 2 weeks. The first LinkedIn campaigns go out in weeks 3 and 4. The first conversations and meetings come in month 2, once emailing and calling are activated. By month 3, the flow of meetings is steady.</p></details>
+      <details><summary>Who works on my mission?</summary><p>A senior team, not a junior. Ugo Ziller scopes the mission with your executives, audits what is in place and builds the roadmap. Romain Zimmermann meets your teams and implements with them, until they are fully up and running.</p></details>
+      <details><summary>What about GDPR?</summary><p>Our prospecting databases are targeted, fresh and GDPR-compliant. The LinkedIn sending tool is part of that compliance. Your CRM remains your property.</p></details>
+      <details><summary>How do we get started?</summary><p>With a first 30-minute call to frame your challenges and identify the fastest levers for growth. Scope and start date are then defined together, before signing.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- ============ Contact ============ -->
-<style>
-.contact{position:relative;overflow:hidden}
-.contact .triangles{position:absolute;top:-20px;right:-16px;width:clamp(110px,13vw,180px);height:auto;pointer-events:none}
-.contact-grille{position:relative;display:grid;grid-template-columns:6fr 6fr;gap:48px 72px;align-items:start}
-.contact h2{font-size:clamp(2.4rem,5.2vw,4.25rem);max-width:14ch}
-.contact .chapo{margin:22px 0 34px;color:#cfcde3;max-width:44ch}
-.coordonnees{background:var(--indigo);border:1px solid var(--filet-clair);padding:clamp(26px,3.4vw,44px)}
-.coordonnees > div{padding:20px 0;border-bottom:1px solid var(--filet-clair)}
-.coordonnees > div:first-child{padding-top:0}
-.coordonnees > div:last-child{padding-bottom:0;border-bottom:0}
-.coordonnees dt{font-weight:600;font-size:.9375rem;color:var(--menthe);margin-bottom:8px}
-.coordonnees dd{color:#fff}
-.coordonnees dd + dd{margin-top:6px}
-.coordonnees dd small{display:block;font-size:.9rem;color:#bdbbd6}
-.coordonnees dd.personne{display:flex;align-items:center;gap:14px}
-.coordonnees dd.personne + dd.personne{margin-top:14px}
-.coordonnees dd.personne img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none}
-.coordonnees a{font-weight:600;text-underline-offset:5px}
-.coordonnees address{font-style:normal;color:#dcdaec;font-size:.99rem}
-.coordonnees address b{color:#fff;font-weight:600}
-@media (max-width:900px){.contact-grille{grid-template-columns:1fr}}
-</style>
+
 <section class="bloc sombre contact" id="contact">
-  <svg class="triangles" viewBox="0 0 270 225" aria-hidden="true"><polygon points="0,150 90,0 180,150" fill="#2c2a63"/><polygon points="90,150 180,0 270,150" fill="#1e9b97"/><polygon points="180,150 270,150 225,225" fill="#8dd8d3"/></svg>
   <div class="cadre contact-grille">
     <div>
       <p class="repere">Let’s talk</p>
-      <h2>Let’s talk about your sales objectives.</h2>
+      <h2>Let’s talk about your <em>sales objectives.</em></h2>
       <p class="chapo">A first 30-minute call to frame your challenges and identify the fastest levers for growth.</p>
-      <div class="actions"><a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Book a call</a>
+      <div class="actions"><a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="avatars"><img src="../assets/romain-zimmermann.jpg" width="34" height="34" alt=""><img src="../assets/ugo-ziller.jpg" width="34" height="34" alt=""></span>Book a call</a>
       </div>
     </div>
     <dl class="coordonnees">
@@ -848,33 +947,28 @@ ul,ol{list-style:none}
 </main>
 
 <!-- ============ Pied de page ============ -->
-<style>
-.pied-page{background:#0f0e2c;color:#b9b7d1;font-size:.95rem}
-.pied-page .cadre{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;padding-block:34px}
-.pied-page img{height:28px;width:auto}
-.pied-page ul{display:flex;flex-wrap:wrap;gap:8px 26px;margin-left:auto}
-.pied-page a{color:#dcdaec;text-decoration:none}
-.pied-page a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
-.pied-page p{width:100%;padding-top:20px;border-top:1px solid var(--filet-clair)}
-@media (max-width:760px){.pied-page ul{margin-left:0}}
-</style>
+
 <footer class="pied-page">
   <div class="cadre">
     <img src="../assets/logo-blanc.png" alt="Head of Sales" width="640" height="134" loading="lazy">
     <ul>
       <li><a href="#approche">Our offers</a></li>
+      <li><a href="#comparatif">Pricing</a></li>
       <li><a href="#realisations">Track record</a></li>
       <li><a href="#equipe">The team</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="https://www.linkedin.com/company/head-of-sales-sas/" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Book a call</a></li>
-      
       <li><a href="../" hreflang="fr" lang="fr" data-langue>Français</a></li>
     </ul>
     <p>© 2026 Head of Sales. B2B sales development, outsourced prospecting and digital structuring.</p>
   </div>
 </footer>
+
 <script>
 document.querySelectorAll('a[data-langue]').forEach(function(a){a.addEventListener('click',function(){var id='',seuil=window.innerHeight*.4;document.querySelectorAll('section[id]').forEach(function(s){if(seuil>s.getBoundingClientRect().top)id=s.id});if(id&&id!=='accueil')a.href=a.getAttribute('href').split('#')[0]+'#'+id})});
+(function(){var m=document.querySelector('details.menu');if(!m)return;m.addEventListener('click',function(e){if(e.target.closest('a'))m.removeAttribute('open')});document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.removeAttribute('open')});document.addEventListener('keydown',function(e){if(e.key==='Escape')m.removeAttribute('open')})})();
 </script>
+
 </body>
 </html>
