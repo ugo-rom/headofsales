@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#15143a">
+<title>Head of Sales, B2B sales development</title>
+<meta name="claude:search" content="Website of Head of Sales, a B2B sales development company founded by two sales directors. The page presents the two offers (outsourced prospecting and digital structuring with AI), the roadmap, pricing, client references and the team, with buttons to book a call. Dark and ivory layout, large serif headings, meeting photos.">
+<meta name="description" content="Head of Sales: a senior Sales team, buying signals detected by AI and a steady flow of qualified meetings. Outsourced prospecting and digital structuring for B2B companies.">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="canonical" href="https://www.headofsales.fr/en/">
+<link rel="alternate" hreflang="fr" href="https://www.headofsales.fr/">
+<link rel="alternate" hreflang="en" href="https://www.headofsales.fr/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.headofsales.fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Head of Sales">
+<meta property="og:url" content="https://www.headofsales.fr/en/">
+<meta property="og:title" content="Head of Sales, AI-powered B2B sales development">
+<meta property="og:description" content="A senior Sales team, buying signals detected by AI, a steady flow of qualified meetings.">
+<meta property="og:image" content="https://www.headofsales.fr/assets/direction.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* Plan : encre profonde + ivoire, sarcelle du logo en repère, doré réservé à l'action.
+   Titres Cormorant Garamond, texte Hanken Grotesk. Colonnes alignées à gauche, angles vifs,
+   photos entaillées en diagonale (rappel des triangles du logo). */
+@font-face{font-family:"Cormorant Garamond";src:url("../assets/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("../assets/fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("../assets/fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("../assets/fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  color-scheme:only light;
+  --encre:#15143a; --nuit:#211f52; --indigo:#2c2a66;
+  --papier:#f7f4ec; --blanc:#ffffff;
+  --sarcelle:#13716e; --sarcelle-vive:#1e9b97; --menthe:#8dd8d3;
+  --action:#d8b46a; --action-survol:#e9cf99;
+  --texte:#2b2a45; --gris:#5a5c74; --filet:rgba(33,31,82,.16); --filet-clair:rgba(255,255,255,.18);
+  --titre:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --courant:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --espace:clamp(72px,9vw,128px); --entaille:clamp(28px,4vw,56px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--texte);font:400 1.0625rem/1.6 var(--courant);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0;padding:0}
+h1,h2,h3{font-family:var(--titre);font-weight:600;line-height:1.06;letter-spacing:-.012em;text-wrap:balance;font-variant-numeric:lining-nums;color:var(--nuit)}
+h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
+h3{font-size:clamp(1.5rem,2.3vw,1.95rem);line-height:1.14}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--sarcelle-vive);outline-offset:3px}
+.cadre{width:min(1200px,100% - 48px);margin-inline:auto}
+@media (min-width:1800px){html{font-size:112.5%}.cadre{width:min(1360px,100% - 96px)}}
+.bloc{padding-block:var(--espace)}
+.sombre{background:var(--encre);color:#e6e4f2}
+.sombre h2,.sombre h3{color:#fff}
+.clair{background:var(--blanc)}
+.repere{display:flex;align-items:center;gap:12px;font-weight:600;font-size:.9375rem;color:var(--sarcelle);margin-bottom:20px}
+.repere::before{content:"";width:28px;height:2px;background:currentColor;flex:none}
+.sombre .repere{color:var(--menthe)}
+.chapo{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:58ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:17px 28px;font:600 .8125rem/1.3 var(--courant);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;transition:background-color .2s,color .2s,border-color .2s}
+.btn-action{background:var(--action);color:var(--encre)}
+.btn-action:hover{background:var(--action-survol)}
+.btn-contour{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-contour:hover{background:#fff;color:var(--encre);border-color:#fff}
+.btn-nuit{background:var(--nuit);color:#fff}
+.btn-nuit:hover{background:var(--indigo)}
+.photo img{width:100%;object-fit:cover;clip-path:polygon(0 0,calc(100% - var(--entaille)) 0,100% var(--entaille),100% 100%,0 100%)}
+.saut{position:absolute;left:-9999px}
+.saut:focus{left:16px;top:16px;z-index:100;background:#fff;color:var(--encre);padding:12px 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="saut" href="#contenu">Skip to content</a>
+
+<!-- ============ En-tête ============ -->
+<style>
+.entete{position:sticky;top:0;z-index:50;background:var(--encre);border-bottom:1px solid var(--filet-clair)}
+.entete .cadre{display:flex;align-items:center;gap:32px;min-height:76px;flex-wrap:wrap}
+.marque img{height:34px;width:auto}
+.entete nav{margin-left:auto}
+.entete nav ul{display:flex;gap:30px}
+.entete nav a{color:#d9d7ea;text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 0;border-bottom:2px solid transparent}
+.entete nav a:hover{color:#fff;border-bottom-color:var(--menthe)}
+.entete .btn{padding:13px 20px;font-size:.75rem}
+.entete .btn .court{display:none}
+.langues{display:flex;border:1px solid var(--filet-clair);font-size:.75rem;font-weight:700;letter-spacing:.1em;line-height:1}
+.langues > *{display:flex;align-items:center;justify-content:center;min-width:38px;height:38px;padding:0 8px;text-decoration:none}
+.langues span{background:rgba(255,255,255,.14);color:#fff}
+.langues a{color:#c4c2dc}
+.langues a:hover{background:var(--action);color:var(--encre)}
+@media (max-width:1140px){
+  .entete .cadre{gap:0 16px;padding-top:12px}
+  .entete .btn{margin-left:auto;padding:11px 14px;font-size:.75rem;letter-spacing:.1em}
+  .entete nav{order:3;flex:1 1 calc(100% - 110px);min-width:0;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
+  .langues{order:4;margin-bottom:6px}
+  .langues > *{height:34px}
+  .entete nav::-webkit-scrollbar{display:none}
+  .entete nav ul{gap:24px;white-space:nowrap;padding:4px 28px 6px 0}
+  .entete nav a{display:inline-block;padding:8px 0}
+  .marque img{height:28px}
+}
+@media (max-width:420px){.entete .btn .long{display:none}.entete .btn .court{display:inline}}
+@media (max-width:360px){.marque img{height:24px}}
+@media (max-height:500px){.entete{position:static}}
+</style>
+<header class="entete">
+  <div class="cadre">
+    <a class="marque" href="#accueil" aria-label="Head of Sales, back to top"><img src="../assets/logo-blanc.png" alt="Head of Sales" width="640" height="134"></a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#qui-sommes-nous">About us</a></li>
+        <li><a href="#approche">Our offers</a></li>
+        <li><a href="#realisations">Track record</a></li>
+        <li><a href="#equipe">The team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="langues" role="group" aria-label="Site language"><a href="../" hreflang="fr" lang="fr" aria-label="Français" data-langue>FR</a><span aria-current="true">EN</span></div>
+    <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="long">Book a call</span><span class="court">Book a call</span></a>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ============ Accueil ============ -->
+<style>
+.hero{background:radial-gradient(1100px 620px at 88% -12%,#34317a 0%,rgba(52,49,122,0) 62%),var(--encre);color:#e6e4f2;padding-top:clamp(56px,8vw,112px)}
+.hero h1{color:#fff;font-size:clamp(2.75rem,7.2vw,6rem);line-height:.98;letter-spacing:-.02em}
+.hero-bas{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:end;margin-top:clamp(28px,4vw,48px)}
+.hero-bas .chapo{color:#cfcde3}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.fondateurs{display:flex;align-items:center;gap:16px;margin-top:28px;color:#cfcde3;text-decoration:none}
+.fondateurs .avatars{display:flex;flex:none}
+.fondateurs img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--encre)}
+.fondateurs img + img{margin-left:-14px}
+.fondateurs b{color:#fff;font-weight:600}
+.fondateurs small{display:block;font-size:.9rem;color:#b9b7d1}
+.fondateurs:hover b{text-decoration:underline;text-underline-offset:5px}
+.hero-media{margin-top:clamp(40px,6vw,80px);margin-bottom:calc(-1 * clamp(80px,12vw,180px));position:relative;z-index:2}
+.hero-media img{aspect-ratio:16/9;object-position:50% 30%;box-shadow:0 40px 80px -40px rgba(10,9,40,.7)}
+.hero-suite{height:clamp(80px,12vw,180px);background:var(--papier)}
+@media (max-width:1000px){.hero-bas{grid-template-columns:1fr;align-items:start}}
+@media (max-width:420px){.fondateurs{flex-direction:column;align-items:flex-start;gap:10px}}
+</style>
+<section class="hero" id="accueil">
+  <div class="cadre">
+    <h1>Build your <span style="white-space:nowrap">AI-powered</span> sales engine.</h1>
+    <div class="hero-bas">
+      <div>
+        <p class="chapo">A senior Sales team, buying signals detected by AI, a steady flow of qualified meetings. Outsourced prospecting &amp; digital structuring.</p>
+        <a class="fondateurs" href="#equipe">
+          <span class="avatars"><img src="../assets/romain-zimmermann.jpg" width="56" height="56" alt=""><img src="../assets/ugo-ziller.jpg" width="56" height="56" alt=""></span>
+          <span><b>Romain Zimmermann</b> and <b>Ugo Ziller</b><small>Sales directors, co-founders of Head of Sales</small></span>
+        </a>
+      </div>
+      <div class="actions">
+        <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Book a call</a>
+        <a class="btn btn-contour" href="#approche">See our two offers</a>
+      </div>
+    </div>
+    <!-- Emplacement de la vidéo de présentation : remplacer l'image ci-dessous par
+         <video controls playsinline preload="metadata" poster="../assets/direction.jpg" src="../assets/presentation.mp4"></video>
+         (même cadre 16/9, la mise en page ne bouge pas). -->
+    <figure class="hero-media photo">
+      <img src="../assets/direction.jpg" width="1536" height="1024" alt="Ugo Ziller in a meeting with two executives, around a laptop and results charts">
+    </figure>
+  </div>
+</section>
+<div class="hero-suite" aria-hidden="true"></div>
+
+<!-- ============ Qui sommes-nous ============ -->
+<style>
+.qui{padding-top:clamp(48px,6vw,88px)}
+.qui-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:start}
+.trio > div{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:22px 0;border-top:1px solid var(--filet)}
+.trio > div:last-child{border-bottom:1px solid var(--filet)}
+.trio dt{font:500 italic 1.75rem/1.1 var(--titre);color:var(--sarcelle)}
+.trio dd strong{color:var(--nuit);font-weight:600}
+.qui-bas{display:grid;grid-template-columns:7fr 5fr;gap:40px 72px;align-items:start;margin-top:clamp(48px,6vw,88px)}
+.duo-fondateurs{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.duo-fondateurs img{aspect-ratio:1/1}
+.duo-fondateurs figcaption{margin-top:16px}
+.duo-fondateurs figcaption b{display:block;font:600 clamp(1.5rem,2.3vw,1.95rem)/1.1 var(--titre);color:var(--nuit)}
+.duo-fondateurs figcaption span{display:block;margin-top:6px;font-weight:600;font-size:.9375rem;color:var(--sarcelle)}
+.duo-fondateurs figcaption em{display:block;font-style:normal;color:var(--gris);font-size:.975rem}
+.gages li{padding:22px 0;border-top:1px solid var(--filet)}
+.gages li:last-child{border-bottom:1px solid var(--filet)}
+.gages b{display:block;font:600 clamp(2rem,3.4vw,2.9rem)/1 var(--titre);color:var(--nuit);font-variant-numeric:lining-nums}
+.gages span{color:var(--gris)}
+@media (max-width:900px){.qui-tete,.qui-bas{grid-template-columns:1fr}.trio > div{grid-template-columns:1fr}}
+</style>
+<section class="bloc qui" id="qui-sommes-nous">
+  <div class="cadre">
+    <div class="qui-tete">
+      <div>
+        <p class="repere">About us</p>
+        <h2>A sales development company founded by sales directors.</h2>
+      </div>
+      <dl class="trio">
+        <div><dt>Who</dt><dd>Head of Sales, founded by <strong>two sales directors</strong>, experts in B2B digital strategies.</dd></div>
+        <div><dt>How</dt><dd>A <strong>team of senior consultants</strong> with complementary skills, trained in digital techniques and augmented by AI.</dd></div>
+        <div><dt>Why</dt><dd>Helping companies drive their <strong>sales development</strong>, from the first signal to the qualified meeting.</dd></div>
+      </dl>
+    </div>
+    <div class="qui-bas">
+      <div class="duo-fondateurs">
+        <figure class="photo"><img src="../assets/romain-zimmermann.jpg" width="1000" height="1000" loading="lazy" alt="Portrait of Romain Zimmermann"><figcaption><b>Romain Zimmermann</b><span>CEO, co-founder</span><em>Field and deployment, alongside your teams</em></figcaption></figure>
+        <figure class="photo"><img src="../assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Portrait of Ugo Ziller"><figcaption><b>Ugo Ziller</b><span>COO, co-founder</span><em>Strategy and leadership, with your executives</em></figcaption></figure>
+      </div>
+      <ul class="gages">
+        <li><b>B2B</b><span>100% focused</span></li>
+        <li><b>GDPR</b><span>compliant by design</span></li>
+        <li><b>Senior</b><span>a team, not a junior</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Notre périmètre ============ -->
+<style>
+.perimetre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
+.perimetre-tete .photo img{aspect-ratio:3/2}
+.perimetre-tete .chapo{margin-top:20px;color:var(--gris)}
+.piliers{display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px;margin-top:clamp(40px,5vw,72px)}
+.piliers > div{padding-top:22px;border-top:2px solid var(--nuit)}
+.piliers h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:10px}
+.piliers li{position:relative;padding:9px 0 9px 20px;font-size:.99rem;border-bottom:1px solid var(--filet)}
+.piliers li::before{content:"";position:absolute;left:0;top:1.2em;width:8px;height:2px;background:var(--sarcelle-vive)}
+@media (max-width:900px){.perimetre-tete{grid-template-columns:1fr}.piliers{grid-template-columns:1fr 1fr;row-gap:36px}}
+@media (max-width:520px){.piliers{grid-template-columns:1fr}}
+</style>
+<section class="bloc clair" id="perimetre">
+  <div class="cadre">
+    <div class="perimetre-tete">
+      <figure class="photo"><img src="../assets/fondateurs-avec-equipes.jpg" width="1014" height="678" loading="lazy" alt="Romain Zimmermann and Ugo Ziller in a working session with a team, around results charts"></figure>
+      <div>
+        <p class="repere">Our scope</p>
+        <h2>Sales, marketing, HR, management: we centralize everything.</h2>
+        <p class="chapo">We analyze your processes, your acquisition techniques and your recruitment solutions. We centralize your tools, your data and your processes, then support your teams through implementation.</p>
+      </div>
+    </div>
+    <div class="piliers">
+      <div><h3>Sales</h3><ul><li>Automated multichannel prospecting</li><li>CRM set up or optimized</li><li>Dashboards and automated follow-ups</li><li>More meetings and signed deals</li></ul></div>
+      <div><h3>Marketing</h3><ul><li>SEO, ad campaigns, posts</li><li>Website and digital presentation created or optimized</li><li>Better visibility</li><li>More inbound leads</li></ul></div>
+      <div><h3>HR</h3><ul><li>Effective sourcing of active and passive candidates</li><li>More qualified candidates</li><li>A stronger employer brand</li><li>Faster hiring, lower turnover</li></ul></div>
+      <div><h3>Management</h3><ul><li>Visibility across all your KPIs</li><li>Better use of your time</li><li>Better budgeting</li><li>Optimal business steering</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Le constat ============ -->
+<style>
+.constat-grille{display:grid;grid-template-columns:5fr 7fr;gap:48px 72px;align-items:start}
+.constat .chapo{margin-top:20px;color:var(--gris)}
+.faits li{padding:30px 0;border-top:1px solid var(--filet)}
+.faits li:last-child{border-bottom:1px solid var(--filet)}
+.faits p{margin-top:10px;color:var(--gris);max-width:52ch}
+@media (max-width:900px){.constat-grille{grid-template-columns:1fr}}
+</style>
+<section class="bloc constat" id="constat">
+  <div class="cadre constat-grille">
+    <div>
+      <p class="repere">The challenge</p>
+      <h2>B2B prospecting has gotten harder.</h2>
+      <p class="chapo">Volume alone is no longer enough. What’s missing is the right message, to the right target, at the right time.</p>
+    </div>
+    <ul class="faits">
+      <li><h3>Decaying databases</h3><p>Up to 30% of contact data degrades every year. A target that was right yesterday no longer is today.</p></li>
+      <li><h3>Missed buying signals</h3><p>Fundraising, hiring, tooling changes: buying moments pass without triggering any action.</p></li>
+      <li><h3>Diluted selling time</h3><p>Your reps spend more time searching and following up than selling and closing.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ Notre approche + différenciateur ============ -->
+<style>
+.approche h2{max-width:28ch}
+.offres{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:clamp(36px,5vw,64px)}
+.offre{display:flex;flex-direction:column;gap:16px;padding:clamp(28px,3.6vw,48px);min-height:340px}
+.offre .rang{font-weight:600;font-size:.9375rem}
+.offre h3{font-size:clamp(1.9rem,3vw,2.6rem)}
+.offre .pied{margin-top:auto;padding-top:24px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between}
+.offre .pied a{font-weight:600;text-underline-offset:5px}
+.offre-papier{background:var(--papier);color:var(--texte)}
+.offre-papier h3{color:var(--nuit)}
+.offre-papier .rang,.offre-papier .pied b{color:var(--sarcelle)}
+.offre-indigo{background:var(--indigo);color:#e6e4f2;border:1px solid var(--filet-clair)}
+.offre-indigo .rang,.offre-indigo .pied b{color:var(--menthe)}
+.offre .pied span{opacity:.75}
+.ia{display:grid;grid-template-columns:5fr 7fr;gap:48px 72px;align-items:start;margin-top:var(--espace);padding-top:var(--espace);border-top:1px solid var(--filet-clair)}
+.ia .chapo{margin-top:20px;color:#cfcde3}
+.ia .chapo strong{color:var(--menthe);font-weight:600}
+.ia .photo{margin-top:40px}
+.ia .photo img{aspect-ratio:3/4}
+.ia h4{margin:0 0 14px;font:600 .9375rem/1.3 var(--courant);color:var(--menthe)}
+.signaux{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-bottom:48px}
+.signaux li{padding:14px 0;border-bottom:1px solid var(--filet-clair);color:#fff}
+.apports li{padding:20px 24px;background:var(--indigo);border:1px solid var(--filet-clair);margin-top:12px}
+.apports b{display:block;color:#fff;font-weight:600}
+.apports span{color:#c9c7de}
+@media (max-width:900px){.offres,.ia{grid-template-columns:1fr}.offre{min-height:0}.ia .photo{max-width:420px}}
+@media (max-width:520px){.signaux{grid-template-columns:1fr}}
+</style>
+<section class="bloc sombre approche" id="approche">
+  <div class="cadre">
+    <p class="repere">Our approach</p>
+    <h2>Two complementary offers, one goal: a flow of qualified meetings.</h2>
+    <div class="offres">
+      <article class="offre offre-papier">
+        <p class="rang">Offer 1</p>
+        <h3>Outsourced prospecting</h3>
+        <p>We prospect <strong>for you</strong>. A HoS team runs your AI-augmented multichannel campaigns and delivers qualified meetings.</p>
+        <p class="pied"><b>We do it for you.</b><span>3-month commitment</span><a href="#offre-1">See the details</a></p>
+      </article>
+      <article class="offre offre-indigo">
+        <p class="rang">Offer 2</p>
+        <h3>Digital &amp; AI structuring</h3>
+        <p>We equip and <strong>train your teams</strong>: setting up the tools &amp; AI, testing, then transferring skills so you become autonomous.</p>
+        <p class="pied"><b>We make you autonomous.</b><span>On quote</span><a href="#offre-2">See the details</a></p>
+      </article>
+    </div>
+
+    <div class="ia" id="ia">
+      <div>
+        <p class="repere">Our differentiator</p>
+        <h2>Prospecting augmented by AI &amp; signal detection.</h2>
+        <p class="chapo">AI doesn’t replace the rep: it tells them <strong>who to contact, when, and with what message</strong>. We combine both.</p>
+        <figure class="photo"><img src="../assets/ecran-signaux.jpg" width="500" height="667" loading="lazy" alt="Screen showing a prospecting funnel and a results curve"></figure>
+      </div>
+      <div>
+        <h4>The signals we detect</h4>
+        <ul class="signaux">
+          <li>Fundraising</li>
+          <li>Key hires</li>
+          <li>Tooling changes</li>
+          <li>Appointments &amp; moves</li>
+          <li>Headcount growth</li>
+          <li>Engagement with your content</li>
+        </ul>
+        <h4>What AI does for you</h4>
+        <ul class="apports">
+          <li><b>Sourcing &amp; enrichment</b><span>Targeted, fresh, GDPR-compliant databases.</span></li>
+          <li><b>Scoring &amp; prioritization</b><span>The hottest accounts rise to the top first.</span></li>
+          <li><b>Personalization at scale</b><span>The right message, tailored to the signal, no copy-paste.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Offre 1 ============ -->
+<style>
+.offre-tete{display:grid;grid-template-columns:6fr 6fr;gap:40px 72px;align-items:center}
+.offre-tete .chapo{margin-top:20px;color:var(--gris)}
+.offre-tete .photo img{aspect-ratio:3/2}
+.sous-titre{margin-top:clamp(56px,7vw,96px);max-width:34ch;font-size:clamp(1.7rem,2.7vw,2.35rem)}
+.dispositif{display:grid;grid-template-columns:1fr 1fr;gap:0 72px;margin-top:32px;counter-reset:etape}
+.dispositif li{counter-increment:etape;display:grid;grid-template-columns:52px 1fr;gap:4px 12px;padding:22px 0;border-top:1px solid var(--filet)}
+.dispositif li::before{content:counter(etape,decimal-leading-zero);font:500 italic 1.5rem/1.2 var(--titre);color:var(--sarcelle);font-variant-numeric:lining-nums;grid-row:span 2}
+.dispositif b{font-weight:600;color:var(--nuit);font-size:1.125rem}
+.dispositif span{color:var(--gris);grid-column:2}
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px;margin-top:32px}
+.route .phase{grid-row:1;font-weight:600;font-size:.875rem;color:var(--nuit);padding:0 0 12px;border-bottom:2px solid var(--nuit);margin-bottom:28px}
+.route .phase.setup{grid-column:1 / 3}
+.route .phase.deploiement{grid-column:3 / 6;border-color:var(--sarcelle-vive);color:var(--sarcelle)}
+.route .etape{grid-row:2}
+.route .etape time{display:block;font-weight:600;font-size:.875rem;color:var(--sarcelle)}
+.route .etape h4{margin:6px 0 10px;font:600 1.55rem/1.1 var(--titre);color:var(--nuit)}
+.route .etape p{color:var(--gris);font-size:.975rem;line-height:1.5}
+.route-notes{display:flex;flex-wrap:wrap;gap:8px 48px;margin-top:36px;padding-top:20px;border-top:1px solid var(--filet);font-size:.975rem;color:var(--gris)}
+.route-notes b{color:var(--sarcelle);font-weight:600}
+.prix{display:grid;grid-template-columns:5fr 7fr;gap:32px 72px;align-items:start;margin-top:32px}
+.prix-carte{background:var(--blanc);border:1px solid var(--filet);padding:clamp(28px,3.6vw,44px)}
+.prix-carte small{display:block;color:var(--gris);font-size:.95rem}
+.prix-carte .montant{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:6px 0 10px;color:var(--nuit)}
+.prix-carte .montant b{font:600 clamp(3.4rem,6.5vw,5.25rem)/1 var(--titre);font-variant-numeric:lining-nums;letter-spacing:-.02em;white-space:nowrap}
+.prix-carte .montant span{font-weight:600;color:var(--sarcelle)}
+.prix-carte p + p{margin-top:16px;padding-top:16px;border-top:1px solid var(--filet);color:var(--gris);font-size:.975rem}
+.prix-carte p strong{color:var(--sarcelle);font-weight:600}
+.en-sus h4{margin:0 0 6px;font:600 .9375rem/1.3 var(--courant);color:var(--sarcelle)}
+.en-sus li{display:flex;justify-content:space-between;gap:24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--filet)}
+.en-sus li b{display:block;color:var(--nuit);font-weight:600}
+.en-sus li span{color:var(--gris);font-size:.95rem}
+.en-sus li em{font-style:normal;font-weight:600;color:var(--nuit);white-space:nowrap}
+.en-sus .note{margin-top:18px;color:var(--gris);font-size:.9rem}
+@media (max-width:900px){
+  .offre-tete,.dispositif,.prix{grid-template-columns:1fr}
+  .route{grid-template-columns:1fr}
+  .route .phase,.route .etape{grid-row:auto;grid-column:1 !important}
+  .route .phase{margin:28px 0 20px}
+  .route .phase.setup{margin-top:0}
+  .route .etape{padding:0 0 22px}
+}
+</style>
+<section class="bloc" id="offre-1">
+  <div class="cadre">
+    <div class="offre-tete">
+      <div>
+        <p class="repere">Offer 1</p>
+        <h2>Outsourced prospecting</h2>
+        <p class="chapo">We take full ownership of your multichannel prospecting, end to end. You get qualified meetings booked straight into your calendar.</p>
+      </div>
+      <figure class="photo"><img src="../assets/pilotage.jpg" width="1280" height="853" loading="lazy" alt="Ugo Ziller and an executive reviewing results on a document and a laptop"></figure>
+    </div>
+
+    <h3 class="sous-titre">An all-inclusive service, run by your HoS team.</h3>
+    <ol class="dispositif">
+      <li><b>Strategic assessment</b><span>Business model, content, market, personas, KPIs, and the strategy that follows.</span></li>
+      <li><b>AI-assisted sourcing</b><span>Targeted, fresh, GDPR-compliant databases, enriched with signals.</span></li>
+      <li><b>Content &amp; sequences</b><span>LinkedIn messages, emailing, call scripts, created and continuously optimized.</span></li>
+      <li><b>Actions across 3 channels</b><span>LinkedIn, emailing and calling, orchestrated across channels.</span></li>
+      <li><b>CRM setup</b><span>Lead setup and tracking, structured lead nurturing.</span></li>
+      <li><b>Weekly check-in &amp; monitoring</b><span>Reporting, KPIs, brainstorming, follow-ups and feedback guaranteed.</span></li>
+    </ol>
+
+    <h3 class="sous-titre">A 2-week setup, then multichannel deployment.</h3>
+    <div class="route">
+      <p class="phase setup">Setup, 2 weeks</p>
+      <div class="etape" style="grid-column:1"><time>Week 1</time><h4>Scoping</h4><p>Strategic scoping &amp; onboarding. Deliverable: a validated prospecting plan.</p></div>
+      <div class="etape" style="grid-column:2"><time>Week 2</time><h4>Tools &amp; AI sourcing</h4><p>CRM &amp; tools connection, AI sourcing of the target list, email warm-up.</p></div>
+      <p class="phase deploiement">Multichannel deployment</p>
+      <div class="etape" style="grid-column:3"><time>Weeks 3-4</time><h4>Launch</h4><p>Kick-off of the first LinkedIn campaigns. The prospecting machine goes live.</p></div>
+      <div class="etape" style="grid-column:4"><time>Month 2</time><h4>Activation</h4><p>Multichannel activation: LinkedIn + emailing + calling. First conversations and meetings.</p></div>
+      <div class="etape" style="grid-column:5"><time>Month 3</time><h4>Acceleration</h4><p>Continuous optimization of targeting and messaging. Steady flow of meetings + scoping of next steps.</p></div>
+    </div>
+    <p class="route-notes"><span><b>Weekly check-in:</b> KPIs, field feedback, prioritization</span><span><b>Review, month 3:</b> mission review &amp; scope for what’s next</span></p>
+
+    <h3 class="sous-titre">A transparent monthly package, all-inclusive.</h3>
+    <div class="prix">
+      <div class="prix-carte">
+        <small>From</small>
+        <p class="montant"><b>$1,900</b><span>excl. VAT / month</span></p>
+        <p>3-month commitment, renewable.</p>
+        <p>Strategic assessment <strong>included</strong>, billed at the start of each period.</p>
+      </div>
+      <div class="en-sus">
+        <h4>Additional costs</h4>
+        <ul>
+          <li><div><b>LinkedIn sending tool</b><span>Required for GDPR compliance</span></div><em>~€99 / month</em></li>
+          <li><div><b>CRM subscription</b><span>Owned by the client</span></div><em>tool-dependent</em></li>
+        </ul>
+        <p class="note">Prices excl. VAT. Scope and start date defined together before signing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Offre 2 ============ -->
+<style>
+.abc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
+.abc article{padding:clamp(24px,3vw,36px);background:var(--papier)}
+.abc article.final{background:var(--nuit);color:#e6e4f2}
+.abc .lettre{font:500 italic 2.4rem/1 var(--titre);color:var(--sarcelle)}
+.abc .final .lettre{color:var(--menthe)}
+.abc h4{margin:14px 0 14px;font:600 1.6rem/1.12 var(--titre);color:var(--nuit)}
+.abc .final h4{color:#fff}
+.abc li{position:relative;padding:7px 0 7px 20px;font-size:.99rem}
+.abc li::before{content:"";position:absolute;left:0;top:1.05em;width:8px;height:2px;background:var(--sarcelle-vive)}
+.abc .final li::before{background:var(--menthe)}
+.phases{margin-top:32px}
+.phases li{display:grid;grid-template-columns:110px 260px 1fr auto;gap:8px 32px;align-items:baseline;padding:26px 0;border-top:1px solid var(--filet)}
+.phases li:last-child{border-bottom:1px solid var(--filet)}
+.phases .n{font-weight:600;font-size:.9375rem;color:var(--sarcelle)}
+.phases h4{margin:0;font:600 1.7rem/1.1 var(--titre);color:var(--nuit)}
+.phases p{color:var(--gris)}
+.phases time{font-weight:600;color:var(--sarcelle);white-space:nowrap}
+.phases-note{margin-top:22px;color:var(--gris);font-size:.975rem}
+.phases-note b{color:var(--sarcelle);font-weight:600}
+@media (max-width:900px){.abc{grid-template-columns:1fr}.phases li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="bloc clair" id="offre-2">
+  <div class="cadre">
+    <div class="offre-tete">
+      <figure class="photo"><img src="../assets/tableau.jpg" width="1080" height="714" loading="lazy" alt="Ugo Ziller at the whiteboard, presenting an action plan to a leadership team"></figure>
+      <div>
+        <p class="repere">Offer 2</p>
+        <h2>Digital &amp; AI structuring</h2>
+        <p class="chapo">We set up your sales machine (tools, AI, signals), test it with you, then train your teams to make them autonomous.</p>
+      </div>
+    </div>
+
+    <h3 class="sous-titre">Tools, test, training: a complete skills transfer.</h3>
+    <p class="chapo" style="margin-top:14px;color:var(--gris)">To bring modern, AI-augmented prospecting in-house.</p>
+    <div class="abc">
+      <article>
+        <p class="lettre">A</p>
+        <h4>Tool setup</h4>
+        <ul><li>Audit of the stack &amp; processes</li><li>CRM, prospecting tool, AI</li><li>Buying-signal connection</li><li>Starter templates &amp; sequences</li></ul>
+      </article>
+      <article>
+        <p class="lettre">B</p>
+        <h4>Test &amp; calibration</h4>
+        <ul><li>Guided pilot campaigns</li><li>A/B testing of targeting &amp; messaging</li><li>Tuning of scoring &amp; signals</li><li>Definition of tracking KPIs</li></ul>
+      </article>
+      <article class="final">
+        <p class="lettre">C</p>
+        <h4>Training &amp; autonomy</h4>
+        <ul><li>Sales team training</li><li>Documented sales playbook</li><li>AI &amp; copywriting best practices</li><li>Onboarding follow-up</li></ul>
+      </article>
+    </div>
+
+    <h3 class="sous-titre">Three phases to autonomy.</h3>
+    <ol class="phases">
+      <li><span class="n">Phase 1</span><h4>Diagnosis</h4><p>Audit of the stack, processes and content. Scoping of targets, signals to track and objectives.</p><time>Weeks 1–2</time></li>
+      <li><span class="n">Phase 2</span><h4>Setup &amp; test</h4><p>Installation of tools &amp; AI, signal connection, pilot campaigns and sequence calibration.</p><time>Weeks 3–6</time></li>
+      <li><span class="n">Phase 3</span><h4>Training &amp; handover</h4><p>Team training, playbook handover, AI best practices, then onboarding follow-up until autonomy.</p><time>Weeks 7–8</time></li>
+    </ol>
+    <p class="phases-note"><b>Format &amp; duration tailored</b> to your maturity; priced on quote based on the agreed scope.</p>
+  </div>
+</section>
+
+<!-- ============ Comparatif ============ -->
+<style>
+.comparatif-grille{display:grid;grid-template-columns:4fr 8fr;gap:40px 72px;align-items:start}
+.comparatif .photo{margin-top:36px}
+.comparatif .photo img{aspect-ratio:3/2}
+.tableau-defile{overflow-x:auto}
+.comparatif table{width:100%;min-width:560px;border-collapse:collapse;font-size:1rem}
+.comparatif th,.comparatif td{text-align:left;vertical-align:top;padding:20px 22px;border-bottom:1px solid var(--filet)}
+.comparatif thead th{font:600 1.5rem/1.12 var(--titre);color:var(--nuit);background:var(--blanc);border-bottom:0}
+.comparatif thead th small{display:block;font:600 .875rem/1.4 var(--courant);color:var(--sarcelle);margin-bottom:6px}
+.comparatif thead th:first-child{background:none}
+.comparatif thead th.o2{background:var(--nuit);color:#fff}
+.comparatif thead th.o2 small{color:var(--menthe)}
+.comparatif tbody th{font-weight:600;color:var(--sarcelle);font-size:.9375rem;white-space:nowrap;padding-left:0}
+.comparatif tbody td{background:var(--blanc)}
+.comparatif tbody td.o2{background:var(--indigo);color:#fff;border-bottom-color:var(--filet-clair)}
+@media (max-width:900px){.comparatif-grille{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .comparatif table{min-width:0}
+  .comparatif thead{position:absolute;left:-9999px}
+  .comparatif tbody tr{display:block;padding:22px 0;border-bottom:1px solid var(--filet)}
+  .comparatif tbody tr:first-child{padding-top:0}
+  .comparatif tbody th{display:block;padding:0 0 10px;border:0;white-space:normal;font-size:1rem}
+  .comparatif tbody td{display:block;padding:12px 16px;border:0}
+  .comparatif tbody td::before{content:attr(data-label);display:block;font-weight:600;font-size:.8125rem;color:var(--sarcelle);margin-bottom:2px}
+  .comparatif tbody td.o2::before{color:var(--menthe)}
+}
+</style>
+<section class="bloc comparatif" id="comparatif">
+  <div class="cadre comparatif-grille">
+    <div>
+      <p class="repere">Comparison</p>
+      <h2>Which offer is right for you?</h2>
+      <figure class="photo"><img src="../assets/synthese.jpg" width="1080" height="714" loading="lazy" alt="Two people reviewing printed results charts, pen in hand"></figure>
+    </div>
+    <div class="tableau-defile">
+      <table>
+        <thead>
+          <tr><th scope="col"><span class="saut">Criterion</span></th><th scope="col"><small>Offer 1</small>Outsourced prospecting</th><th scope="col" class="o2"><small>Offer 2</small>Digital &amp; AI structuring</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Principle</th><td data-label="Offer 1, outsourced prospecting">We prospect for you</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">We structure &amp; train you</td></tr>
+          <tr><th scope="row">Ideal if</th><td data-label="Offer 1, outsourced prospecting">You want meetings fast, without hiring</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">You have a team to equip &amp; upskill</td></tr>
+          <tr><th scope="row">Duration</th><td data-label="Offer 1, outsourced prospecting">3-month renewable commitment</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">~8 weeks of setup</td></tr>
+          <tr><th scope="row">Key deliverable</th><td data-label="Offer 1, outsourced prospecting">A flow of qualified meetings</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">An autonomous team + playbook</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Réalisations ============ -->
+<style>
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;margin-top:clamp(36px,5vw,64px)}
+.chiffres li{padding:26px 0;border-top:2px solid var(--nuit)}
+.chiffres b{display:block;font:600 clamp(3.4rem,7vw,5.75rem)/.95 var(--titre);color:var(--nuit);font-variant-numeric:lining-nums;letter-spacing:-.02em}
+.chiffres b i{font-style:normal;color:var(--sarcelle-vive)}
+.chiffres span{display:block;margin-top:10px;color:var(--gris)}
+.confiance{margin-top:clamp(48px,6vw,80px)}
+.confiance h3{font:600 .9375rem/1.3 var(--courant);color:var(--sarcelle);letter-spacing:0}
+.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 36px;align-items:center;margin-top:28px}
+.logos li{display:flex;align-items:center;justify-content:center;height:56px}
+.logos img{max-height:44px;max-width:100%;width:auto}
+@media (max-width:900px){.logos{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.chiffres{grid-template-columns:1fr}}
+</style>
+<section class="bloc clair" id="realisations">
+  <div class="cadre">
+    <p class="repere">Our track record</p>
+    <h2>They took off with us.</h2>
+    <ul class="chiffres">
+      <li><b>1800<i>+</i></b><span>Multichannel campaigns run</span></li>
+      <li><b>120<i>+</i></b><span>Clients supported</span></li>
+      <li><b>75</b><span>CRM rollouts delivered</span></li>
+    </ul>
+    <div class="confiance">
+      <h3>They trust us</h3>
+      <ul class="logos">
+        <li><img src="../assets/logos/seeqle.png" width="107" height="56" loading="lazy" alt="Seeqle"></li>
+        <li><img src="../assets/logos/visio-compte.png" width="82" height="55" loading="lazy" alt="Visio Compte"></li>
+        <li><img src="../assets/logos/nl-associes.png" width="64" height="60" loading="lazy" alt="NL &amp; Associés"></li>
+        <li><img src="../assets/logos/h2sys.png" width="106" height="67" loading="lazy" alt="H2SYS"></li>
+        <li><img src="../assets/logos/wattvalue.png" width="158" height="64" loading="lazy" alt="WattValue"></li>
+        <li><img src="../assets/logos/beyond-performance.png" width="128" height="70" loading="lazy" alt="Beyond Performance"></li>
+        <li><img src="../assets/logos/ananke.png" width="149" height="60" loading="lazy" alt="Ananke"></li>
+        <li><img src="../assets/logos/rh-lab.png" width="77" height="79" loading="lazy" alt="RH Lab."></li>
+        <li><img src="../assets/logos/hocoia.png" width="124" height="29" loading="lazy" alt="Hocoia"></li>
+        <li><img src="../assets/logos/riverton.png" width="173" height="41" loading="lazy" alt="Riverton"></li>
+        <li><img src="../assets/logos/steerfox.png" width="161" height="42" loading="lazy" alt="Steerfox"></li>
+        <li><img src="../assets/logos/alf.png" width="109" height="51" loading="lazy" alt="alf"></li>
+        <li><img src="../assets/logos/ontbo.png" width="155" height="52" loading="lazy" alt="ontbo"></li>
+        <li><img src="../assets/logos/d-xperts.png" width="176" height="50" loading="lazy" alt="D-Xperts"></li>
+        <li><img src="../assets/logos/campus-contern.png" width="178" height="41" loading="lazy" alt="Campus Contern"></li>
+        <li><img src="../assets/logos/biomire.png" width="168" height="46" loading="lazy" alt="BioMire"></li>
+        <li><img src="../assets/logos/legalfinder.png" width="175" height="53" loading="lazy" alt="LegalFinder"></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ L'équipe ============ -->
+<style>
+.profil{display:grid;grid-template-columns:4fr 8fr;gap:36px 72px;align-items:start;padding-top:clamp(40px,5vw,64px);margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--filet)}
+.profil .photo img{aspect-ratio:1/1}
+.profil h3{font-size:clamp(2.2rem,3.8vw,3.1rem)}
+.profil .fonction{margin-top:8px;font-weight:600;color:var(--sarcelle)}
+.profil .bio{margin-top:20px;font-size:1.125rem;max-width:62ch}
+.profil .bio + .bio{margin-top:14px;font-size:1.0625rem;color:var(--gris)}
+.role{margin-top:26px;padding:20px 24px;background:var(--blanc);border-left:3px solid var(--sarcelle-vive);max-width:62ch}
+.role b{display:block;font-weight:600;color:var(--nuit)}
+.role span{color:var(--gris)}
+.reperes-chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin-top:30px}
+.reperes-chiffres li{padding-top:14px;border-top:2px solid var(--nuit)}
+.reperes-chiffres b{display:block;font:600 2.3rem/1 var(--titre);color:var(--nuit);font-variant-numeric:lining-nums;white-space:nowrap}
+.reperes-chiffres span{display:block;margin-top:8px;font-size:.9rem;line-height:1.4;color:var(--gris)}
+.parcours{margin-top:34px}
+.parcours h4{margin:0 0 4px;font:600 .9375rem/1.3 var(--courant);color:var(--sarcelle)}
+.parcours li{display:grid;grid-template-columns:104px 180px 1fr;gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--filet);font-size:.99rem}
+.parcours time{color:var(--gris);font-variant-numeric:tabular-nums}
+.parcours b{font-weight:600;color:var(--nuit)}
+.parcours span{color:var(--gris)}
+.parcours span strong{color:var(--texte);font-weight:600}
+.profil .courriel{display:inline-block;margin-top:26px;font-weight:600;color:var(--nuit);text-underline-offset:5px}
+.formation{margin-top:16px;color:var(--gris);font-size:.95rem}
+@media (max-width:420px){.reperes-chiffres b{font-size:1.9rem;white-space:normal}.duo-fondateurs{gap:16px}}
+@media (max-width:900px){.profil{grid-template-columns:1fr}.profil .photo{max-width:340px}.reperes-chiffres{grid-template-columns:1fr 1fr;row-gap:24px}.parcours li{grid-template-columns:96px 1fr}.parcours li span{grid-column:1 / -1}}
+</style>
+<section class="bloc" id="equipe">
+  <div class="cadre">
+    <p class="repere">The team</p>
+    <h2>Operators, not theorists.</h2>
+
+    <article class="profil">
+      <figure class="photo"><img src="../assets/romain-zimmermann.jpg" width="1000" height="1000" loading="lazy" alt="Black-and-white portrait of Romain Zimmermann"></figure>
+      <div>
+        <h3>Romain Zimmermann</h3>
+        <p class="fonction">CEO, co-founder</p>
+        <p class="bio">14 years as a sales director, specialist in B2B strategies and digital techniques.</p>
+        <p class="bio">Before Head of Sales, he helped build from scratch a leasing and financial services company within the Olinn Finance Group, growing it to a €22M leased-asset portfolio across IT, healthcare and industry. It gave him an in-depth understanding of what key accounts and SMEs alike need.</p>
+        <p class="role"><b>Field and deployment</b><span>He meets your teams, listens to them and implements with them, until they are fully up and running.</span></p>
+        <ul class="reperes-chiffres">
+          <li><b>14 years</b><span>in sales leadership</span></li>
+          <li><b>€22M</b><span>leased-asset portfolio built at Olinn Finance</span></li>
+          <li><b>4 countries</b><span>France, Belgium, Luxembourg, Switzerland</span></li>
+          <li><b>3 sectors</b><span>IT, healthcare, industry</span></li>
+        </ul>
+        <a class="courriel" href="mailto:romain@headofsales.fr">romain@headofsales.fr</a>
+      </div>
+    </article>
+
+    <article class="profil">
+      <figure class="photo"><img src="../assets/ugo-ziller.jpg" width="800" height="800" loading="lazy" alt="Black-and-white portrait of Ugo Ziller"></figure>
+      <div>
+        <h3>Ugo Ziller</h3>
+        <p class="fonction">COO, co-founder</p>
+        <p class="bio">15 years of B2B experience, including 13 as an entrepreneur and sales director in tech startups. At the service of your growth.</p>
+        <p class="role"><b>Strategy and leadership</b><span>He scopes the mission with your executives, audits what is in place and builds the roadmap.</span></p>
+        <ul class="reperes-chiffres">
+          <li><b>15 years</b><span>of B2B experience, including 13 in leadership roles</span></li>
+          <li><b>4</b><span>companies co-founded: marketplace, SaaS, AI, agency</span></li>
+          <li><b>68%</b><span>conversion rate with small businesses and SMEs</span></li>
+          <li><b>35–39%</b><span>conversion rate with mid-caps and large corporations</span></li>
+        </ul>
+        <div class="parcours">
+          <h4>Career</h4>
+          <ol>
+            <li><time>2021 –</time><b>Head of Sales</b><span>Co-founder, sales and digital director. All sectors, private and public markets, from solo consultants to mid-caps. <strong>6 large corporations signed</strong> for our clients.</span></li>
+            <li><time>2014 –</time><b>Seeqle</b><span>Co-founder, Head of Sales. Recruitment SaaS, long sales cycle. <strong>15 sales reps</strong> hired, trained and managed, <strong>8 large corporations signed</strong>, €2.8M raised.</span></li>
+            <li><time>2020 – 21</time><b>Swappy</b><span>Outsourced sales director. Prospecting, CRM and sales team structured in 7 months.</span></li>
+            <li><time>2018 – 21</time><b>Tailored Friend</b><span>Co-founder and managing director. 3,200 sign-ups with near-zero acquisition cost.</span></li>
+            <li><time>2018 – 20</time><b>Leah</b><span>Sales director. 8 sales reps hired, trained and managed. 1 large corporation, hospitals and clinics signed, €2.8M raised.</span></li>
+            <li><time>2014</time><b>Otis</b><span>Service sales engineer. €1.4M portfolio, 13 technicians supervised.</span></li>
+            <li><time>2012 – 13</time><b>Huis Clos</b><span>Field sales rep. 110–115% of monthly target.</span></li>
+          </ol>
+        </div>
+        <p class="formation">ICN Business School, Master’s degree with honors. Native French, fluent English.</p>
+        <a class="courriel" href="mailto:ugo@headofsales.fr">ugo@headofsales.fr</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<style>
+.contact{position:relative;overflow:hidden}
+.contact .triangles{position:absolute;top:-20px;right:-16px;width:clamp(110px,13vw,180px);height:auto;pointer-events:none}
+.contact-grille{position:relative;display:grid;grid-template-columns:6fr 6fr;gap:48px 72px;align-items:start}
+.contact h2{font-size:clamp(2.4rem,5.2vw,4.25rem);max-width:14ch}
+.contact .chapo{margin:22px 0 34px;color:#cfcde3;max-width:44ch}
+.coordonnees{background:var(--indigo);border:1px solid var(--filet-clair);padding:clamp(26px,3.4vw,44px)}
+.coordonnees > div{padding:20px 0;border-bottom:1px solid var(--filet-clair)}
+.coordonnees > div:first-child{padding-top:0}
+.coordonnees > div:last-child{padding-bottom:0;border-bottom:0}
+.coordonnees dt{font-weight:600;font-size:.9375rem;color:var(--menthe);margin-bottom:8px}
+.coordonnees dd{color:#fff}
+.coordonnees dd + dd{margin-top:6px}
+.coordonnees dd small{display:block;font-size:.9rem;color:#bdbbd6}
+.coordonnees dd.personne{display:flex;align-items:center;gap:14px}
+.coordonnees dd.personne + dd.personne{margin-top:14px}
+.coordonnees dd.personne img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none}
+.coordonnees a{font-weight:600;text-underline-offset:5px}
+.coordonnees address{font-style:normal;color:#dcdaec;font-size:.99rem}
+.coordonnees address b{color:#fff;font-weight:600}
+@media (max-width:900px){.contact-grille{grid-template-columns:1fr}}
+</style>
+<section class="bloc sombre contact" id="contact">
+  <svg class="triangles" viewBox="0 0 270 225" aria-hidden="true"><polygon points="0,150 90,0 180,150" fill="#2c2a63"/><polygon points="90,150 180,0 270,150" fill="#1e9b97"/><polygon points="180,150 270,150 225,225" fill="#8dd8d3"/></svg>
+  <div class="cadre contact-grille">
+    <div>
+      <p class="repere">Let’s talk</p>
+      <h2>Let’s talk about your sales objectives.</h2>
+      <p class="chapo">A first 30-minute call to frame your challenges and identify the fastest levers for growth.</p>
+      <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Book a call</a>
+    </div>
+    <dl class="coordonnees">
+      <div>
+        <dt>Email us</dt>
+        <dd class="personne"><img src="../assets/romain-zimmermann.jpg" width="48" height="48" loading="lazy" alt=""><div><a href="mailto:romain@headofsales.fr">romain@headofsales.fr</a><small>Romain Zimmermann</small></div></dd>
+        <dd class="personne"><img src="../assets/ugo-ziller.jpg" width="48" height="48" loading="lazy" alt=""><div><a href="mailto:ugo@headofsales.fr">ugo@headofsales.fr</a><small>Ugo Ziller</small></div></dd>
+      </div>
+      <div>
+        <dt>LinkedIn</dt>
+        <dd><a href="https://www.linkedin.com/company/head-of-sales-sas/" target="_blank" rel="noopener">Head of Sales on LinkedIn</a></dd>
+      </div>
+      <div>
+        <dt>Find us</dt>
+        <dd><address><b>Head office</b>: 3 Place Simone Veil, 54000 Nancy, France</address></dd>
+        <dd><address><b>Paris office</b>: 4 Rue Jules Lefebvre, 75009 Paris, France</address></dd>
+        <dd><address><b>Luxembourg office</b>: 1st Floor Oksigen Building, 2 Rue Edward Steichen, 2540 Luxembourg, Kirchberg</address></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ Pied de page ============ -->
+<style>
+.pied-page{background:#0f0e2c;color:#b9b7d1;font-size:.95rem}
+.pied-page .cadre{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;padding-block:34px}
+.pied-page img{height:28px;width:auto}
+.pied-page ul{display:flex;flex-wrap:wrap;gap:8px 26px;margin-left:auto}
+.pied-page a{color:#dcdaec;text-decoration:none}
+.pied-page a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.pied-page p{width:100%;padding-top:20px;border-top:1px solid var(--filet-clair)}
+@media (max-width:760px){.pied-page ul{margin-left:0}}
+</style>
+<footer class="pied-page">
+  <div class="cadre">
+    <img src="../assets/logo-blanc.png" alt="Head of Sales" width="640" height="134" loading="lazy">
+    <ul>
+      <li><a href="#approche">Our offers</a></li>
+      <li><a href="#realisations">Track record</a></li>
+      <li><a href="#equipe">The team</a></li>
+      <li><a href="https://www.linkedin.com/company/head-of-sales-sas/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Book a call</a></li>
+      <li><a href="../" hreflang="fr" lang="fr" data-langue>Français</a></li>
+    </ul>
+    <p>© 2026 Head of Sales. B2B sales development, outsourced prospecting and digital structuring.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('a[data-langue]').forEach(function(a){a.addEventListener('click',function(){var id='',seuil=window.innerHeight*.4;document.querySelectorAll('section[id]').forEach(function(s){if(seuil>s.getBoundingClientRect().top)id=s.id});if(id&&id!=='accueil')a.href=a.getAttribute('href').split('#')[0]+'#'+id})});
+</script>
+</body>
+</html>
