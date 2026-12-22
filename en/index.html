@@ -19,7 +19,7 @@
 <meta property="og:url" content="https://www.headofsales.fr/en/">
 <meta property="og:title" content="Head of Sales, the sales leadership and digital strategy team">
 <meta property="og:description" content="A senior Sales team, buying signals detected by AI, a steady flow of qualified meetings.">
-<meta property="og:image" content="https://www.headofsales.fr/assets/direction.jpg">
+<meta property="og:image" content="https://www.headofsales.fr/assets/duo-atelier.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 /* Plan : encre profonde + ivoire, sarcelle du logo en repère, doré réservé à l'action.
@@ -69,7 +69,7 @@ ul,ol{list-style:none}
 .btn-contour:hover{background:#fff;color:var(--encre);border-color:#fff}
 .btn-nuit{background:var(--nuit);color:#fff}
 .btn-nuit:hover{background:var(--indigo)}
-.photo img{width:100%;object-fit:cover;clip-path:polygon(0 0,calc(100% - var(--entaille)) 0,100% var(--entaille),100% 100%,0 100%)}
+.photo img,.photo video{width:100%;object-fit:cover;clip-path:polygon(0 0,calc(100% - var(--entaille)) 0,100% var(--entaille),100% 100%,0 100%)}
 .saut{position:absolute;left:-9999px}
 .saut:focus{left:16px;top:16px;z-index:100;background:#fff;color:var(--encre);padding:12px 16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -143,7 +143,8 @@ ul,ol{list-style:none}
 .fondateurs small{display:block;font-size:.9rem;color:#b9b7d1}
 .fondateurs:hover b{text-decoration:underline;text-underline-offset:5px}
 .hero-media{margin-top:clamp(40px,6vw,80px);margin-bottom:calc(-1 * clamp(80px,12vw,180px));position:relative;z-index:2}
-.hero-media img{aspect-ratio:16/9;object-position:50% 30%;box-shadow:0 40px 80px -40px rgba(10,9,40,.7)}
+.hero-media img,.hero-media video{aspect-ratio:16/9;object-position:50% 30%;box-shadow:0 40px 80px -40px rgba(10,9,40,.7)}
+.hero-media video{display:block;height:auto;background:#0e2233}
 .hero-suite{height:clamp(80px,12vw,180px);background:var(--papier)}
 @media (max-width:1000px){.hero-bas{grid-template-columns:1fr;align-items:start}}
 @media (max-width:420px){.fondateurs{flex-direction:column;align-items:flex-start;gap:10px}}
@@ -164,11 +165,8 @@ ul,ol{list-style:none}
         <a class="btn btn-contour" href="#approche">See our two offers</a>
       </div>
     </div>
-    <!-- Emplacement de la vidéo de présentation : remplacer l'image ci-dessous par
-         <video controls playsinline preload="metadata" poster="../assets/direction.jpg" src="../assets/presentation.mp4"></video>
-         (même cadre 16/9, la mise en page ne bouge pas). -->
-    <figure class="hero-media photo">
-      <img src="../assets/direction.jpg" width="1536" height="1024" alt="Ugo Ziller in a meeting with two executives, around a laptop and results charts">
+    <figure class="hero-media photo" id="video">
+      <img src="../assets/duo-atelier.jpg" width="1536" height="864" alt="Ugo Ziller and Romain Zimmermann working on a process diagram, notebook open on the table">
     </figure>
   </div>
 </section>
@@ -238,7 +236,7 @@ ul,ol{list-style:none}
 <section class="bloc clair" id="perimetre">
   <div class="cadre">
     <div class="perimetre-tete">
-      <figure class="photo"><img src="../assets/fondateurs-avec-equipes.jpg" width="1014" height="678" loading="lazy" alt="Romain Zimmermann and Ugo Ziller in a working session with a team, around results charts"></figure>
+      <figure class="photo"><img src="../assets/duo-salon.jpg" width="1280" height="853" loading="lazy" alt="Romain Zimmermann and Ugo Ziller talking on a sofa, with laptops and a tablet"></figure>
       <div>
         <p class="repere">Our scope</p>
         <h2>Sales, marketing, HR, management: we centralize everything.</h2>
@@ -419,7 +417,7 @@ ul,ol{list-style:none}
         <h2>Outsourced prospecting</h2>
         <p class="chapo">We take full ownership of your multichannel prospecting, end to end. You get qualified meetings booked straight into your calendar.</p>
       </div>
-      <figure class="photo"><img src="../assets/pilotage.jpg" width="1280" height="853" loading="lazy" alt="Ugo Ziller and an executive reviewing results on a document and a laptop"></figure>
+      <figure class="photo"><img src="../assets/rendez-vous.jpg" width="1280" height="853" loading="lazy" alt="Ugo Ziller and an executive reviewing results on a document and a laptop"></figure>
     </div>
 
     <h3 class="sous-titre">An all-inclusive service, run by your HoS team.</h3>
@@ -501,7 +499,7 @@ ul,ol{list-style:none}
 <section class="bloc clair" id="offre-2">
   <div class="cadre">
     <div class="offre-tete">
-      <figure class="photo"><img src="../assets/tableau.jpg" width="1080" height="714" loading="lazy" alt="Ugo Ziller at the whiteboard, presenting an action plan to a leadership team"></figure>
+      <figure class="photo"><img src="../assets/schema.jpg" width="756" height="504" loading="lazy" alt="Process diagram drawn in pencil in a notebook during a working session"></figure>
       <div>
         <p class="repere">Offer 2</p>
         <h2>Digital &amp; AI structuring</h2>
