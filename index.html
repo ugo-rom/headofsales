@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://www.headofsales.fr/assets/direction.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-/* Plan : encre profonde + ivoire, sarcelle du logo en repère, corail réservé à l'action.
+/* Plan : encre profonde + ivoire, sarcelle du logo en repère, doré réservé à l'action.
    Titres Cormorant Garamond, texte Hanken Grotesk. Colonnes alignées à gauche, angles vifs,
    photos entaillées en diagonale (rappel des triangles du logo). */
 @font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
@@ -31,7 +31,7 @@
   --encre:#15143a; --nuit:#211f52; --indigo:#2c2a66;
   --papier:#f7f4ec; --blanc:#ffffff;
   --sarcelle:#13716e; --sarcelle-vive:#1e9b97; --menthe:#8dd8d3;
-  --corail:#fd5b58;
+  --action:#d8b46a; --action-survol:#e9cf99;
   --texte:#2b2a45; --gris:#5a5c74; --filet:rgba(33,31,82,.16); --filet-clair:rgba(255,255,255,.18);
   --titre:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --courant:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -48,7 +48,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 a[href^="mailto:"]{overflow-wrap:anywhere}
 ul,ol{list-style:none}
-:focus-visible{outline:3px solid var(--corail);outline-offset:3px}
+:focus-visible{outline:3px solid var(--sarcelle-vive);outline-offset:3px}
 .cadre{width:min(1200px,100% - 48px);margin-inline:auto}
 @media (min-width:1800px){html{font-size:112.5%}.cadre{width:min(1360px,100% - 96px)}}
 .bloc{padding-block:var(--espace)}
@@ -60,8 +60,8 @@ ul,ol{list-style:none}
 .sombre .repere{color:var(--menthe)}
 .chapo{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:58ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:17px 28px;font:600 .8125rem/1.3 var(--courant);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;transition:background-color .2s,color .2s,border-color .2s}
-.btn-corail{background:var(--corail);color:var(--encre)}
-.btn-corail:hover{background:#ff7673}
+.btn-action{background:var(--action);color:var(--encre)}
+.btn-action:hover{background:var(--action-survol)}
 .btn-contour{border-color:rgba(255,255,255,.45);color:#fff}
 .btn-contour:hover{background:#fff;color:var(--encre);border-color:#fff}
 .btn-nuit{background:var(--nuit);color:#fff}
@@ -111,7 +111,7 @@ ul,ol{list-style:none}
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn btn-corail" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="long">Prendre rendez-vous</span><span class="court">Rendez-vous</span></a>
+    <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="long">Prendre rendez-vous</span><span class="court">Rendez-vous</span></a>
   </div>
 </header>
 
@@ -149,7 +149,7 @@ ul,ol{list-style:none}
         </a>
       </div>
       <div class="actions">
-        <a class="btn btn-corail" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Prendre rendez-vous</a>
+        <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Prendre rendez-vous</a>
         <a class="btn btn-contour" href="#approche">Voir nos deux offres</a>
       </div>
     </div>
@@ -716,7 +716,7 @@ ul,ol{list-style:none}
       <p class="repere">Prenons rendez-vous</p>
       <h2>Parlons de vos objectifs commerciaux.</h2>
       <p class="chapo">Un premier échange de 30 minutes pour cadrer vos enjeux et identifier les leviers de croissance les plus rapides.</p>
-      <a class="btn btn-corail" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Réserver un échange</a>
+      <a class="btn btn-action" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Réserver un échange</a>
     </div>
     <dl class="coordonnees">
       <div>
