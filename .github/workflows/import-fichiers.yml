@@ -1,0 +1,42 @@
+name: Import ponctuel de fichiers
+on:
+  workflow_dispatch:
+    inputs:
+      liste:
+        description: "Fichiers à importer"
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Téléchargement et contrôle
+        run: |
+          set -euo pipefail
+          jq -r '.inputs.liste' "$GITHUB_EVENT_PATH" | tr ' ' '\n' | sed '/^$/d' > "$RUNNER_TEMP/liste"
+          while IFS='|' read -r chemin id somme taille || [ -n "$chemin" ]; do
+            echo "::add-mask::$id"
+            case "$chemin" in *..*) echo "chemin refusé"; exit 1;; esac
+            case "$chemin" in assets/*) ;; *) echo "chemin refusé"; exit 1;; esac
+            mkdir -p "$(dirname "$chemin")"
+            curl -sSL --fail --retry 3 -o "$chemin" "https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t"
+            reel=$(stat -c%s "$chemin")
+            echo "$chemin : $reel octets, $(file -b "$chemin" | cut -c1-60)"
+            if [ "$taille" != "-" ] && [ "$reel" != "$taille" ]; then echo "taille inattendue"; exit 1; fi
+            if [ "$somme" != "-" ]; then echo "$somme  $chemin" | sha256sum -c -; fi
+          done < "$RUNNER_TEMP/liste"
+      - name: Enregistrement
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Rien à enregistrer"
+          else
+            git commit -m "Import de fichiers pour le site (photos, vidéo)"
+            git push
+          fi
