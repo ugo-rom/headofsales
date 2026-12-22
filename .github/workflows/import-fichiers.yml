@@ -32,15 +32,16 @@ jobs:
             echo "$chemin : $reel octets, $(file -b "$chemin" | cut -c1-60)"
             if [ "$taille" != "-" ] && [ "$reel" != "$taille" ]; then echo "taille inattendue"; exit 1; fi
             if [ "$somme" != "-" ]; then echo "$somme  $chemin" | sha256sum -c -; fi
+            case "$chemin" in *.tgz) tar -xzf "$chemin"; rm "$chemin";; esac
           done < "$RUNNER_TEMP/liste"
       - name: Enregistrement
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
+          git add assets index.html en/index.html 404.html
           if git diff --cached --quiet; then
             echo "Rien à enregistrer"
           else
-            git commit -m "Import de fichiers pour le site (photos, vidéo)"
+            git commit -m "Import de fichiers pour le site"
             git push
           fi
