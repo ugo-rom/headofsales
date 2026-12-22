@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#15143a">
 <title>Head of Sales, développement commercial B2B</title>
 <meta name="claude:search" content="Site vitrine de Head of Sales, société de développement commercial B2B fondée par deux directeurs commerciaux. La page présente les deux offres (prospection externalisée et structuration digitale avec l'IA), la feuille de route, les tarifs, les références clients et l'équipe, avec des boutons de prise de rendez-vous. Mise en page sombre et ivoire, grands titres à empattements, photos de réunions.">
 <meta name="description" content="Head of Sales : une équipe Sales senior, des signaux d'achat détectés par l'IA et un flux régulier de rendez-vous qualifiés. Prospection externalisée et structuration digitale pour les entreprises B2B.">
@@ -25,7 +27,7 @@
 @font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2");font-weight:500;font-style:italic;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 :root{
-  color-scheme:light;
+  color-scheme:only light;
   --encre:#15143a; --nuit:#211f52; --indigo:#2c2a66;
   --papier:#f7f4ec; --blanc:#ffffff;
   --sarcelle:#13716e; --sarcelle-vive:#1e9b97; --menthe:#8dd8d3;
@@ -44,9 +46,11 @@ h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
 h3{font-size:clamp(1.5rem,2.3vw,1.95rem);line-height:1.14}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
+a[href^="mailto:"]{overflow-wrap:anywhere}
 ul,ol{list-style:none}
 :focus-visible{outline:3px solid var(--corail);outline-offset:3px}
 .cadre{width:min(1200px,100% - 48px);margin-inline:auto}
+@media (min-width:1800px){html{font-size:112.5%}.cadre{width:min(1360px,100% - 96px)}}
 .bloc{padding-block:var(--espace)}
 .sombre{background:var(--encre);color:#e6e4f2}
 .sombre h2,.sombre h3{color:#fff}
@@ -81,14 +85,19 @@ ul,ol{list-style:none}
 .entete nav a{color:#d9d7ea;text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 0;border-bottom:2px solid transparent}
 .entete nav a:hover{color:#fff;border-bottom-color:var(--menthe)}
 .entete .btn{padding:13px 20px;font-size:.75rem}
-@media (max-width:960px){
+.entete .btn .court{display:none}
+@media (max-width:1040px){
   .entete .cadre{gap:0 16px;padding-top:12px}
-  .entete .btn{margin-left:auto;padding:11px 14px;font-size:.6875rem;letter-spacing:.1em}
+  .entete .btn{margin-left:auto;padding:11px 14px;font-size:.75rem;letter-spacing:.1em}
   .entete nav{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none}
   .entete nav::-webkit-scrollbar{display:none}
-  .entete nav ul{gap:24px;white-space:nowrap;padding:6px 0 8px}
+  .entete nav ul{gap:24px;white-space:nowrap;padding:4px 0 6px}
+  .entete nav a{display:inline-block;padding:8px 0}
   .marque img{height:28px}
 }
+@media (max-width:420px){.entete .btn .long{display:none}.entete .btn .court{display:inline}}
+@media (max-width:360px){.marque img{height:24px}}
+@media (max-height:500px){.entete{position:static}}
 </style>
 <header class="entete">
   <div class="cadre">
@@ -102,7 +111,7 @@ ul,ol{list-style:none}
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn btn-corail" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener">Prendre rendez-vous</a>
+    <a class="btn btn-corail" href="https://calendly.com/d/d4r-kcs-qmr/rendez-vous-avec-l-equipe-head-of-sales" target="_blank" rel="noopener"><span class="long">Prendre rendez-vous</span><span class="court">Rendez-vous</span></a>
   </div>
 </header>
 
@@ -125,7 +134,8 @@ ul,ol{list-style:none}
 .hero-media{margin-top:clamp(40px,6vw,80px);margin-bottom:calc(-1 * clamp(80px,12vw,180px));position:relative;z-index:2}
 .hero-media img{aspect-ratio:16/9;object-position:50% 30%;box-shadow:0 40px 80px -40px rgba(10,9,40,.7)}
 .hero-suite{height:clamp(80px,12vw,180px);background:var(--papier)}
-@media (max-width:760px){.hero-bas{grid-template-columns:1fr;align-items:start}}
+@media (max-width:1000px){.hero-bas{grid-template-columns:1fr;align-items:start}}
+@media (max-width:420px){.fondateurs{flex-direction:column;align-items:flex-start;gap:10px}}
 </style>
 <section class="hero" id="accueil">
   <div class="cadre">
@@ -283,7 +293,7 @@ ul,ol{list-style:none}
 .apports li{padding:20px 24px;background:var(--indigo);border:1px solid var(--filet-clair);margin-top:12px}
 .apports b{display:block;color:#fff;font-weight:600}
 .apports span{color:#c9c7de}
-@media (max-width:900px){.offres,.ia{grid-template-columns:1fr}.offre{min-height:0}}
+@media (max-width:900px){.offres,.ia{grid-template-columns:1fr}.offre{min-height:0}.ia .photo{max-width:420px}}
 @media (max-width:520px){.signaux{grid-template-columns:1fr}}
 </style>
 <section class="bloc sombre approche" id="approche">
@@ -357,7 +367,7 @@ ul,ol{list-style:none}
 .prix{display:grid;grid-template-columns:5fr 7fr;gap:32px 72px;align-items:start;margin-top:32px}
 .prix-carte{background:var(--blanc);border:1px solid var(--filet);padding:clamp(28px,3.6vw,44px)}
 .prix-carte small{display:block;color:var(--gris);font-size:.95rem}
-.prix-carte .montant{display:flex;align-items:baseline;gap:12px;margin:6px 0 10px;color:var(--nuit)}
+.prix-carte .montant{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:6px 0 10px;color:var(--nuit)}
 .prix-carte .montant b{font:600 clamp(3.4rem,6.5vw,5.25rem)/1 var(--titre);font-variant-numeric:lining-nums;letter-spacing:-.02em;white-space:nowrap}
 .prix-carte .montant span{font-weight:600;color:var(--sarcelle)}
 .prix-carte p + p{margin-top:16px;padding-top:16px;border-top:1px solid var(--filet);color:var(--gris);font-size:.975rem}
@@ -511,7 +521,16 @@ ul,ol{list-style:none}
 .comparatif tbody td{background:var(--blanc)}
 .comparatif tbody td.o2{background:var(--indigo);color:#fff;border-bottom-color:var(--filet-clair)}
 @media (max-width:900px){.comparatif-grille{grid-template-columns:1fr}}
-@media (max-width:640px){.comparatif table{min-width:0;font-size:.95rem}.comparatif th,.comparatif td{padding:14px 12px}.comparatif thead th{font-size:1.2rem}.comparatif tbody th{white-space:normal}}
+@media (max-width:640px){
+  .comparatif table{min-width:0}
+  .comparatif thead{position:absolute;left:-9999px}
+  .comparatif tbody tr{display:block;padding:22px 0;border-bottom:1px solid var(--filet)}
+  .comparatif tbody tr:first-child{padding-top:0}
+  .comparatif tbody th{display:block;padding:0 0 10px;border:0;white-space:normal;font-size:1rem}
+  .comparatif tbody td{display:block;padding:12px 16px;border:0}
+  .comparatif tbody td::before{content:attr(data-label);display:block;font-weight:600;font-size:.8125rem;color:var(--sarcelle);margin-bottom:2px}
+  .comparatif tbody td.o2::before{color:var(--menthe)}
+}
 </style>
 <section class="bloc comparatif" id="comparatif">
   <div class="cadre comparatif-grille">
@@ -526,10 +545,10 @@ ul,ol{list-style:none}
           <tr><th scope="col"><span class="saut">Critère</span></th><th scope="col"><small>Offre 1</small>Prospection externalisée</th><th scope="col" class="o2"><small>Offre 2</small>Structuration digitale &amp; IA</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Principe</th><td>On prospecte à votre place</td><td class="o2">On structure &amp; on vous forme</td></tr>
-          <tr><th scope="row">Idéal si</th><td>Vous voulez des RDV vite, sans recruter</td><td class="o2">Vous avez une équipe à équiper &amp; faire monter</td></tr>
-          <tr><th scope="row">Durée</th><td>Engagement 3 mois renouvelable</td><td class="o2">~8 semaines de mise en place</td></tr>
-          <tr><th scope="row">Livrable clé</th><td>Un flux de RDV qualifiés</td><td class="o2">Une équipe autonome + playbook</td></tr>
+          <tr><th scope="row">Principe</th><td data-label="Offre 1, prospection externalisée">On prospecte à votre place</td><td class="o2" data-label="Offre 2, structuration digitale &amp; IA">On structure &amp; on vous forme</td></tr>
+          <tr><th scope="row">Idéal si</th><td data-label="Offre 1, prospection externalisée">Vous voulez des RDV vite, sans recruter</td><td class="o2" data-label="Offre 2, structuration digitale &amp; IA">Vous avez une équipe à équiper &amp; faire monter</td></tr>
+          <tr><th scope="row">Durée</th><td data-label="Offre 1, prospection externalisée">Engagement 3 mois renouvelable</td><td class="o2" data-label="Offre 2, structuration digitale &amp; IA">~8 semaines de mise en place</td></tr>
+          <tr><th scope="row">Livrable clé</th><td data-label="Offre 1, prospection externalisée">Un flux de RDV qualifiés</td><td class="o2" data-label="Offre 2, structuration digitale &amp; IA">Une équipe autonome + playbook</td></tr>
         </tbody>
       </table>
     </div>
@@ -548,7 +567,8 @@ ul,ol{list-style:none}
 .logos{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 36px;align-items:center;margin-top:28px}
 .logos li{display:flex;align-items:center;justify-content:center;height:56px}
 .logos img{max-height:44px;max-width:100%;width:auto}
-@media (max-width:900px){.chiffres{grid-template-columns:1fr}.logos{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.logos{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.chiffres{grid-template-columns:1fr}}
 </style>
 <section class="bloc clair" id="realisations">
   <div class="cadre">
@@ -608,6 +628,7 @@ ul,ol{list-style:none}
 .parcours span strong{color:var(--texte);font-weight:600}
 .profil .courriel{display:inline-block;margin-top:26px;font-weight:600;color:var(--nuit);text-underline-offset:5px}
 .formation{margin-top:16px;color:var(--gris);font-size:.95rem}
+@media (max-width:420px){.reperes-chiffres b{font-size:1.9rem;white-space:normal}.duo-fondateurs{gap:16px}}
 @media (max-width:900px){.profil{grid-template-columns:1fr}.profil .photo{max-width:340px}.reperes-chiffres{grid-template-columns:1fr 1fr;row-gap:24px}.parcours li{grid-template-columns:96px 1fr}.parcours li span{grid-column:1 / -1}}
 </style>
 <section class="bloc" id="equipe">
