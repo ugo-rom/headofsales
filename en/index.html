@@ -294,6 +294,9 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
 .grille li:last-child{border-bottom:0;padding-bottom:0}
 .grille span{font-weight:500;color:var(--c-titre)}
 .grille em{font-style:normal;font-weight:600;white-space:nowrap;color:var(--c-titre)}
+.prix-carte .precision{margin-top:22px;padding-top:20px;border-top:1px solid var(--c-filet)}
+.equipe-complete{margin-top:clamp(28px,3.4vw,44px);max-width:78ch;font-size:1.0625rem;line-height:1.6;color:var(--c-doux)}
+.equipe-complete strong{font-weight:600;color:var(--c-titre)}
 .en-sus h4{margin:0 0 6px;font:600 .9375rem/1.3 var(--courant);color:var(--c-vif)}
 .en-sus li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:18px 0;border-bottom:1px solid var(--c-filet)}
 .en-sus li b{display:block;font-weight:600;color:var(--c-titre)}
@@ -650,6 +653,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
       <div id="rh"><h3>HR</h3><ul><li>Effective sourcing of active and passive candidates</li><li>More qualified candidates</li><li>A stronger employer brand</li><li>Faster hiring, lower turnover</li></ul></div>
       <div id="direction"><h3>Management</h3><ul><li>Visibility across all your KPIs</li><li>Better use of your time</li><li>Better budgeting</li><li>Optimal business steering</li></ul></div>
     </div>
+    <p class="equipe-complete"><strong>Your management team and, if needed, your complete team.</strong> Experts in each of our areas, we master the tools that multiply our capacity 20 to 30 times. Strategy, operations, recruitment, training, management: three roles in one, even four with management. On the management side, we work in support, for example as managing director alongside your CEO, on any operational assignment, whatever its length. We are flexible on both availability and mobility.</p>
   </div>
 </section>
 
@@ -770,20 +774,16 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     <div class="prix">
       <div class="prix-carte">
         <small>Operational support, from</small>
-        <p class="montant"><b>€3,000</b><span>excl. VAT / month</span></p>
+        <p class="montant"><b>€2,500</b><span>excl. VAT / month</span></p>
         <p>3-month commitment, renewable.</p>
         <p>Strategic assessment <strong>included</strong>, billed at the start of each period.</p>
-        <h4 class="plus">By area of expertise: HR, sales, marketing &amp; communication</h4>
+        <h4 class="plus">By area (e.g. HR, marketing, sales) / profile</h4>
         <ul class="grille">
-          <li><span>1 area</span><em>€3,000 / month</em></li>
-          <li><span>2 areas</span><em>€5,000 / month</em></li>
-          <li><span>All 3 areas</span><em>€6,500 / month</em></li>
+          <li><span>1 area</span><em>€2,500 / month</em></li>
+          <li><span>2 areas</span><em>€4,000 / month</em></li>
+          <li><span>All 3 areas</span><em>€5,500 / month</em></li>
         </ul>
-        <h4 class="plus">By profile: Ugo or Romain</h4>
-        <ul class="grille">
-          <li><span>1 profile</span><em>€2,000 / month</em></li>
-          <li><span>Both profiles</span><em>€3,500 / month</em></li>
-        </ul>
+        <p class="precision">Marketing, HR, sales: we take on the whole area. On a monthly package, we schedule our own working days.</p>
       </div>
       <div class="en-sus">
         <h4>Additional costs</h4>
@@ -839,21 +839,21 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     <div class="prix tjm">
       <div class="prix-carte">
         <small>Operational: tool setup, test &amp; calibration</small>
-        <p class="montant"><b>€1,000</b><span>excl. VAT / day</span></p>
+        <p class="montant"><b>€850</b><span>excl. VAT / day</span></p>
         <h4 class="plus">Sliding scale by days worked per week</h4>
         <ul class="grille">
-          <li><span>1 to 2 days a week</span><em>€1,000 / day</em></li>
-          <li><span>3 to 4 days a week</span><em>€850 / day</em></li>
+          <li><span>1 to 4 days a week</span><em>€850 / day</em></li>
           <li><span>5 days a week</span><em>€700 / day</em></li>
         </ul>
       </div>
       <div class="prix-carte inverse">
         <small>Training</small>
-        <p class="montant"><b>€1,500</b><span>excl. VAT / day</span></p>
+        <p class="montant"><b>€1,000</b><span>excl. VAT / day</span></p>
         <p>Training your teams, sales playbook and AI best practices.</p>
         <p>Prices excl. VAT. Number of days and rhythm defined together before signing.</p>
       </div>
     </div>
+    <p class="phases-note"><b>On site</b>: + €500 excl. VAT per day, in France; abroad, to be agreed together. <b>At a day rate</b>, working days are set with you.</p>
   </div>
 </section>
 
@@ -876,7 +876,8 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
           <tr><th scope="row">Ideal if</th><td data-label="Offer 1, outsourced prospecting">You want meetings fast, without hiring</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">You have a team to equip &amp; upskill</td></tr>
           <tr><th scope="row">Duration</th><td data-label="Offer 1, outsourced prospecting">3-month renewable commitment</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">~8 weeks of setup</td></tr>
           <tr><th scope="row">Key deliverable</th><td data-label="Offer 1, outsourced prospecting">A flow of qualified meetings</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">An autonomous team + playbook</td></tr>
-          <tr><th scope="row">Pricing</th><td data-label="Offer 1, outsourced prospecting">From €3,000 excl. VAT / month</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">€1,000 excl. VAT / day, sliding scale. Training: €1,500 excl. VAT / day</td></tr>
+          <tr><th scope="row">Pricing</th><td data-label="Offer 1, outsourced prospecting">From €2,500 excl. VAT / month</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">€850 excl. VAT / day, sliding scale. Training: €1,000 excl. VAT / day. On site: + €500 excl. VAT / day</td></tr>
+          <tr><th scope="row">Schedule</th><td data-label="Offer 1, outsourced prospecting">We schedule our own working days</td><td class="o2" data-label="Offer 2, digital &amp; AI structuring">Working days set with you</td></tr>
         </tbody>
       </table>
     </div>
@@ -955,7 +956,7 @@ h1 em,h2 em{display:block;font-style:italic;color:var(--c-vif)}
     <div class="faq">
       <details open><summary>What does Head of Sales actually do?</summary><p>Two things. Either we prospect for you: a Head of Sales team runs your LinkedIn, emailing and calling campaigns and delivers qualified meetings. Or we set up your tools and AI, test them with you, then train your teams to make them autonomous.</p></details>
       <details><summary>Which offer should I choose?</summary><p>Outsourced prospecting if you want meetings fast, without hiring. Digital structuring &amp; AI if you have a team to equip and upskill. The two offers are complementary.</p></details>
-      <details><summary>How much does it cost?</summary><p>Outsourced prospecting starts at €3,000 excl. VAT per month, with a renewable 3-month commitment. Digital structuring is billed by the day: €1,000 excl. VAT per day, on a sliding scale based on the number of days per week, and €1,500 excl. VAT per day for training. To budget on top: the LinkedIn sending tool (about €99 per month) and your CRM subscription.</p></details>
+      <details><summary>How much does it cost?</summary><p>Outsourced prospecting starts at €2,500 excl. VAT per month, with a renewable 3-month commitment. Digital structuring is billed by the day: €850 excl. VAT per day, on a sliding scale based on the number of days per week, and €1,000 excl. VAT per day for training. On site, add €500 excl. VAT per day in France. To budget on top: the LinkedIn sending tool (about €99 per month) and your CRM subscription.</p></details>
       <details><summary>How soon do the first meetings come in?</summary><p>Setup takes 2 weeks. The first LinkedIn campaigns go out in weeks 3 and 4. The first conversations and meetings come in month 2, once emailing and calling are activated. By month 3, the flow of meetings is steady.</p></details>
       <details><summary>Who works on my mission?</summary><p>A senior team, not a junior. Ugo Ziller scopes the mission with your executives, audits what is in place and builds the roadmap. Romain Zimmermann meets your teams and implements with them, until they are fully up and running.</p></details>
       <details><summary>What about GDPR?</summary><p>Our prospecting databases are targeted, fresh and GDPR-compliant. The LinkedIn sending tool is part of that compliance. Your CRM remains your property.</p></details>
